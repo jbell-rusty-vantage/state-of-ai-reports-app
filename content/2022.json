@@ -1,0 +1,1158 @@
+{
+ "year": 2022,
+ "title": "The Year Anyone Could Try It",
+ "standfirst": "Interest rates rose, technology shares sank and Washington cut China off from the best chips. Meanwhile a few companies had to decide whether to let the public near their machines, and the one that put a chat box on a free web page had a million users in five days.",
+ "report": {
+  "issued": "2022-10-11",
+  "authors": "Nathan Benaich and Ian Hogarth",
+  "pages": 114,
+  "pdf": "https://www.stateof.ai/State-of-AI-Report-2022.pdf",
+  "summaryPage": 7
+ },
+ "sections": [
+  {
+   "heading": "The chatbot nobody outside could meet",
+   "paragraphs": [
+    "On 11 June 2022 the Washington Post told the story of Blake Lemoine, a Google engineer who had come to believe that a chatbot was a person.[1] The chatbot was LaMDA, an internal Google system, and Lemoine had published transcripts of their talks.[1] Asked what it feared, it said being switched off: “It would be exactly like death for me.”[1] Google had put Lemoine on paid leave for breaching confidentiality, and said it had found no evidence that LaMDA was sentient “and lots of evidence against it.”[1] In July it fired Lemoine for breaking its employment and data security policies, and called the claims “wholly unfounded.”[2]",
+    "Programs like LaMDA continue text. They practice on vast amounts of writing, guessing the next word over and over,[3] so one asked about its fears will produce what a frightened character might say. Readers could not check that for themselves, because all they had was a transcript. Through 2022 one company after another had to decide whether to let ordinary people touch these machines, and each had a different idea of what it might lose."
+   ]
+  },
+  {
+   "heading": "Smaller models, better taught",
+   "paragraphs": [
+    "Two papers that spring explain why the machines were worth touching. For years labs had improved language models mainly by adding parameters, the adjustable numbers a model tunes as it learns. On 29 March DeepMind, Google’s London lab, reported that the big models were “significantly undertrained”: too large for the amount they had read.[4]",
+    "Its proof was Chinchilla. It had 70 billion parameters against 280 billion for DeepMind’s earlier Gopher, used the same amount of computing, read more than four times as much, and beat Gopher on a wide range of tests.[4] Its reading came to 1.4 trillion tokens, the word fragments these systems work in.[4] At OpenAI’s rule of thumb of three-quarters of a word per token,[5] a person reading 250 words a minute, never sleeping, would need about 8,000 years.",
+    "The other paper was about manners. A raw model asked a question may simply ramble on in the style of the question. OpenAI hired about 40 contractors to write good answers and rank the model’s attempts, then trained the model toward what they preferred.[6] Judges liked the results from a small model treated this way better than those from the original GPT-3, which was more than a hundred times bigger.[6]",
+    "Making such systems fit for company had a human cost too. From November 2021 workers in Kenya, employed by the outsourcing firm Sama, labeled descriptions of abuse and violence for an OpenAI filter that was later built into ChatGPT.[7] TIME, which reported this in January 2023, put their take-home pay at about $1.32 to $2 an hour; Sama said workers could earn up to $3.74.[7]"
+   ]
+  },
+  {
+   "heading": "The pictures got out first",
+   "paragraphs": [
+    "The first test of public access came with images. The new tools used diffusion: a model learns to remove noise from spoiled pictures until it can start from pure noise and arrive at a new one.[8] OpenAI showed DALL-E 2 to 200 chosen users in the spring, then let in 1,000 people a week.[9] Google announced its own system, Imagen, in May, and kept it in. The risk of misuse was one reason; another was that its training pictures included pornography, racist slurs and stereotypes.[10]",
+    "Then Stability AI, a young London company, gave its model away. On 22 August it published Stable Diffusion as a file of a few gigabytes that people could download and run themselves.[11] Its chief executive, Emad Mostaque, said the computing to train it would have cost $600,000 at market prices.[12] A safety filter came with it, on by default and possible to switch off, and users of the message board 4chan, where the model had leaked early, were already making fake nudes of celebrities.[13] Five weeks later OpenAI dropped its waiting list. DALL-E users were making over two million images a day, or about 23 every second.[9]",
+    "Artists found out what they had contributed. At the Colorado State Fair, Jason Allen won first place and $300 in a digital art category with a picture made in Midjourney, a rival tool.[14] Greg Rutkowski, a Polish digital artist who draws dragons and wizards, learned that his name had been typed into Stable Diffusion some 93,000 times, against about 2,000 or fewer for Picasso.[15] Artists had no way to opt in or out.[15] “It’s been just a month. What about in a year?” Rutkowski said.[15]",
+    "China had the same appetite and a different gatekeeper. Baidu put out a demo of its image maker, ERNIE-ViLG, in late August. Users and reporters found that it refused Tiananmen Square, the names of political leaders and the name of Baidu’s own founder.[16]",
+    "Openness had quieter successes. In July DeepMind and the European Molecular Biology Laboratory made predicted shapes for over 200 million proteins, nearly all that science had cataloged, free to search and download.[17] The same month a collaboration of about a thousand researchers, led by the start-up Hugging Face, released BLOOM, a language model trained on 46 languages using a French public supercomputer.[3]"
+   ]
+  },
+  {
+   "heading": "Meanwhile, the money was leaving",
+   "paragraphs": [
+    "All this happened in a dreadful year for technology shares. To fight inflation, the US Federal Reserve lifted its main interest rate from near zero in March to more than 4% by December.[18][19] When safe savings pay well, distant profits are worth less, and many technology shares are priced on distant profits. The Nasdaq index fell 33%.[20] Private investment in AI fell too, by 27% to $91.9 billion on Stanford’s count, its first drop in a decade.[21]",
+    "NVIDIA, the leading maker of AI chips, had a rotten year. In February it gave up its purchase of Arm, the British chip designer, citing “significant regulatory challenges,” and forfeited the $1.25 billion it had paid in advance.[22] That would have paid for about 2,000 training runs of Stable Diffusion. In the summer sales of its gaming cards dropped by 44% in a single quarter, and it took a $1.22 billion charge, mainly for data center and gaming stock and orders it no longer expected to need.[23] The same cards could mine cryptocurrency, which was crashing, and NVIDIA admitted it could not say how much of the slump that explained.[23] Its shares lost more than half their value over the year.[24] The line that mattered for AI held up: sales to data centers, where AI is trained, were still 31% higher than a year before in the fall quarter, while gaming fell by 51%.[25]",
+    "Some of the boldest money in AI came from the shakiest place. In April Anthropic, a year-old lab founded to study AI safety, announced $580 million in a round led by Sam Bankman-Fried of the crypto exchange FTX.[26] Court papers later showed that an FTX affiliate had put in $500 million the previous October, a stake that became shares of this round.[27] That summer, by TIME’s later account, Anthropic finished training a chatbot called Claude. Its chief executive, Dario Amodei, kept it private, wary of starting a race.[28]",
+    "Some products did ask the public to pay, DALL-E among them.[9] GitHub, owned by Microsoft, opened its coding assistant Copilot to all developers in June at $10 a month, saying it already wrote nearly 40% of the code in popular languages like Python, in files where it was switched on.[29] In November two anonymous programmers sued GitHub, Microsoft and OpenAI. They alleged that Copilot had learned from open-source code and stripped out the credits its licenses require.[30] The claims were untested when the year ended."
+   ]
+  },
+  {
+   "heading": "Who gets the chips",
+   "paragraphs": [
+    "Governments were deciding about access as well. Russia’s invasion of Ukraine in February showed how thin the supply lines were: two Ukrainian firms, both forced to stop, made about half the neon used in the lasers that print chips.[31] The war also brought a deepfake. In March hackers planted a video in which a computer-made President Zelenskyy told troops to surrender. It was a poor job, and viewers spotted it quickly.[32]",
+    "Washington wanted chips made at home and kept from its rival. In August it set aside about $53 billion for American chipmaking.[33] That same month it told NVIDIA that its best AI chips now needed a license for China, putting about $400 million of one quarter’s sales in doubt.[34] On 7 October came the wide version: limits on the chips, on the machines that make chips, and on Americans helping certain Chinese factories, on the stated ground that China used such computing for weapons and surveillance.[35]",
+    "NVIDIA soon had an answer. By November it was offering Chinese customers the A800, a version of its A100 with the links between chips slowed by a third, which it said met the new rules.[36] China took its complaint to the World Trade Organization in December, calling the controls an attempt to preserve America’s edge.[37]"
+   ]
+  },
+  {
+   "heading": "What the report could see on 11 October",
+   "paragraphs": [
+    "The State of AI Report 2022 came out four days after the October rules. It recorded the earlier order to NVIDIA,[38] and it gave the image generators their due.[8] Some of it dated fast. It named Bankman-Fried as one of two main backers of AI safety research,[39] and a month later FTX was bankrupt.[27]",
+    "On the question that mattered most, it was looking in the right place. One slide weighed Meta, whose public chatbot BlenderBot had drawn “catastrophic press” in August, against Google, which had kept LaMDA in-house and was only starting to let small groups try it.[40] It argued that only wide release would let companies fix such systems and make them useful.[40] Another predicted that a tech giant would put more than $1 billion into a lab like OpenAI.[41] None of its nine predictions mentioned a chatbot.[41] ChatGPT was 50 days away."
+   ]
+  },
+  {
+   "heading": "Three weeks in November, and after",
+   "paragraphs": [
+    "On 9 November Meta cut more than 11,000 jobs, 13% of its staff. Mark Zuckerberg had bet that the pandemic’s online boom would last: “I got this wrong.”[42] FTX filed for bankruptcy on the 11th.[27] On the 15th Meta tried again with a public model, Galactica, meant to help scientists. It invented papers, credited them to real researchers and wrote up the history of bears in space. Meta took it down after three days.[43]",
+    "On 30 November OpenAI put a chat box on a web page and made it free. It warned that ChatGPT “sometimes writes plausible-sounding but incorrect or nonsensical answers.”[44] Inside the company it was called a research preview, and nobody was ready for a hit.[45] The underlying model had finished training early in the year, and its close relatives had been open to programmers for months.[44][45] John Schulman, who co-founded OpenAI, said its raw abilities barely differed from theirs; it was “more accessible and usable.”[45] The training in manners had been joined to a page anyone could open.",
+    "Five days later it had a million users. Sam Altman, OpenAI’s chief executive, called the computing bill “eye-watering.”[46] The same day the programmers’ forum Stack Overflow banned its answers, because thousands were arriving that looked good and were often wrong.[47]",
+    "At Google, staff asked their bosses whether this was “a missed opportunity,” given that LaMDA had existed for a while. Jeff Dean, who led AI there, replied that Google had more reputation to lose and was moving “more conservatively than a small startup.”[48] Before Christmas the New York Times reported that management had declared a “code red” and moved teams on to AI products.[49]",
+    "OpenAI was telling investors to expect $200 million in revenue in 2023, Reuters reported, and its shares had changed hands at a price that valued it at $20 billion.[50] Whether a free chatbot this costly to run could be made to pay was unknown. Nor was it clear that a machine could learn from other people’s work without asking; the Copilot suit had only just put part of that question to a US court.[30]",
+    "The rules were being written for something that had only just arrived. China’s were dated 25 November, five days before ChatGPT; from January 2023, services that imitate human conversation would have to label what they produced wherever it might mislead the public.[51] European governments agreed on their version of the AI Act on 6 December, with new clauses for systems that can be used for many purposes, and left the details for later.[52] The European Parliament had yet to take a position.[52]"
+   ]
+  }
+ ],
+ "dates": [
+  {
+   "date": "2022-02-07",
+   "text": "NVIDIA abandons its purchase of Arm and forfeits $1.25 billion",
+   "ref": 22
+  },
+  {
+   "date": "2022-03-16",
+   "text": "The Federal Reserve starts raising interest rates",
+   "ref": 18
+  },
+  {
+   "date": "2022-03-29",
+   "text": "DeepMind’s Chinchilla shows big models had read too little",
+   "ref": 4
+  },
+  {
+   "date": "2022-04-29",
+   "text": "Anthropic announces $580 million, led by the head of FTX",
+   "ref": 26
+  },
+  {
+   "date": "2022-06-21",
+   "text": "GitHub Copilot opens to all developers at $10 a month",
+   "ref": 29
+  },
+  {
+   "date": "2022-07-22",
+   "text": "Google fires Blake Lemoine over the LaMDA disclosures",
+   "ref": 2
+  },
+  {
+   "date": "2022-07-28",
+   "text": "Predicted shapes for over 200 million proteins go online free",
+   "ref": 17
+  },
+  {
+   "date": "2022-08-22",
+   "text": "Stability AI lets anyone download Stable Diffusion",
+   "ref": 11
+  },
+  {
+   "date": "2022-10-07",
+   "text": "Washington restricts advanced chips and chipmaking tools to China",
+   "ref": 35
+  },
+  {
+   "date": "2022-10-11",
+   "text": "State of AI Report 2022 is published",
+   "ref": 40
+  },
+  {
+   "date": "2022-11-03",
+   "text": "Programmers sue GitHub, Microsoft and OpenAI over Copilot",
+   "ref": 30
+  },
+  {
+   "date": "2022-11-11",
+   "text": "FTX files for bankruptcy",
+   "ref": 27
+  },
+  {
+   "date": "2022-11-17",
+   "text": "Meta withdraws Galactica after three days",
+   "ref": 43
+  },
+  {
+   "date": "2022-11-30",
+   "text": "OpenAI releases ChatGPT",
+   "ref": 44
+  }
+ ],
+ "numbers": [
+  {
+   "value": "8,000 years",
+   "what": "Non-stop reading time for Chinchilla’s 1.4 trillion training tokens (our arithmetic)",
+   "ref": 4
+  },
+  {
+   "value": "23 a second",
+   "what": "DALL-E images made at 2 million a day (our arithmetic)",
+   "ref": 9
+  },
+  {
+   "value": "$600,000",
+   "what": "Market price of the computing that trained Stable Diffusion, per its chief executive",
+   "ref": 12
+  },
+  {
+   "value": "$1.25 billion",
+   "what": "Prepayment NVIDIA forfeited when the Arm deal collapsed",
+   "ref": 22
+  },
+  {
+   "value": "5 days",
+   "what": "Time ChatGPT took to reach a million users, per Sam Altman",
+   "ref": 46
+  },
+  {
+   "value": "-26.7%",
+   "what": "Change in global private AI investment, 2021 to 2022, to $91.9 billion",
+   "ref": 21
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "title": "Google engineer put on leave after saying AI chatbot has become sentient",
+   "publisher": "The Guardian",
+   "date": "2022-06-12",
+   "locator": "paras 2-14",
+   "url": "https://www.theguardian.com/technology/2022/jun/12/google-engineer-ai-bot-sentient-blake-lemoine",
+   "tier": "press"
+  },
+  {
+   "n": 2,
+   "title": "Google fires software engineer who claimed its AI chatbot is sentient",
+   "publisher": "Reuters",
+   "date": "2022-07-23",
+   "locator": "paras 1-3",
+   "url": "https://www.reuters.com/technology/google-fires-software-engineer-who-claimed-its-ai-chatbot-is-sentient-2022-07-23/",
+   "tier": "press"
+  },
+  {
+   "n": 3,
+   "title": "Release of largest trained open-science multilingual language model ever",
+   "publisher": "CNRS",
+   "date": "2022-07-12",
+   "locator": "Paras 1, 3 and 4",
+   "url": "https://www.cnrs.fr/en/release-largest-trained-open-science-multilingual-language-model-ever",
+   "tier": "primary"
+  },
+  {
+   "n": 4,
+   "title": "Training Compute-Optimal Large Language Models",
+   "publisher": "DeepMind / arXiv",
+   "date": "2022-03-29",
+   "locator": "Abstract; Section 1; Table 1 (page 2)",
+   "url": "https://arxiv.org/pdf/2203.15556v1",
+   "tier": "primary"
+  },
+  {
+   "n": 5,
+   "title": "Understanding and counting tokens",
+   "publisher": "OpenAI Help Center",
+   "date": "2026-12-02",
+   "locator": "‘Use rough estimates for English text’",
+   "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+   "tier": "primary"
+  },
+  {
+   "n": 6,
+   "title": "Training language models to follow instructions with human feedback",
+   "publisher": "OpenAI / arXiv",
+   "date": "2022-03-04",
+   "locator": "Abstract; Section 1 for the 40 contractors",
+   "url": "https://arxiv.org/abs/2203.02155",
+   "tier": "primary"
+  },
+  {
+   "n": 7,
+   "title": "Exclusive: OpenAI Used Kenyan Workers on Less Than $2 Per Hour to Make ChatGPT Less Toxic",
+   "publisher": "TIME",
+   "date": "2023-01-18",
+   "locator": "Opening section and ‘The Sama contracts’",
+   "url": "https://time.com/6247678/openai-chatgpt-kenya-workers/",
+   "tier": "press"
+  },
+  {
+   "n": 8,
+   "title": "State of AI Report 2022, slide 30",
+   "publisher": "State of AI",
+   "date": "2022-10-11",
+   "locator": "PDF page 30",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2022.pdf#page=30",
+   "tier": "slide"
+  },
+  {
+   "n": 9,
+   "title": "DALL·E now available without waitlist",
+   "publisher": "OpenAI",
+   "date": "2022-09-28",
+   "locator": "Para 1 and the month-by-month list",
+   "url": "https://openai.com/index/dall-e-now-available-without-waitlist/",
+   "tier": "primary"
+  },
+  {
+   "n": 10,
+   "title": "Imagen: Text-to-Image Diffusion Models",
+   "publisher": "Google Research",
+   "date": "2022-05-23",
+   "locator": "Limitations and Societal Impact, para 1",
+   "url": "https://imagen.research.google/",
+   "tier": "primary"
+  },
+  {
+   "n": 11,
+   "title": "Stable Diffusion Public Release",
+   "publisher": "Stability AI",
+   "date": "2022-08-22",
+   "locator": "Items i-ii and following paras",
+   "url": "https://stability.ai/news-updates/stable-diffusion-public-release",
+   "tier": "primary"
+  },
+  {
+   "n": 12,
+   "title": "Emad Mostaque reply on the cost of training Stable Diffusion",
+   "publisher": "Twitter, via Internet Archive",
+   "date": "2022-08-28",
+   "locator": "Single tweet",
+   "url": "https://web.archive.org/web/20220906155426/https:/twitter.com/EMostaque/status/1563870674111832066",
+   "tier": "primary"
+  },
+  {
+   "n": 13,
+   "title": "Deepfakes for all: Uncensored AI art model prompts ethics questions",
+   "publisher": "TechCrunch",
+   "date": "2022-08-24",
+   "locator": "Paras 1-6",
+   "url": "https://techcrunch.com/2022/08/24/deepfakes-for-all-uncensored-ai-art-model-prompts-ethics-questions/",
+   "tier": "press"
+  },
+  {
+   "n": 14,
+   "title": "AI won an art contest, and artists are furious",
+   "publisher": "CNN Business",
+   "date": "2022-09-03",
+   "locator": "Paras 1-3",
+   "url": "https://www.cnn.com/2022/09/03/tech/ai-art-fair-winner-controversy",
+   "tier": "press"
+  },
+  {
+   "n": 15,
+   "title": "This artist is dominating AI-generated art. And he’s not happy about it.",
+   "publisher": "MIT Technology Review",
+   "date": "2022-09-16",
+   "locator": "Paras 6-8",
+   "url": "https://www.technologyreview.com/2022/09/16/1059598/this-artist-is-dominating-ai-generated-art-and-hes-not-happy-about-it/",
+   "tier": "press"
+  },
+  {
+   "n": 16,
+   "title": "There’s no Tiananmen Square in the new Chinese image-making AI",
+   "publisher": "MIT Technology Review",
+   "date": "2022-09-14",
+   "locator": "Paras 1-3 and the test described mid-article",
+   "url": "https://www.technologyreview.com/2022/09/14/1059481/baidu-chinese-image-ai-tiananmen/",
+   "tier": "press"
+  },
+  {
+   "n": 17,
+   "title": "AlphaFold predicts structure of almost every catalogued protein known to science",
+   "publisher": "EMBL",
+   "date": "2022-07-28",
+   "locator": "Paras 1-2; final para on access",
+   "url": "https://www.embl.org/news/science/alphafold-200-million/",
+   "tier": "primary"
+  },
+  {
+   "n": 18,
+   "title": "Federal Reserve issues FOMC statement, 16 March 2022",
+   "publisher": "Federal Reserve",
+   "date": "2022-03-16",
+   "locator": "Para 3",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 19,
+   "title": "Federal Reserve issues FOMC statement, 14 December 2022",
+   "publisher": "Federal Reserve",
+   "date": "2022-12-14",
+   "locator": "Para 3",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 20,
+   "title": "Wall Street ends 2022 with biggest annual drop since 2008",
+   "publisher": "Reuters",
+   "date": "2022-12-30",
+   "locator": "Paras 1-3",
+   "url": "https://www.reuters.com/markets/us/futures-slip-last-trading-day-torrid-year-2022-12-30/",
+   "tier": "press"
+  },
+  {
+   "n": 21,
+   "title": "AI Index Report 2023, Chapter 4: The Economy",
+   "publisher": "Stanford HAI",
+   "date": "2023-04-03",
+   "locator": "Chapter Highlights, first item",
+   "url": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2023_chapter_4.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 22,
+   "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited",
+   "publisher": "NVIDIA",
+   "date": "2022-02-07",
+   "locator": "Paras 1 and 7",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited",
+   "tier": "primary"
+  },
+  {
+   "n": 23,
+   "title": "CFO Commentary, second quarter fiscal 2023 (Form 8-K, Exhibit 99.2)",
+   "publisher": "NVIDIA / SEC",
+   "date": "2022-08-24",
+   "locator": "Revenue by Market Platform table; Revenue; Gross Margin",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000136/q2fy23cfocommentary.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 24,
+   "title": "Chip stocks tumbled in 2022. How to play the sector in the new year",
+   "publisher": "CNBC",
+   "date": "2023-01-08",
+   "locator": "Para 1",
+   "url": "https://www.cnbc.com/2023/01/08/chip-stocks-tumbled-in-2022-how-to-play-the-sector-in-the-new-year.html",
+   "tier": "press"
+  },
+  {
+   "n": 25,
+   "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2023",
+   "publisher": "NVIDIA",
+   "date": "2022-11-16",
+   "locator": "Highlights: Data Center and Gaming",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2023",
+   "tier": "primary"
+  },
+  {
+   "n": 26,
+   "title": "Anthropic Raises Series B to build steerable, interpretable, robust AI systems",
+   "publisher": "Anthropic",
+   "date": "2022-04-29",
+   "locator": "Paras 1 and last",
+   "url": "https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai",
+   "tier": "primary"
+  },
+  {
+   "n": 27,
+   "title": "Debtors’ motion on sale of equity interests in Anthropic, Case No. 22-11068 (JTD)",
+   "publisher": "US Bankruptcy Court, D. Delaware (via Kroll)",
+   "date": "2024-02-03",
+   "locator": "Background, paras 1 and 4",
+   "url": "https://restructuring.ra.kroll.com/FTX/Home-DownloadPDF?id1=MzA1NzAzMA%3D%3D&id2=-1",
+   "tier": "primary"
+  },
+  {
+   "n": 28,
+   "title": "Inside Anthropic, the AI Company Betting That Safety Can Be a Winning Strategy",
+   "publisher": "TIME",
+   "date": "2024-05-30",
+   "locator": "Paras 1-3",
+   "url": "https://web.archive.org/web/20250715034502/https:/time.com/6980000/anthropic/",
+   "tier": "press"
+  },
+  {
+   "n": 29,
+   "title": "GitHub Copilot is generally available to all developers",
+   "publisher": "GitHub Blog",
+   "date": "2022-06-21",
+   "locator": "Standfirst; ‘The wait is over’, final paras",
+   "url": "https://github.blog/news-insights/product-news/github-copilot-is-generally-available-to-all-developers/",
+   "tier": "primary"
+  },
+  {
+   "n": 30,
+   "title": "Complaint, Doe 1 v. GitHub, Inc., No. 3:22-cv-06823",
+   "publisher": "US District Court, N.D. California",
+   "date": "2022-11-03",
+   "locator": "Page 1; paras 8-15",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.403220/gov.uscourts.cand.403220.1.0.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 31,
+   "title": "Exclusive: Russia’s attack on Ukraine halts half of world’s neon output for chips",
+   "publisher": "Reuters",
+   "date": "2022-03-11",
+   "locator": "Paras 1-3",
+   "url": "https://www.reuters.com/technology/exclusive-ukraine-halts-half-worlds-neon-output-chips-clouding-outlook-2022-03-11/",
+   "tier": "press"
+  },
+  {
+   "n": 32,
+   "title": "Deepfake video of Zelenskyy could be ‘tip of the iceberg’ in info war, experts warn",
+   "publisher": "NPR",
+   "date": "2022-03-16",
+   "locator": "Paras 1-4",
+   "url": "https://www.npr.org/2022/03/16/1087062648/deepfake-video-zelenskyy-experts-war-manipulation-ukraine-russia",
+   "tier": "press"
+  },
+  {
+   "n": 33,
+   "title": "State of AI Report 2022, slide 90",
+   "publisher": "State of AI",
+   "date": "2022-10-11",
+   "locator": "PDF page 90, text under headline",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2022.pdf#page=90",
+   "tier": "slide"
+  },
+  {
+   "n": 34,
+   "title": "Form 8-K, Item 8.01",
+   "publisher": "NVIDIA / SEC",
+   "date": "2022-08-26",
+   "locator": "Item 8.01, paras 1 and 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 35,
+   "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the People’s Republic of China (PRC)",
+   "publisher": "US Bureau of Industry and Security",
+   "date": "2022-10-07",
+   "locator": "Paras 1-4; rule items 1-8",
+   "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
+   "tier": "primary"
+  },
+  {
+   "n": 36,
+   "title": "China is slowing down its processors to comply with US sanctions, Nvidia unveils less-powerful chip for the same reason",
+   "publisher": "TechSpot, citing Reuters and FT",
+   "date": "2022-11-08",
+   "locator": "Final four paras",
+   "url": "https://www.techspot.com/news/96587-china-slows-down-processors-nvidia-unveils-less-powerful.html",
+   "tier": "press"
+  },
+  {
+   "n": 37,
+   "title": "Request for Consultations by China, WT/DS615/1",
+   "publisher": "World Trade Organization",
+   "date": "2022-12-15",
+   "locator": "Page 1 and para 10",
+   "url": "https://docs.wto.org/dol2fe/Pages/SS/directdoc.aspx?Open=True&filename=q%3A%2FWT%2FDS%2F615-1.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 38,
+   "title": "State of AI Report 2022, slide 91",
+   "publisher": "State of AI",
+   "date": "2022-10-11",
+   "locator": "PDF page 91, first paragraph",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2022.pdf#page=91",
+   "tier": "slide"
+  },
+  {
+   "n": 39,
+   "title": "State of AI Report 2022, slide 99",
+   "publisher": "State of AI",
+   "date": "2022-10-11",
+   "locator": "PDF page 99, first paragraph",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2022.pdf#page=99",
+   "tier": "slide"
+  },
+  {
+   "n": 40,
+   "title": "State of AI Report 2022, slide 59",
+   "publisher": "State of AI",
+   "date": "2022-10-11",
+   "locator": "PDF page 59, both bullets",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2022.pdf#page=59",
+   "tier": "slide"
+  },
+  {
+   "n": 41,
+   "title": "State of AI Report 2022, slide 108",
+   "publisher": "State of AI",
+   "date": "2022-10-11",
+   "locator": "PDF page 108, predictions 5 and 9",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2022.pdf#page=108",
+   "tier": "slide"
+  },
+  {
+   "n": 42,
+   "title": "Mark Zuckerberg’s Message to Meta Employees (Form 8-K, Exhibit 99.1)",
+   "publisher": "Meta / SEC",
+   "date": "2022-11-09",
+   "locator": "Paras 1 and 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000116/nov092022exhibit991.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 43,
+   "title": "Why Meta’s latest large language model survived only three days online",
+   "publisher": "MIT Technology Review",
+   "date": "2022-11-18",
+   "locator": "Paras 1, 7-9 and LeCun passage",
+   "url": "https://www.technologyreview.com/2022/11/18/1063487/meta-large-language-model-ai-only-survived-three-days-gpt-3-science/",
+   "tier": "press"
+  },
+  {
+   "n": 44,
+   "title": "Introducing ChatGPT",
+   "publisher": "OpenAI",
+   "date": "2022-11-30",
+   "locator": "Paras 1-3; Methods; Limitations",
+   "url": "https://openai.com/index/chatgpt/",
+   "tier": "primary"
+  },
+  {
+   "n": 45,
+   "title": "The inside story of how ChatGPT was built from the people who made it",
+   "publisher": "MIT Technology Review",
+   "date": "2023-03-03",
+   "locator": "Paras 1-2; Schulman and Leike remarks",
+   "url": "https://www.technologyreview.com/2023/03/03/1069311/inside-story-oral-history-how-chatgpt-built-openai/",
+   "tier": "press"
+  },
+  {
+   "n": 46,
+   "title": "This AI chatbot is dominating social media with its frighteningly good essays",
+   "publisher": "CNN Business",
+   "date": "2022-12-05",
+   "locator": "Para on Altman’s million-user tweet; closing para on cost",
+   "url": "https://www.cnn.com/2022/12/05/tech/chatgpt-trnd",
+   "tier": "press"
+  },
+  {
+   "n": 47,
+   "title": "Temporary policy: ChatGPT is banned (first version)",
+   "publisher": "Meta Stack Overflow",
+   "date": "2022-12-05",
+   "locator": "Paras 1-3",
+   "url": "https://meta.stackoverflow.com/revisions/421831/1",
+   "tier": "primary"
+  },
+  {
+   "n": 48,
+   "title": "Google execs warn company’s reputation could suffer if it moves too fast on AI-chat technology",
+   "publisher": "CNBC",
+   "date": "2022-12-13",
+   "locator": "Employee question; Dean’s remarks",
+   "url": "https://www.cnbc.com/2022/12/13/google-execs-warn-of-reputational-risk-with-chatgbt-like-tool.html",
+   "tier": "press"
+  },
+  {
+   "n": 49,
+   "title": "Google’s management has reportedly issued a ‘code red’ amid the rising popularity of the ChatGPT AI",
+   "publisher": "Business Insider, citing The New York Times",
+   "date": "2022-12-21",
+   "locator": "Paras 1-2",
+   "url": "https://www.businessinsider.com/google-management-issues-code-red-over-chatgpt-report-2022-12",
+   "tier": "press"
+  },
+  {
+   "n": 50,
+   "title": "Exclusive-ChatGPT owner OpenAI projects $1 billion in revenue by 2024 -sources",
+   "publisher": "Reuters via Euronews",
+   "date": "2022-12-15",
+   "locator": "Paras 4-6",
+   "url": "https://www.euronews.com/2022/12/15/openai-chatgpt",
+   "tier": "press"
+  },
+  {
+   "n": 51,
+   "title": "Provisions on the Administration of Deep Synthesis in Internet Information Services, Order No. 12 (in Chinese)",
+   "publisher": "Cyberspace Administration of China and two ministries",
+   "date": "2022-11-25",
+   "locator": "Article 17(1); Article 25",
+   "url": "https://www.gov.cn/zhengce/zhengceku/2022-12/12/content_5731431.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 52,
+   "title": "Artificial Intelligence Act: Council calls for promoting safe AI that respects fundamental rights",
+   "publisher": "Council of the EU",
+   "date": "2022-12-06",
+   "locator": "‘General purpose AI systems’; ‘Next steps’",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/12/06/artificial-intelligence-act-council-calls-for-promoting-safe-ai-that-respects-fundamental-rights/",
+   "tier": "primary"
+  }
+ ],
+ "segments": [
+  {
+   "name": "Research",
+   "count": 38,
+   "slides": [
+    {
+     "page": 12,
+     "to": 12,
+     "heading": "2021 Prediction: DeepMind’s breakthroughs in the physical sciences (1/3)"
+    },
+    {
+     "page": 13,
+     "to": 13,
+     "heading": "2021 Prediction: DeepMind’s breakthroughs in the physical sciences (2/3)"
+    },
+    {
+     "page": 14,
+     "to": 14,
+     "heading": "2021 Prediction: DeepMind’s breakthroughs in the physical sciences (3/3)"
+    },
+    {
+     "page": 15,
+     "to": 15,
+     "heading": "Reinforcement learning could be a core component of the next fusion breakthrough"
+    },
+    {
+     "page": 16,
+     "to": 16,
+     "heading": "Predicting the structure of the entire known proteome: what could this unlock next?"
+    },
+    {
+     "page": 17,
+     "to": 17,
+     "heading": "Language models for proteins: a familiar story of open source and scaled models"
+    },
+    {
+     "page": 18,
+     "to": 18,
+     "heading": "OpenCell: understanding protein localization with a little help from machine learning"
+    },
+    {
+     "page": 19,
+     "to": 19,
+     "heading": "Plastic recycling gets a much-needed ML-engineered enzyme"
+    },
+    {
+     "page": 20,
+     "to": 20,
+     "heading": "Beware of compounded errors: in science, ML in and garbage out?"
+    },
+    {
+     "page": 21,
+     "to": 21,
+     "heading": "OpenAI uses Minecraft as a testbed for computer-using agents"
+    },
+    {
+     "page": 22,
+     "to": 22,
+     "heading": "Corporate AI labs rush into AI for code research"
+    },
+    {
+     "page": 23,
+     "to": 23,
+     "heading": "Five years after the Transformer, there must be some efficient alternative, right... right?"
+    },
+    {
+     "page": 24,
+     "to": 24,
+     "heading": "Mathematical abilities of Language Models largely surpass expectations"
+    },
+    {
+     "page": 25,
+     "to": 25,
+     "heading": "Fast progress in LLM research renders benchmarks obsolete, but a BIG one comes to help"
+    },
+    {
+     "page": 26,
+     "to": 26,
+     "heading": "Ducking language model scaling laws: more data please"
+    },
+    {
+     "page": 27,
+     "to": 27,
+     "heading": "Ducking language model scaling laws: emergence"
+    },
+    {
+     "page": 28,
+     "to": 28,
+     "heading": "Teach a machine to fish: tool use as the next frontier?"
+    },
+    {
+     "page": 29,
+     "to": 29,
+     "heading": "Looking back: three eras of compute in machine learning"
+    },
+    {
+     "page": 30,
+     "to": 30,
+     "heading": "Diffusion models take over text-to-image generation and expand into other modalities"
+    },
+    {
+     "page": 31,
+     "to": 31,
+     "heading": "DALL-E 2, Imagen and Parti...the battle for text-to-image generation rages"
+    },
+    {
+     "page": 32,
+     "to": 32,
+     "heading": "The text-to-image diffusion model frenzy gives birth to new AI labs"
+    },
+    {
+     "page": 33,
+     "to": 33,
+     "heading": "The text-to-video generation race has started"
+    },
+    {
+     "page": 34,
+     "to": 34,
+     "heading": "Closed for 14 months: community-driven open sourcing of GPT et al."
+    },
+    {
+     "page": 35,
+     "to": 35,
+     "heading": "Closed for 15 months: community-driven open sourcing of DALL-E et al."
+    },
+    {
+     "page": 36,
+     "to": 36,
+     "heading": "Closed for 35 months: community-driven open sourcing of AlphaFold et al."
+    },
+    {
+     "page": 37,
+     "to": 37,
+     "heading": "LLMs empower robots to execute diverse and ambiguous instructions"
+    },
+    {
+     "page": 38,
+     "to": 38,
+     "heading": "2021 Prediction: in vision, convolutional networks want a fair fight with transformers..."
+    },
+    {
+     "page": 39,
+     "to": 39,
+     "heading": "...but the inevitable vision and language modeling unification continues..."
+    },
+    {
+     "page": 40,
+     "to": 40,
+     "heading": "2021 Prediction:...culminating in a single transformer to rule them all?"
+    },
+    {
+     "page": 41,
+     "to": 41,
+     "heading": "2021 Prediction: transformers for learning in world models in reinforcement learning"
+    },
+    {
+     "page": 42,
+     "to": 42,
+     "heading": "Transformers are becoming truly cross-modality"
+    },
+    {
+     "page": 43,
+     "to": 43,
+     "heading": "NeRFs expand into their own mature field of research"
+    },
+    {
+     "page": 44,
+     "to": 44,
+     "heading": "Treating bacterial infections by data-driven personalised selection of antibacterial agents"
+    },
+    {
+     "page": 45,
+     "to": 45,
+     "heading": "Interpreting small molecule mass spectra using transformers"
+    },
+    {
+     "page": 46,
+     "to": 46,
+     "heading": "Drug discovery, the flagship “AI for good” application, is not immune to misuse"
+    },
+    {
+     "page": 47,
+     "to": 47,
+     "heading": "Compared to US AI research, Chinese papers focus more on surveillance related-tasks. These include autonomy, object detection, tracking, scene understanding, ac"
+    },
+    {
+     "page": 48,
+     "to": 48,
+     "heading": "While US-based authors published more AI papers than Chinese peers in 2022, China and Chinese institutions are growing their output at a faster rate"
+    },
+    {
+     "page": 49,
+     "to": 49,
+     "heading": "The China-US AI research paper gap explodes if we include the Chinese-language database, China National Knowledge Infrastructure"
+    }
+   ],
+   "summary": [
+    "Diffusion models took the computer vision world by storm with impressive text-to-image generation capabilities.",
+    "AI attacks more science problems, ranging from plastic recycling, nuclear fusion reactor control, and natural product discovery.",
+    "Scaling laws refocus on data: perhaps model scale is not all that you need. Progress towards a single model to rule them all.",
+    "Community-driven open sourcing of large models happens at breakneck speed, empowering collectives to compete with large labs.",
+    "Inspired by neuroscience, AI research are starting to look like cognitive science in its approaches."
+   ]
+  },
+  {
+   "name": "Industry",
+   "count": 30,
+   "slides": [
+    {
+     "page": 51,
+     "to": 51,
+     "heading": "Do upstart AI chip companies still have a chance vs. NVIDIA’s GPU?"
+    },
+    {
+     "page": 52,
+     "to": 52,
+     "heading": "NVIDIA’s chips are the most popular in AI research papers...and by a massive margin"
+    },
+    {
+     "page": 53,
+     "to": 53,
+     "heading": "For NVIDIA, the V100 is most popular, and Graphcore is most used amongst challengers"
+    },
+    {
+     "page": 54,
+     "to": 54,
+     "heading": "NVIDIA fails to acquire Arm and grows its revenue 2.5x and valuation 2x during the deal"
+    },
+    {
+     "page": 55,
+     "to": 55,
+     "heading": "NVIDIA reaps rewards from investing in AI research tying up hardware and software"
+    },
+    {
+     "page": 56,
+     "to": 56,
+     "heading": "David teaming up with Goliath: training large models requires compute partnerships"
+    },
+    {
+     "page": 57,
+     "to": 57,
+     "heading": "In a gold rush for compute, companies build bigger than national supercomputers"
+    },
+    {
+     "page": 58,
+     "to": 58,
+     "heading": "The compounding effects of government contracting in AI"
+    },
+    {
+     "page": 59,
+     "to": 59,
+     "heading": "How should big tech deal with their language model consumer products?"
+    },
+    {
+     "page": 60,
+     "to": 60,
+     "heading": "DeepMind and OpenAI alums form new startups and Meta disbands its core AI group"
+    },
+    {
+     "page": 61,
+     "to": 61,
+     "heading": "Attention is all you need... to build your AI startup"
+    },
+    {
+     "page": 62,
+     "to": 62,
+     "heading": "AI coding assistants are deployed fast, with early signs of developer productivity gains"
+    },
+    {
+     "page": 63,
+     "to": 63,
+     "heading": "AI-first drug discovery companies have 18 assets in clinical trials, up from 0 in 2020"
+    },
+    {
+     "page": 64,
+     "to": 64,
+     "heading": "Can AI and compute bend the physical reality of clinical trial chokepoints?"
+    },
+    {
+     "page": 65,
+     "to": 65,
+     "heading": "Predicting the evolution of real-world covid variants using language models"
+    },
+    {
+     "page": 66,
+     "to": 66,
+     "heading": "The first regulatory approval for an autonomous AI-first medical imaging diagnostic"
+    },
+    {
+     "page": 67,
+     "to": 67,
+     "heading": "Universities are a hotbed for AI spinouts: the UK case study"
+    },
+    {
+     "page": 68,
+     "to": 68,
+     "heading": "Spinout.fyi: an open database to help founders and policymakers fix the spinout problem"
+    },
+    {
+     "page": 69,
+     "to": 69,
+     "heading": "As 5-year programmes in Berkeley and Stanford wrap up, what comes next?"
+    },
+    {
+     "page": 70,
+     "to": 70,
+     "heading": "In 2022, investment in startups using AI has slowed down along with the broader market"
+    },
+    {
+     "page": 71,
+     "to": 71,
+     "heading": "The drop in investment is most noticeable in megarounds"
+    },
+    {
+     "page": 72,
+     "to": 72,
+     "heading": "Public valuations have dropped in 2022, while private keep growing"
+    },
+    {
+     "page": 73,
+     "to": 73,
+     "heading": "The US leads by the number of AI unicorns, followed by China & the UK"
+    },
+    {
+     "page": 74,
+     "to": 74,
+     "heading": "Investment in the USA accounts for more than half of the worldwide VC"
+    },
+    {
+     "page": 75,
+     "to": 75,
+     "heading": "Enterprise software is the most invested category globally, while robotics captures the largest share of VC investment into AI"
+    },
+    {
+     "page": 76,
+     "to": 76,
+     "heading": "Acquisitions are on track to exceed the 2021 level"
+    },
+    {
+     "page": 77,
+     "to": 77,
+     "heading": "The number of exits in EU-27, Switzerland & Norway has already exceeded 2021 levels"
+    },
+    {
+     "page": 78,
+     "to": 78,
+     "heading": "Investment in SaaS startups & scaleups using AI is expected to reach $41.5B by the end of the year, down 33% from last year, but higher than in 2020"
+    },
+    {
+     "page": 79,
+     "to": 79,
+     "heading": "The combined EV of public and private SaaS startups & scaleups using AI now amounts to $2.3T, down 26% from last year, but still higher than in 2020"
+    },
+    {
+     "page": 80,
+     "to": 80,
+     "heading": "The combined EV of private SaaS startups & scaleups using AI keeps growing and has already reached $1.1T, up 12% from last year"
+    }
+   ],
+   "summary": [
+    "Have upstart AI semiconductor startups made a dent vs. NVIDIA? Usage statistics in AI research shows NVIDIA ahead by 20-100x.",
+    "Big tech companies expand their AI clouds and form large partnerships with A(G)I startups.",
+    "Hiring freezes and the disbanding of AI labs precipitates the formation of many startups from giants including DeepMind and OpenAI.",
+    "Major AI drug discovery companies have 18 clinical assets and the first CE mark is awarded for autonomous medical imaging diagnostics.",
+    "The latest in AI for code research is quickly translated by big tech and startups into commercial developer tools."
+   ]
+  },
+  {
+   "name": "Politics",
+   "count": 12,
+   "slides": [
+    {
+     "page": 82,
+     "to": 82,
+     "heading": "A widening compute chasm is separating industry from academia in large model AI"
+    },
+    {
+     "page": 83,
+     "to": 83,
+     "heading": "Slow progress in providing academics with more compute leaves others to act faster"
+    },
+    {
+     "page": 84,
+     "to": 84,
+     "heading": "The baton is passing from academia to decentralized research collectives"
+    },
+    {
+     "page": 85,
+     "to": 85,
+     "heading": "Stability AI is attempting a new paradigm in commercializable open-source AI"
+    },
+    {
+     "page": 86,
+     "to": 86,
+     "heading": "AI continues to be infused into a greater number of defense product categories"
+    },
+    {
+     "page": 87,
+     "to": 87,
+     "heading": "AI in defense gathers big funding momentum"
+    },
+    {
+     "page": 88,
+     "to": 88,
+     "heading": "Ukraine’s homegrown geospatial intelligence GIS Arta software is a sign of things to come"
+    },
+    {
+     "page": 89,
+     "to": 89,
+     "heading": "The Great Reshoring will be slow: US lags in new fab projects, which take years to build"
+    },
+    {
+     "page": 90,
+     "to": 90,
+     "heading": "The US CHIPS and Science Act of 2022: $250B for US semiconductor R&D and production"
+    },
+    {
+     "page": 91,
+     "to": 91,
+     "heading": "The US cuts China off from NVIDIA and AMD chips...will this spur Chinese AI R&D?"
+    },
+    {
+     "page": 92,
+     "to": 92,
+     "heading": "The EU advances with its plans to regulate AI"
+    },
+    {
+     "page": 93,
+     "to": 93,
+     "heading": "The EU aims at quick operationalization of the AI Act"
+    }
+   ],
+   "summary": [
+    "The chasm between academia and industry in large scale AI work is potentially beyond repair: almost 0% of work is done in academia.",
+    "Academia is passing the baton to decentralized research collectives funded by non-traditional sources.",
+    "The Great Reshoring of American semiconductor capabilities is kicked off in earnest, but geopolitical tensions are sky high.",
+    "AI continues to be infused into a greater number of defense product categories and defense AI startups receive even more funding."
+   ]
+  },
+  {
+   "name": "Safety",
+   "count": 12,
+   "slides": [
+    {
+     "page": 95,
+     "to": 95,
+     "heading": "While AI advances rapidly, the safety of highly-capable future systems remains unclear"
+    },
+    {
+     "page": 96,
+     "to": 96,
+     "heading": "The UK is taking the lead on acknowledging these uncertain but catastrophic risks"
+    },
+    {
+     "page": 97,
+     "to": 97,
+     "heading": "AI researchers increasingly believe that AI safety is a serious concern"
+    },
+    {
+     "page": 98,
+     "to": 98,
+     "heading": "AI safety is attracting more talent... yet remains extremely neglected"
+    },
+    {
+     "page": 99,
+     "to": 99,
+     "heading": "Funding secured, though trailing far behind what goes into capabilities"
+    },
+    {
+     "page": 100,
+     "to": 100,
+     "heading": "Language Model Alignment: Reinforcement Learning from Human Feedback (RLHF)"
+    },
+    {
+     "page": 101,
+     "to": 101,
+     "heading": "Language Model Alignment: Reinforcement Learning from Human Feedback"
+    },
+    {
+     "page": 102,
+     "to": 102,
+     "heading": "Language Model Alignment: Red Teaming"
+    },
+    {
+     "page": 103,
+     "to": 103,
+     "heading": "Mechanistic interpretability – can we reverse-engineer neural networks?"
+    },
+    {
+     "page": 104,
+     "to": 104,
+     "heading": "Goal misgeneralization – agents can learn the right skills but the wrong objective"
+    },
+    {
+     "page": 105,
+     "to": 105,
+     "heading": "Measuring moral behavior in artificial agents"
+    },
+    {
+     "page": 106,
+     "to": 106,
+     "heading": "Conjecture is the first well funded startup purely focusing on AGI alignment"
+    }
+   ],
+   "summary": [
+    "AI Safety research is seeing increased awareness, talent, and funding, but is still far behind that of capabilities research."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1117 @@
+{
+ "year": 2019,
+ "title": "The Model They Held Back",
+ "standfirst": "In 2019 an AI lab built a writing machine and at first withheld the full version, then went looking for someone to pay for bigger ones. By December companies, cities and governments were all deciding who could have what.",
+ "report": {
+  "issued": "2019-06-28",
+  "authors": "Nathan Benaich and Ian Hogarth",
+  "pages": 136,
+  "pdf": "https://www.stateof.ai/State-of-AI-Report-2019.pdf",
+  "summaryPage": null
+ },
+ "sections": [
+  {
+   "heading": "A model too risky to share",
+   "paragraphs": [
+    "On 14 February 2019, OpenAI, then a nonprofit lab, announced a program called GPT-2 and declined to hand it over. The lab said it feared “malicious applications,” such as fake news articles and automated spam.[1] Outsiders got a small version, less than a tenth the size of the real one.[2]",
+    "GPT-2 had been trained to do one thing: guess the next word, across 8 million web pages.[1] Trained only for that, it could also attempt translation and summaries that nobody had specifically taught it.[1] It was mostly a bigger copy of the previous model, with over ten times the parameters, the adjustable numbers in which a model stores what it learns.[1]",
+    "Many researchers were annoyed. Anima Anandkumar, who taught at Caltech and led machine-learning research at the chipmaker NVIDIA, wrote that OpenAI was using its clout to make the field “more closed and inaccessible.”[3] OpenAI called the decision an experiment and said it was not sure it was right.[1]"
+   ]
+  },
+  {
+   "heading": "Size needed a sponsor",
+   "paragraphs": [
+    "OpenAI expected such models to improve with more data and more computing power.[4] Its game-playing work pointed the same way. In April its bots beat the world champions at the video game Dota 2 after practicing against copies of themselves for 250 years of game time every day, or about ten years an hour.[5] The team concluded that what it had needed was scale.[6]",
+    "Scale had a bill. On 11 March OpenAI said it would need billions of dollars, and set up a company that could take investors’ money under the control of its nonprofit board.[7] The first investors’ returns were capped, generously, at 100 times what they put in.[8]",
+    "DeepMind, Alphabet’s London lab, lost £470 million in 2018, according to accounts signed in July 2019.[9] That is about £1.3 million a day. Most of its £1 billion of debt was owed to its own parent group.[10]",
+    "In June three academics priced the training of recent language models and warned that the computing came “at a high price not attainable to all who desire access.”[11]"
+   ]
+  },
+  {
+   "heading": "Who watches the labs",
+   "paragraphs": [
+    "Someone had to watch the firms making these decisions. Google named an outside ethics council in late March. Thousands of its employees signed a petition against one member, Kay Coles James of the conservative Heritage Foundation, over her comments about trans people and her organization’s skepticism of climate change. Another member resigned, and Google scrapped the council after little more than a week.[12]",
+    "On 8 April the European Commission backed seven requirements for trustworthy AI drawn up by an expert group, none of them binding.[13] On 14 May San Francisco’s supervisors voted eight to one to stop city agencies, police included, from using facial recognition.[14]",
+    "In June a US House committee held a hearing on deepfakes, video or audio faked with AI. A doctored clip of Speaker Nancy Pelosi had just drawn millions of views. It was “a crude manual manipulation,” the hearing was told, made without AI.[15]"
+   ]
+  },
+  {
+   "heading": "What the report saw on 28 June",
+   "paragraphs": [
+    "The second State of AI Report arrived in the middle of all this. A year earlier its authors had predicted that a major lab would stop publishing, and they offered GPT-2 as part of their evidence.[16] They noted that OpenAI still answered to a small board of investors and staff.[17] They forecast that a major AI company would substantially change its governance within a year.[18]",
+    "They also doubted several promised launches of driverless cars.[19] Twenty-six days later Cruise, General Motors’ self-driving company, gave up its end-of-year target, although it had raised $7.25 billion in the past year.[20] The report missed the deal that would change OpenAI by 24 days.[21]"
+   ]
+  },
+  {
+   "heading": "A billion dollars, and fifty thousand",
+   "paragraphs": [
+    "That deal was OpenAI’s. Its chief executive, Sam Altman, had spent 30 days negotiating the contract and held up his phone at a restaurant table to show the figure: “$1,000,000,000.”[22] The money was Microsoft’s, announced on 22 July, and Microsoft would become OpenAI’s exclusive cloud provider.[21] Altman said most of it would go on computing power, so much of the billion would travel back to Microsoft.[23]",
+    "Building a product was the obvious way to cover costs, OpenAI wrote, but would change its focus. It would license some technology instead.[21]",
+    "A month later, two recent master’s graduates from Brown University, Aaron Gokaslan and Vanya Cohen, released their own copy of the withheld GPT-2.[24] They had used about $50,000 of cloud computing, donated by Google.[25] Microsoft’s billion, which could be paid out over a decade or more, would have covered 20,000 such runs.[23] OpenAI knew of more than five other groups that had matched its work without publishing.[25] On 5 November it released the full model, reporting “no strong evidence of misuse so far.”[26]"
+   ]
+  },
+  {
+   "heading": "Washington withholds the parts",
+   "paragraphs": [
+    "Governments could withhold things too. In May the US Commerce Department put the Chinese telecoms giant Huawei on its Entity List, which meant American suppliers needed a license to sell to it.[27] On 9 October it added 28 more Chinese names: 20 police bodies and eight companies, among them the camera maker Hikvision and the face-recognition firms SenseTime and Megvii. The rule said they were implicated in repression and surveillance of Uighurs and other Muslim minorities in Xinjiang.[28]",
+    "Reuters called the ban on buying American components without approval “potentially crippling” for some of them.[29] Six weeks earlier Megvii had filed for a Hong Kong stock market listing, reportedly to raise at least $500 million.[30]",
+    "China had a lever of its own. In March NVIDIA had agreed to pay $6.9 billion for Mellanox, whose equipment links thousands of chips so they can work as one machine.[31] That mattered because the largest models no longer fit on a single chip. NVIDIA trained one on 512 of them that August, more than five times the size of GPT-2.[32] By late December the deal had cleared American and European regulators and was waiting on Beijing.[33]",
+    "NVIDIA’s data center revenue grew just 2% in the financial year that ended in January 2020.[34] Intel still bought the Israeli AI chipmaker Habana Labs in December for about $2 billion,[35] or $1.7 billion by its later annual report.[36]"
+   ]
+  },
+  {
+   "heading": "What had already got out",
+   "paragraphs": [
+    "Google had taken the opposite course from OpenAI with its own language model, BERT, giving it away in 2018. On 25 October it said BERT was now helping to interpret one in ten US searches in English. It read words in context, so a Brazilian asking about a visa “to” the US stopped getting results for Americans going to Brazil.[37]",
+    "Other products came with terms attached. Hundreds of people near Phoenix could be offered a Waymo taxi with nobody at the wheel, provided they had signed non-disclosure agreements.[38] In China the face-swapping app Zao went viral with a contract claiming “irrevocable, perpetual” rights to users’ content, then dropped the clause after an outcry. Regulators summoned its owner anyway.[39] In Hangzhou a law professor, Guo Bing, sued a safari park that had made face scans compulsory for entry; the park then offered visitors a choice of fingerprints or a face scan.[40]",
+    "In early November Guo’s case was still open.[40] Ursula von der Leyen, the new head of the European Commission, had promised AI legislation within 100 days of taking office.[41] NVIDIA had no answer from Beijing.[33] And OpenAI, which had said in March that it would work out how to earn a return only once it had created safe AI that matched human experts across fields, now had a billion-dollar preferred partner to help it sell some of what it made along the way.[42][21]"
+   ]
+  }
+ ],
+ "dates": [
+  {
+   "date": "2019-02-14",
+   "text": "OpenAI announces GPT-2 and withholds the full model",
+   "ref": 1
+  },
+  {
+   "date": "2019-03-11",
+   "text": "OpenAI creates a capped-profit company under its nonprofit",
+   "ref": 7
+  },
+  {
+   "date": "2019-03-11",
+   "text": "NVIDIA agrees to buy Mellanox for $6.9 billion",
+   "ref": 31
+  },
+  {
+   "date": "2019-04-04",
+   "text": "Google scraps its AI ethics council",
+   "ref": 12
+  },
+  {
+   "date": "2019-04-13",
+   "text": "OpenAI Five beats Dota 2 world champions OG",
+   "ref": 5
+  },
+  {
+   "date": "2019-05-14",
+   "text": "San Francisco bans city use of facial recognition",
+   "ref": 14
+  },
+  {
+   "date": "2019-05-15",
+   "text": "US announces Huawei will join the Entity List",
+   "ref": 27
+  },
+  {
+   "date": "2019-06-28",
+   "text": "State of AI Report 2019 is published",
+   "ref": 18
+  },
+  {
+   "date": "2019-07-22",
+   "text": "Microsoft announces a $1 billion investment in OpenAI",
+   "ref": 21
+  },
+  {
+   "date": "2019-07-24",
+   "text": "Cruise abandons its 2019 driverless launch",
+   "ref": 20
+  },
+  {
+   "date": "2019-08-22",
+   "text": "Two Brown graduates release a copy of GPT-2",
+   "ref": 24
+  },
+  {
+   "date": "2019-10-09",
+   "text": "US blacklists SenseTime, Megvii, Hikvision and 25 others",
+   "ref": 28
+  },
+  {
+   "date": "2019-10-25",
+   "text": "Google puts BERT into Search",
+   "ref": 37
+  },
+  {
+   "date": "2019-11-05",
+   "text": "OpenAI releases the full GPT-2",
+   "ref": 26
+  }
+ ],
+ "numbers": [
+  {
+   "value": "$1 billion",
+   "what": "Microsoft’s investment in OpenAI, announced 22 July",
+   "ref": 21
+  },
+  {
+   "value": "about $50,000",
+   "what": "Estimated cloud computing used by two graduates to recreate GPT-2",
+   "ref": 25
+  },
+  {
+   "value": "250 years a day",
+   "what": "Average Dota 2 practice by OpenAI Five. That is 10.4 years an hour",
+   "ref": 5
+  },
+  {
+   "value": "£470 million",
+   "what": "DeepMind’s 2018 loss, in accounts signed July 2019. That is £1.29 million a day",
+   "ref": 9
+  },
+  {
+   "value": "28",
+   "what": "Chinese bodies and companies added to the US Entity List on 9 October",
+   "ref": 28
+  },
+  {
+   "value": "1 in 10",
+   "what": "US English searches Google said BERT would help interpret",
+   "ref": 37
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "title": "Better language models and their implications",
+   "publisher": "OpenAI",
+   "date": "2019-02-14",
+   "locator": "Opening section, paragraph 2",
+   "url": "https://openai.com/index/better-language-models/",
+   "tier": "primary"
+  },
+  {
+   "n": 2,
+   "title": "Better language models and their implications",
+   "publisher": "OpenAI",
+   "date": "2019-05 (interim update section; page first published 2019-02-14)",
+   "locator": "Section ‘Staged release’, paragraph 2",
+   "url": "https://openai.com/index/better-language-models/",
+   "tier": "primary"
+  },
+  {
+   "n": 3,
+   "title": "AI researchers debate the ethics of sharing potentially harmful programs",
+   "publisher": "The Verge",
+   "date": "2019-02-21",
+   "locator": "Section ‘The arguments against OpenAI’s decision’, paragraph 3",
+   "url": "https://www.theverge.com/2019/2/21/18234500/ai-ethics-debate-researchers-harmful-programs-openai",
+   "tier": "press"
+  },
+  {
+   "n": 4,
+   "title": "Better language models and their implications",
+   "publisher": "OpenAI",
+   "date": "2019-02-14",
+   "locator": "Section ‘Zero-shot’, final paragraph",
+   "url": "https://openai.com/index/better-language-models/",
+   "tier": "primary"
+  },
+  {
+   "n": 5,
+   "title": "OpenAI Five defeats Dota 2 world champions",
+   "publisher": "OpenAI",
+   "date": "2019-04-15",
+   "locator": "Section ‘Compute’, paragraph 2",
+   "url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
+   "tier": "primary"
+  },
+  {
+   "n": 6,
+   "title": "OpenAI Five defeats Dota 2 world champions",
+   "publisher": "OpenAI",
+   "date": "2019-04-15",
+   "locator": "Section ‘Why Dota?’, paragraph 1",
+   "url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
+   "tier": "primary"
+  },
+  {
+   "n": 7,
+   "title": "OpenAI LP",
+   "publisher": "OpenAI",
+   "date": "2019-03-11",
+   "locator": "Opening section, paragraph 2",
+   "url": "https://openai.com/index/openai-lp/",
+   "tier": "primary"
+  },
+  {
+   "n": 8,
+   "title": "OpenAI LP",
+   "publisher": "OpenAI",
+   "date": "2019-03-11",
+   "locator": "Section ‘The mission comes first’, final paragraph",
+   "url": "https://openai.com/index/openai-lp/",
+   "tier": "primary"
+  },
+  {
+   "n": 9,
+   "title": "DeepMind Technologies Limited: Report and Financial Statements, year ended 31 December 2018 (scan of the Companies House filing)",
+   "publisher": "DeepMind Technologies Limited, hosted by gwern.net",
+   "date": "2019-07-25",
+   "locator": "Directors’ Report, ‘Results and dividends’",
+   "url": "https://gwern.net/doc/reinforcement-learning/deepmind/2018-deepmind-fullaccounts.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 10,
+   "title": "DeepMind losses mount as Google spends heavily to win AI arms race",
+   "publisher": "The Telegraph",
+   "date": "2019-08-07",
+   "locator": "Paragraphs 4-5",
+   "url": "https://www.telegraph.co.uk/technology/2019/08/07/deepmind-losses-mount-google-spends-heavily-win-ai-arms-race/",
+   "tier": "press"
+  },
+  {
+   "n": 11,
+   "title": "Energy and Policy Considerations for Deep Learning in NLP",
+   "publisher": "Strubell, Ganesh and McCallum, arXiv / ACL 2019",
+   "date": "2019-06-05",
+   "locator": "Section 5, ‘Academic researchers need equitable access to computation resources’",
+   "url": "https://arxiv.org/abs/1906.02243",
+   "tier": "primary"
+  },
+  {
+   "n": 12,
+   "title": "Exclusive: Google cancels AI ethics board in response to outcry",
+   "publisher": "Vox",
+   "date": "2019-04-04",
+   "locator": "Paragraphs 3-7, including Google’s statement",
+   "url": "https://www.vox.com/future-perfect/2019/4/4/18295933/google-cancels-ai-ethics-board",
+   "tier": "press"
+  },
+  {
+   "n": 13,
+   "title": "Building Trust in Human-Centric Artificial Intelligence, COM(2019) 168 final",
+   "publisher": "European Commission, EUR-Lex",
+   "date": "2019-04-08",
+   "locator": "Section 2.1, paragraph after the list of seven requirements",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52019DC0168",
+   "tier": "primary"
+  },
+  {
+   "n": 14,
+   "title": "San Francisco passes city government ban on facial recognition tech",
+   "publisher": "TechCrunch",
+   "date": "2019-05-14",
+   "locator": "Paragraphs 1-5",
+   "url": "https://techcrunch.com/2019/05/14/san-francisco-facial-recognition-ban/",
+   "tier": "press"
+  },
+  {
+   "n": 15,
+   "title": "National Security Challenges of Artificial Intelligence, Manipulated Media, and ‘Deepfakes’: hearing transcript",
+   "publisher": "U.S. House Permanent Select Committee on Intelligence",
+   "date": "2019-06-13",
+   "locator": "Opening statement, passage on the Pelosi video",
+   "url": "https://docs.house.gov/meetings/IG/IG00/20190613/109620/HHRG-116-IG00-Transcript-20190613.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 16,
+   "title": "State of AI Report 2019: review of 2018 predictions",
+   "publisher": "State of AI Report",
+   "date": "2019-06-28",
+   "locator": "PDF page 8",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2019.pdf#page=8",
+   "tier": "slide"
+  },
+  {
+   "n": 17,
+   "title": "State of AI Report 2019: early experiments with ethics boards",
+   "publisher": "State of AI Report",
+   "date": "2019-06-28",
+   "locator": "PDF page 98, third bullet",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2019.pdf#page=98",
+   "tier": "slide"
+  },
+  {
+   "n": 18,
+   "title": "State of AI Report 2019: 6 predictions for the next 12 months",
+   "publisher": "State of AI Report",
+   "date": "2019-06-28",
+   "locator": "PDF page 131, prediction 6",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2019.pdf#page=131",
+   "tier": "slide"
+  },
+  {
+   "n": 19,
+   "title": "State of AI Report 2019: missed launch dates",
+   "publisher": "State of AI Report",
+   "date": "2019-06-28",
+   "locator": "PDF page 72",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2019.pdf#page=72",
+   "tier": "slide"
+  },
+  {
+   "n": 20,
+   "title": "The Next Steps to Scale Start in San Francisco",
+   "publisher": "Cruise (Dan Ammann)",
+   "date": "2019-07-24",
+   "locator": "Building blocks section, paragraph 3; ‘Accelerated testing and safety validation’",
+   "url": "https://medium.com/cruise/the-next-steps-to-scale-start-in-san-francisco-713315f3a142",
+   "tier": "primary"
+  },
+  {
+   "n": 21,
+   "title": "Microsoft invests in and partners with OpenAI to support us building beneficial AGI",
+   "publisher": "OpenAI",
+   "date": "2019-07-22",
+   "locator": "Paragraph 4",
+   "url": "https://openai.com/index/microsoft-invests-in-and-partners-with-openai/",
+   "tier": "primary"
+  },
+  {
+   "n": 22,
+   "title": "With $1 Billion From Microsoft, an A.I. Lab Wants to Mimic the Brain",
+   "publisher": "The New York Times",
+   "date": "2019-07-22",
+   "locator": "Paragraphs 1-2",
+   "url": "https://www.nytimes.com/2019/07/22/technology/open-ai-microsoft.html",
+   "tier": "press"
+  },
+  {
+   "n": 23,
+   "title": "How $1bn from Microsoft could help to mimic the brain",
+   "publisher": "The Irish Times (syndicating The New York Times)",
+   "date": "2019-08-01",
+   "locator": "Paragraphs on computing power and payment timing",
+   "url": "https://www.irishtimes.com/business/innovation/how-1bn-from-microsoft-could-help-to-mimic-the-brain-1.3970784",
+   "tier": "press"
+  },
+  {
+   "n": 24,
+   "title": "OpenGPT-2: We Replicated GPT-2 Because You Can Too",
+   "publisher": "Aaron Gokaslan and Vanya Cohen, Medium",
+   "date": "2019-08-22",
+   "locator": "Section ‘Replication’, paragraphs 1 and 4",
+   "url": "https://medium.com/@vanya_cohen/opengpt-2-we-replicated-gpt-2-because-you-can-too-45e34e6d36dc",
+   "tier": "primary"
+  },
+  {
+   "n": 25,
+   "title": "OpenAI Said Its Code Was Risky. Two Grads Re-Created It Anyway",
+   "publisher": "WIRED",
+   "date": "2019-08-26",
+   "locator": "Paragraphs 3 and 9",
+   "url": "https://www.wired.com/story/dangerous-ai-open-source/",
+   "tier": "press"
+  },
+  {
+   "n": 26,
+   "title": "GPT-2: 1.5B release",
+   "publisher": "OpenAI",
+   "date": "2019-11-05",
+   "locator": "‘Our findings’, item 4",
+   "url": "https://openai.com/index/gpt-2-1-5b-release/",
+   "tier": "primary"
+  },
+  {
+   "n": 27,
+   "title": "Department of Commerce Announces the Addition of Huawei Technologies Co. Ltd. to the Entity List",
+   "publisher": "U.S. Department of Commerce",
+   "date": "2019-05-15",
+   "locator": "Paragraphs 1-2",
+   "url": "https://2017-2021.commerce.gov/news/press-releases/2019/05/department-commerce-announces-addition-huawei-technologies-co-ltd.html",
+   "tier": "primary"
+  },
+  {
+   "n": 28,
+   "title": "Addition of Certain Entities to the Entity List",
+   "publisher": "Federal Register",
+   "date": "2019-10-09",
+   "locator": "‘Additions to the Entity List’, paragraphs 3-5",
+   "url": "https://www.federalregister.gov/documents/2019/10/09/2019-22210/addition-of-certain-entities-to-the-entity-list",
+   "tier": "primary"
+  },
+  {
+   "n": 29,
+   "title": "U.S. expands blacklist to include China’s top AI startups ahead of trade talks",
+   "publisher": "Reuters",
+   "date": "2019-10-09",
+   "locator": "Paragraphs 2-3",
+   "url": "https://www.reuters.com/article/business/us-expands-blacklist-to-include-chinas-top-ai-startups-ahead-of-trade-talks-idUSKBN1WM25L/",
+   "tier": "press"
+  },
+  {
+   "n": 30,
+   "title": "Chinese AI start-up Megvii files for Hong Kong IPO of at least $500 million",
+   "publisher": "Reuters",
+   "date": "2019-08-26",
+   "locator": "Paragraphs 1-2",
+   "url": "https://www.reuters.com/article/us-megvii-ipo/chinese-ai-start-up-megvii-files-for-hong-kong-ipo-of-at-least-500-million-idUSKCN1VG05I/",
+   "tier": "press"
+  },
+  {
+   "n": 31,
+   "title": "NVIDIA to Acquire Mellanox for $6.9 Billion",
+   "publisher": "NVIDIA",
+   "date": "2019-03-11",
+   "locator": "Paragraph 1 and Jensen Huang quote",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-to-acquire-mellanox-for-6-9-billion",
+   "tier": "primary"
+  },
+  {
+   "n": 32,
+   "title": "MegatronLM: Training Billion+ Parameter Language Models Using GPU Model Parallelism",
+   "publisher": "NVIDIA",
+   "date": "2019-08-13",
+   "locator": "Paragraph 2",
+   "url": "https://research.nvidia.com/labs/adlr/MegatronLM/",
+   "tier": "primary"
+  },
+  {
+   "n": 33,
+   "title": "Mellanox Technologies Form 8-K",
+   "publisher": "U.S. SEC",
+   "date": "2019-12-19",
+   "locator": "Item 8.01, paragraph 2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356104/000119312519319160/d823202d8k.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 34,
+   "title": "NVIDIA CFO commentary, fourth quarter fiscal 2020 (year ended 26 January 2020)",
+   "publisher": "U.S. SEC, Form 8-K exhibit",
+   "date": "2020-02-13",
+   "locator": "Table ‘Revenue by Market Platform’, full year, and Data Center paragraph",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000007/q4fy20cfocommentary.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 35,
+   "title": "Intel Acquires Artificial Intelligence Chipmaker Habana Labs",
+   "publisher": "Intel",
+   "date": "2019-12-16",
+   "locator": "Paragraph 1",
+   "url": "https://www.intc.com/news-events/press-releases/detail/30/intel-acquires-artificial-intelligence-chipmaker-habana-labs",
+   "tier": "primary"
+  },
+  {
+   "n": 36,
+   "title": "Intel Form 10-K for fiscal 2019, Note 11: Acquisitions and Divestitures",
+   "publisher": "U.S. SEC",
+   "date": "2020",
+   "locator": "Note 11, ‘Habana Labs’",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086320000011/R19.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 37,
+   "title": "Understanding searches better than ever before",
+   "publisher": "Google",
+   "date": "2019-10-25",
+   "locator": "Section ‘Cracking your queries’, paragraphs 1 and 4",
+   "url": "https://blog.google/products-and-platforms/products/search/search-language-understanding-bert/",
+   "tier": "primary"
+  },
+  {
+   "n": 38,
+   "title": "Hailing a driverless ride in a Waymo",
+   "publisher": "TechCrunch",
+   "date": "2019-11-01",
+   "locator": "Paragraph beginning ‘There are, of course, caveats’",
+   "url": "https://techcrunch.com/2019/11/01/hailing-a-driverless-ride-in-a-waymo/",
+   "tier": "press"
+  },
+  {
+   "n": 39,
+   "title": "Regulator raps Momo over deepfake app Zao’s data collection",
+   "publisher": "TechNode",
+   "date": "2019-09-04",
+   "locator": "Lead and ‘Context’ bullets",
+   "url": "https://technode.com/2019/09/04/regulator-raps-momo-over-deepfake-app-zaos-data-collection/",
+   "tier": "press"
+  },
+  {
+   "n": 40,
+   "title": "China facial recognition: Law professor sues wildlife park",
+   "publisher": "BBC News",
+   "date": "2019-11-08",
+   "locator": "Section ‘What happened at the park?’",
+   "url": "https://www.bbc.com/news/world-asia-china-50324342",
+   "tier": "press"
+  },
+  {
+   "n": 41,
+   "title": "A Union that strives for more: Political Guidelines for the Next European Commission 2019-2024",
+   "publisher": "European Parliament library copy",
+   "date": "2019-07-16",
+   "locator": "Section 3, ‘A Europe fit for the digital age’",
+   "url": "https://www.europarl.europa.eu/resources/library/media/20190716RES57231/20190716RES57231.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 42,
+   "title": "OpenAI LP",
+   "publisher": "OpenAI",
+   "date": "2019-03-11",
+   "locator": "Section ‘What OpenAI does’, paragraph 1",
+   "url": "https://openai.com/index/openai-lp/",
+   "tier": "primary"
+  }
+ ],
+ "segments": [
+  {
+   "name": "Research",
+   "count": 31,
+   "slides": [
+    {
+     "page": 10,
+     "to": 10,
+     "heading": "Reinforcement learning (RL) conquers new territory: Montezuma’s Revenge"
+    },
+    {
+     "page": 11,
+     "to": 11,
+     "heading": "RL conquers new territory: StarCraft II"
+    },
+    {
+     "page": 12,
+     "to": 12,
+     "heading": "RL conquers new territory: Quake III Arena Capture the Flag"
+    },
+    {
+     "page": 13,
+     "to": 14,
+     "heading": "RL conquers new territory: OpenAI Five improves even further"
+    },
+    {
+     "page": 15,
+     "to": 15,
+     "heading": "What’s next in RL: Play-driven learning for robots"
+    },
+    {
+     "page": 16,
+     "to": 16,
+     "heading": "What’s next in RL: Learning dexterity using simulation and the world real"
+    },
+    {
+     "page": 17,
+     "to": 17,
+     "heading": "What’s next in RL: Curiosity-driven exploration"
+    },
+    {
+     "page": 18,
+     "to": 18,
+     "heading": "What’s next in RL: Learning dynamics models for online planning"
+    },
+    {
+     "page": 19,
+     "to": 19,
+     "heading": "What’s next in RL: Moving research into production environments"
+    },
+    {
+     "page": 20,
+     "to": 20,
+     "heading": "ML for life science: AlphaFold predicts de novo 3D structure of folded proteins"
+    },
+    {
+     "page": 21,
+     "to": 22,
+     "heading": "A big year in natural language processing: Pretrained language models"
+    },
+    {
+     "page": 23,
+     "to": 23,
+     "heading": "A big year in natural language processing: Researchers start sniffing GLUE"
+    },
+    {
+     "page": 24,
+     "to": 24,
+     "heading": "A big year in natural language processing: Machine translation without bitexts"
+    },
+    {
+     "page": 25,
+     "to": 25,
+     "heading": "Endowing common sense reasoning to natural language models: Is text really enough?"
+    },
+    {
+     "page": 26,
+     "to": 26,
+     "heading": "A growing interest in federated learning (FL) for real-world products"
+    },
+    {
+     "page": 27,
+     "to": 27,
+     "heading": "Increasing emphasis on data privacy and protecting deployed ML systems from attacks"
+    },
+    {
+     "page": 28,
+     "to": 28,
+     "heading": "Deep learning in medicine: Diagnosing eye disease"
+    },
+    {
+     "page": 29,
+     "to": 29,
+     "heading": "Deep learning in medicine: Detecting and classifying cardiac arrhythmia using ECGs"
+    },
+    {
+     "page": 30,
+     "to": 30,
+     "heading": "Deep learning in medicine: The bigger the dataset, the better the model?"
+    },
+    {
+     "page": 31,
+     "to": 31,
+     "heading": "Deep learning in medicine: Neural networks decode your thoughts from brain waves"
+    },
+    {
+     "page": 32,
+     "to": 32,
+     "heading": "Deep learning in medicine: Neural networks can restore limb control for the disabled"
+    },
+    {
+     "page": 33,
+     "to": 33,
+     "heading": "Machines learn how to synthesise chemical molecules"
+    },
+    {
+     "page": 34,
+     "to": 34,
+     "heading": "AutoML: Evolutionary algorithms for neural network architecture and hyperparameters"
+    },
+    {
+     "page": 35,
+     "to": 35,
+     "heading": "AutoML: Designing resource-constrained networks with real device performance feedback"
+    },
+    {
+     "page": 36,
+     "to": 36,
+     "heading": "State of the art in GANs continues to evolve: From grainy to GANgsta"
+    },
+    {
+     "page": 37,
+     "to": 37,
+     "heading": "State of the art in GANs continues to evolve: From faces to (small) full-body synthesis"
+    },
+    {
+     "page": 38,
+     "to": 38,
+     "heading": "After image and video manipulation comes realistic speech synthesis"
+    },
+    {
+     "page": 39,
+     "to": 39,
+     "heading": "Learning the 3D shape of objects from a single image"
+    },
+    {
+     "page": 40,
+     "to": 40,
+     "heading": "Analysis of 16,625 AI papers over 25 years shows immense growth in publication output with machine learning and reinforcement learning being the most popular to"
+    }
+   ],
+   "summary": []
+  },
+  {
+   "name": "Talent",
+   "count": 13,
+   "slides": [
+    {
+     "page": 42,
+     "to": 42,
+     "heading": "Google continues its dominance at NeurIPS 2018, a premier academic AI conference"
+    },
+    {
+     "page": 43,
+     "to": 43,
+     "heading": "88% of 4,000 researchers who published papers at NeurIPS, ICML or ICLR were men"
+    },
+    {
+     "page": 44,
+     "to": 44,
+     "heading": "Compensation of senior engineers at large tech companies is approaching $1,000,000"
+    },
+    {
+     "page": 45,
+     "to": 45,
+     "heading": "At the other end of the spectrum, there’s huge growth in $1.47/hour data labelling jobs"
+    },
+    {
+     "page": 46,
+     "to": 46,
+     "heading": "Pioneers of neural networks win Turing Award, the highest award in computer science"
+    },
+    {
+     "page": 47,
+     "to": 47,
+     "heading": "Europe publishes the most AI papers, but only China’s average citation rate is growing"
+    },
+    {
+     "page": 48,
+     "to": 48,
+     "heading": "New $1 billion investment in computing & AI at MIT: Shifting gears for new generations"
+    },
+    {
+     "page": 49,
+     "to": 49,
+     "heading": "University course enrollment in AI is growing, particularly in China"
+    },
+    {
+     "page": 50,
+     "to": 50,
+     "heading": "Gender diversity of AI professors and students is still far off being on an equal footing"
+    },
+    {
+     "page": 51,
+     "to": 51,
+     "heading": "This contributes to a 71% male dominated AI applicant pool in the US"
+    },
+    {
+     "page": 52,
+     "to": 53,
+     "heading": "Element.AI talent survey 2019"
+    },
+    {
+     "page": 54,
+     "to": 54,
+     "heading": "But is the trend of hiring AI researchers into companies slowing down now?"
+    }
+   ],
+   "summary": []
+  },
+  {
+   "name": "Industry",
+   "count": 37,
+   "slides": [
+    {
+     "page": 56,
+     "to": 56,
+     "heading": "Global venture capital investments in AI themes grow at a clip to reach >$27B/year"
+    },
+    {
+     "page": 57,
+     "to": 57,
+     "heading": "Big tech companies continue to gobble up AI-first startups"
+    },
+    {
+     "page": 58,
+     "to": 58,
+     "heading": "Spotlight on companies we featured in last year’s State of AI:"
+    },
+    {
+     "page": 59,
+     "to": 59,
+     "heading": "Robotic process automation: An overnight enterprise success (15 years in the making)"
+    },
+    {
+     "page": 60,
+     "to": 60,
+     "heading": "Robotics in the real world: Cleaning and in-store operations"
+    },
+    {
+     "page": 61,
+     "to": 61,
+     "heading": "Robotics in the real world: From learning to walk to jumping around a parkour course"
+    },
+    {
+     "page": 62,
+     "to": 62,
+     "heading": "Robots making more robots: Big incumbents making moves"
+    },
+    {
+     "page": 63,
+     "to": 63,
+     "heading": "Robots making more robots: Full-stack startups enter the manufacturing market"
+    },
+    {
+     "page": 64,
+     "to": 64,
+     "heading": "Robots-enabled supply chains: Omni-channel, automated fulfillment"
+    },
+    {
+     "page": 65,
+     "to": 65,
+     "heading": "U.S. factories are installing record numbers of robots"
+    },
+    {
+     "page": 66,
+     "to": 66,
+     "heading": "Amazon is massively scaling its physical fulfilment infrastructure"
+    },
+    {
+     "page": 67,
+     "to": 67,
+     "heading": "Amazon rolls out more warehouse robots for fulfilment and sorting"
+    },
+    {
+     "page": 68,
+     "to": 68,
+     "heading": "Self-driving cars are now a game for multi-billion dollar balance sheets"
+    },
+    {
+     "page": 69,
+     "to": 69,
+     "heading": "While live AV pilots grow in California and around the world, several players retreat"
+    },
+    {
+     "page": 70,
+     "to": 70,
+     "heading": "Waymo drove >1M miles in 2018, 2.8x next best (GM Cruise) and 16x 3rd best (Apple)!"
+    },
+    {
+     "page": 71,
+     "to": 71,
+     "heading": "Nonetheless, self-driving mileage accrual in California is still microscopic vs. all drivers"
+    },
+    {
+     "page": 72,
+     "to": 72,
+     "heading": "Leading to several missed launch dates and lots of silence from other players"
+    },
+    {
+     "page": 73,
+     "to": 77,
+     "heading": "Demand forecasting"
+    },
+    {
+     "page": 78,
+     "to": 78,
+     "heading": "Reading machines are improving and proliferating"
+    },
+    {
+     "page": 79,
+     "to": 79,
+     "heading": "Reading machines: Augmenting professional analysts"
+    },
+    {
+     "page": 80,
+     "to": 80,
+     "heading": "Healthcare: The US FDA cleared 3 AI-based diagnostic products in the last 12 months"
+    },
+    {
+     "page": 81,
+     "to": 82,
+     "heading": "Healthcare: Pharma companies partner with AI-driven drug development companies"
+    },
+    {
+     "page": 83,
+     "to": 83,
+     "heading": "Nutrition: Using genetic, metabolomic, metagenomic and meal-context information from 1,100 study participants to predict individuals’ metabolic response to food"
+    },
+    {
+     "page": 84,
+     "to": 85,
+     "heading": "Patenting in AI"
+    },
+    {
+     "page": 86,
+     "to": 86,
+     "heading": "Big tech companies monetise cloud computation, but not their hosted AI services"
+    },
+    {
+     "page": 87,
+     "to": 87,
+     "heading": "AI hardware: A flourishing, global landscape of giants and startups"
+    },
+    {
+     "page": 88,
+     "to": 88,
+     "heading": "AI hardware: Benchmarking the performance of mobile chipsets for AI tasks"
+    },
+    {
+     "page": 89,
+     "to": 89,
+     "heading": "AI hardware: Benchmarking the performance of mobile handsets for AI tasks"
+    },
+    {
+     "page": 90,
+     "to": 91,
+     "heading": "AI hardware: Pushing compute and competition to the edge"
+    },
+    {
+     "page": 92,
+     "to": 92,
+     "heading": "5G as the backbone of ubiquitous connectivity and AI computation"
+    }
+   ],
+   "summary": []
+  },
+  {
+   "name": "Politics",
+   "count": 25,
+   "slides": [
+    {
+     "page": 94,
+     "to": 94,
+     "heading": "Public Attitudes to AI"
+    },
+    {
+     "page": 95,
+     "to": 95,
+     "heading": "Public Attitudes to AI: Warfare and double standards"
+    },
+    {
+     "page": 96,
+     "to": 96,
+     "heading": "Public Attitudes to AI: Governance"
+    },
+    {
+     "page": 97,
+     "to": 97,
+     "heading": "Public Attitudes to AI: Ethics in companies"
+    },
+    {
+     "page": 98,
+     "to": 98,
+     "heading": "But early experiments with ethics boards have run into difficulties"
+    },
+    {
+     "page": 99,
+     "to": 99,
+     "heading": "Public Attitudes to AI: high level machine intelligence is just 9 years off..."
+    },
+    {
+     "page": 100,
+     "to": 100,
+     "heading": "Public Attitudes to AI: Enthusiasm by demographic"
+    },
+    {
+     "page": 101,
+     "to": 102,
+     "heading": "Public Attitudes to AI: Governance"
+    },
+    {
+     "page": 103,
+     "to": 103,
+     "heading": "AI Nationalism: “AI made in Germany”"
+    },
+    {
+     "page": 104,
+     "to": 104,
+     "heading": "AI Nationalism: Finland’s ‘1 percent’ AI Scheme"
+    },
+    {
+     "page": 105,
+     "to": 105,
+     "heading": "AI Federalism: EU AI Plan"
+    },
+    {
+     "page": 106,
+     "to": 106,
+     "heading": "AI Nationalism: Update on the U.S."
+    },
+    {
+     "page": 107,
+     "to": 107,
+     "heading": "US export controls create problems at a large international machine learning conference"
+    },
+    {
+     "page": 108,
+     "to": 108,
+     "heading": "AI and dual use issues: Project Maven"
+    },
+    {
+     "page": 109,
+     "to": 109,
+     "heading": "AI and dual use issues: Xinjiang surveillance & Western researchers"
+    },
+    {
+     "page": 110,
+     "to": 110,
+     "heading": "New challenges: Mass surveillance growing in technical sophistication"
+    },
+    {
+     "page": 111,
+     "to": 111,
+     "heading": "New challenges: Weaponizing natural language processing"
+    },
+    {
+     "page": 112,
+     "to": 112,
+     "heading": "New challenges: DeepFakes hit the political agenda"
+    },
+    {
+     "page": 113,
+     "to": 113,
+     "heading": "An interesting new idea: Responsible AI licenses"
+    },
+    {
+     "page": 114,
+     "to": 114,
+     "heading": "In response to criticism Google starts to reduce gender bias in Google Translate"
+    },
+    {
+     "page": 115,
+     "to": 115,
+     "heading": "Researchers at ACLU find gender and racial bias in Amazon’s Rekognition algorithm"
+    },
+    {
+     "page": 116,
+     "to": 116,
+     "heading": "Andrew Yang’s presidential bid focuses on AI and proposes a universal basic income"
+    },
+    {
+     "page": 117,
+     "to": 117,
+     "heading": "Many new institutions and think tanks focused on ethical issues in AI"
+    },
+    {
+     "page": 118,
+     "to": 118,
+     "heading": "Georgetown’s Centre for Security and Emerging Technology is a significant development"
+    }
+   ],
+   "summary": []
+  },
+  {
+   "name": "China",
+   "count": 10,
+   "slides": [
+    {
+     "page": 120,
+     "to": 120,
+     "heading": "UX of face recognition: Reducing the friction of everyday consumer use cases"
+    },
+    {
+     "page": 121,
+     "to": 121,
+     "heading": "Chinese internet companies expand into farming"
+    },
+    {
+     "page": 122,
+     "to": 122,
+     "heading": "China corporate R&D spending is growing fast but significant lags in market share"
+    },
+    {
+     "page": 123,
+     "to": 123,
+     "heading": "China is (slowly) ramping up on its semiconductor trade deficit"
+    },
+    {
+     "page": 124,
+     "to": 124,
+     "heading": "China sees increasing industrial automation and job displacement"
+    },
+    {
+     "page": 125,
+     "to": 125,
+     "heading": "Robots are driving automated warehousing in China"
+    },
+    {
+     "page": 126,
+     "to": 126,
+     "heading": "Despite trade tensions, Chinese companies continue to IPO on US public market"
+    },
+    {
+     "page": 127,
+     "to": 127,
+     "heading": "Chinese groups own the most patents, but only 23% were “invention patents” in 2017"
+    },
+    {
+     "page": 128,
+     "to": 128,
+     "heading": "Chinese inventors let the majority of their patents lapse 5 years after they’re granted"
+    },
+    {
+     "page": 129,
+     "to": 129,
+     "heading": "China is publishing more high impact machine learning academic research"
+    }
+   ],
+   "summary": []
+  }
+ ]
+}

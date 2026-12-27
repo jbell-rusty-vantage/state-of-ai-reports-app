@@ -1,0 +1,597 @@
+{
+ "summary": [
+  {
+   "name": "Research",
+   "rows": [
+    {
+     "theirs": "Diffusion models took the computer vision world by storm with impressive text-to-image generation capabilities.",
+     "ours": "How a model was released mattered as much as how well it drew. Google kept Imagen to itself, OpenAI ran DALL·E as a service, and Stability AI let people download the whole thing.",
+     "slide": 35,
+     "sources": []
+    },
+    {
+     "theirs": "AI attacks more science problems, ranging from plastic recycling, nuclear fusion reactor control, and natural product discovery.",
+     "ours": "The firmest results came where an answer could be checked. DeepMind’s AlphaTensor found faster ways to multiply grids of numbers, and each one can be proved correct. A new drug has to wait for patients.",
+     "slide": 63,
+     "sources": [
+      {
+       "title": "Discovering novel algorithms with AlphaTensor",
+       "publisher": "DeepMind, 5 October 2022",
+       "locator": "Opening paragraphs",
+       "url": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/"
+      }
+     ]
+    },
+    {
+     "theirs": "Scaling laws refocus on data: perhaps model scale is not all that you need. Progress towards a single model to rule them all.",
+     "ours": "DeepMind trained a model a quarter the size of its own Gopher on more than four times the text. The smaller one scored higher.",
+     "slide": 26,
+     "sources": []
+    },
+    {
+     "theirs": "Community-driven open sourcing of large models happens at breakneck speed, empowering collectives to compete with large labs.",
+     "ours": "The gap between a closed model and an open one shrank to months. The open models still needed someone to pay for a very large computer.",
+     "slide": 35,
+     "sources": [
+      {
+       "title": "The Technology Behind BLOOM Training",
+       "publisher": "Hugging Face, 14 July 2022",
+       "locator": "Hardware and acknowledgements",
+       "url": "https://huggingface.co/blog/bloom-megatron-deepspeed"
+      }
+     ]
+    },
+    {
+     "theirs": "Inspired by neuroscience, AI research are starting to look like cognitive science in its approaches.",
+     "ours": "We can’t test this one. No later slide in the report picks the idea up again.",
+     "slide": null,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "name": "Industry",
+   "rows": [
+    {
+     "theirs": "Have upstart AI semiconductor startups made a dent vs. NVIDIA? Usage statistics in AI research shows NVIDIA ahead by 20-100x.",
+     "ours": "Counting papers shows what researchers used, not what companies bought. NVIDIA’s sales tell the rest, and its data center sales more than quadrupled in two years.",
+     "slide": 52,
+     "sources": []
+    },
+    {
+     "theirs": "Big tech companies expand their AI clouds and form large partnerships with A(G)I startups.",
+     "ours": "The largest of these came three months after the report, when Microsoft announced a multiyear, multibillion-dollar investment in OpenAI.",
+     "slide": null,
+     "sources": [
+      {
+       "title": "Microsoft and OpenAI extend partnership",
+       "publisher": "Microsoft, 23 January 2023",
+       "locator": "Opening two paragraphs",
+       "url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/"
+      }
+     ]
+    },
+    {
+     "theirs": "Hiring freezes and the disbanding of AI labs precipitates the formation of many startups from giants including DeepMind and OpenAI.",
+     "ours": "Some of the founders went back. By August 2024 Microsoft had hired much of Inflection, Amazon had taken on the team at Adept, and the founders of Character.AI were returning to Google.",
+     "slide": null,
+     "sources": [
+      {
+       "title": "Google, Microsoft and Amazon hire start-up founders",
+       "publisher": "Fortune, 2 August 2024",
+       "locator": "Opening paragraphs",
+       "url": "https://fortune.com/2024/08/02/google-character-ai-founders-microsoft-inflection-amazon-adept/"
+      }
+     ]
+    },
+    {
+     "theirs": "Major AI drug discovery companies have 18 clinical assets and the first CE mark is awarded for autonomous medical imaging diagnostics.",
+     "ours": "Entering a trial is the start of the test. In the decade to 2020, about 8 in 100 drugs that began human trials were approved.",
+     "slide": 63,
+     "sources": []
+    },
+    {
+     "theirs": "The latest in AI for code research is quickly translated by big tech and startups into commercial developer tools.",
+     "ours": "The tools did reach developers fast. Whether they save time depends on the job: a 2022 trial found a large gain, and a 2025 trial found a loss.",
+     "slide": 62,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "name": "Politics",
+   "rows": [
+    {
+     "theirs": "The chasm between academia and industry in large scale AI work is potentially beyond repair: almost 0% of work is done in academia.",
+     "ours": "The decline is real, but “almost 0%” overstates it. A later count put universities at about 10% of the largest models.",
+     "slide": 82,
+     "sources": []
+    },
+    {
+     "theirs": "Academia is passing the baton to decentralized research collectives funded by non-traditional sources.",
+     "ours": "The best-known collective, BigScience, trained its BLOOM model on a public supercomputer in France. The money behind it was partly a government’s.",
+     "slide": null,
+     "sources": [
+      {
+       "title": "The Technology Behind BLOOM Training",
+       "publisher": "Hugging Face, 14 July 2022",
+       "locator": "Hardware and acknowledgements",
+       "url": "https://huggingface.co/blog/bloom-megatron-deepspeed"
+      }
+     ]
+    },
+    {
+     "theirs": "The Great Reshoring of American semiconductor capabilities is kicked off in earnest, but geopolitical tensions are sky high.",
+     "ours": "The law gave chips $52.7 billion, about a fifth of the $250 billion in the slide’s headline. Limits on selling chips to China took effect the same season.",
+     "slide": 90,
+     "sources": []
+    },
+    {
+     "theirs": "AI continues to be infused into a greater number of defense product categories and defense AI startups receive even more funding.",
+     "ours": "Big totals need reading closely. NATO’s new €1 billion fund runs for 15 years and covers energy, space and biotechnology as well as AI.",
+     "slide": null,
+     "sources": [
+      {
+       "title": "NATO launches Innovation Fund",
+       "publisher": "NATO, 30 June 2022",
+       "locator": "Opening three paragraphs",
+       "url": "https://www.nato.int/en/news-and-events/articles/news/2022/06/30/nato-launches-innovation-fund"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Safety",
+   "rows": [
+    {
+     "theirs": "AI Safety research is seeing increased awareness, talent, and funding, but is still far behind that of capabilities research.",
+     "ours": "Concern grew, though the main survey heard from 17% of the people it asked. A month after the report, one of the named funders, FTX, collapsed.",
+     "slide": 99,
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "heading": "Training with human feedback",
+   "text": "The report explains the method on slide 100, but its summary never mentions it. Seven weeks later, ChatGPT was trained that way.",
+   "slide": 100
+  },
+  {
+   "heading": "Chatbots",
+   "text": "Slide 59 asks what big tech should do with its chatbots. OpenAI’s answer arrived on 30 November.",
+   "slide": 59
+  },
+  {
+   "heading": "Europe’s AI law",
+   "text": "Slides 92 and 93 expected the EU AI Act to take effect in the second half of 2023. It entered into force on 1 August 2024.",
+   "slide": null
+  }
+ ],
+ "segments": [
+  {
+   "name": "Research",
+   "intro": "The report gives research 38 slides, more than any other segment. Three of them carry its argument: models learned to read more, to draw, and to write code.",
+   "entries": [
+    {
+     "page": 26,
+     "slideTitle": "Ducking language model scaling laws: more data please",
+     "heading": "The smaller model had read more",
+     "quote": "They train Chinchilla, a 4x smaller version of their Gopher, on 4.6x more data, and find that Chinchilla outperforms Gopher",
+     "evidence": [
+      "For two years the simple way to improve a language model was to make it bigger. DeepMind tested that by training a model a quarter the size of its own Gopher, on more than four times as much text, for the same computing budget.[chin]",
+      "The smaller model, Chinchilla, averaged 65.1% on a broad set of tests. Gopher averaged 54.4%.[chin]"
+     ],
+     "after": "The report’s third prediction builds on this slide. It said a leading model would soon train on ten times Chinchilla’s data. OpenAI never published GPT-4’s figure, so nobody outside can settle it.",
+     "caution": "The slide misprints one number. It gives Gopher 230 billion parameters, the adjustable values inside a model. The paper says 280 billion.[chin]",
+     "chart": "<figure class=\"pair\"><figcaption>Same computing budget, spent two ways</figcaption><figure class=\"bars\"><figcaption>Size, in billions of parameters</figcaption><div class=\"b \"><span>Gopher</span><i><u style=\"width:100.00%\"></u></i><b>280</b></div><div class=\"b hot\"><span>Chinchilla</span><i><u style=\"width:25.00%\"></u></i><b>70</b></div></figure><figure class=\"bars\"><figcaption>Text read, in billions of tokens</figcaption><div class=\"b \"><span>Gopher</span><i><u style=\"width:21.43%\"></u></i><b>300</b></div><div class=\"b hot\"><span>Chinchilla</span><i><u style=\"width:100.00%\"></u></i><b>1,400</b></div><p class=\"fn\">A token is a word or a piece of one.</p></figure></figure>",
+     "refs": [
+      {
+       "key": "chin",
+       "title": "Training Compute-Optimal Large Language Models",
+       "publisher": "DeepMind, 29 March 2022",
+       "locator": "Table 1 and section 4.2.4",
+       "url": "https://arxiv.org/pdf/2203.15556#page=3"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "slideTitle": "Closed for 15 months: community-driven open sourcing of DALL-E et al.",
+     "heading": "Three companies could draw. One handed over the pencil.",
+     "quote": "Landmark models from OpenAI and DeepMind have been implemented/cloned/improved by the open source community much faster than we’d have expected.",
+     "evidence": [
+      "In 2022, typing a sentence and getting a picture went from a lab result to something the public could do. The three best-known models reached people in very different ways.",
+      "Google showed Imagen’s pictures in May and declined to release the code or a public demo.[imagen] OpenAI opened its DALL·E service to everyone in September.[dalle] Stability AI had already published Stable Diffusion in August, so anyone could download it, run it and change it.[sd]"
+     ],
+     "after": "By 17 October, Stability AI said more than 200,000 developers had downloaded and licensed its model. It announced $101 million in funding the same day.[stab]",
+     "caution": "Stable Diffusion was a separate model, not a copy of DALL·E. Its license also bans some uses, so “open source” is a loose fit.",
+     "chart": "<figure class=\"mx\"><figcaption>What the public could do by 11 October 2022</figcaption><table><thead><tr><td></td><th scope=\"col\">See examples</th><th scope=\"col\">Make pictures</th><th scope=\"col\">Download it</th></tr></thead><tbody><tr><th scope=\"row\">Imagen</th><td class=\"y\">Yes</td><td>No</td><td>No</td></tr><tr><th scope=\"row\">DALL·E 2</th><td class=\"y\">Yes</td><td class=\"y\">Yes</td><td>No</td></tr><tr><th scope=\"row\">Stable Diffusion</th><td class=\"y\">Yes</td><td class=\"y\">Yes</td><td class=\"y\">Yes</td></tr></tbody></table></figure>",
+     "refs": [
+      {
+       "key": "imagen",
+       "title": "Imagen paper",
+       "publisher": "Google Research, 23 May 2022",
+       "locator": "Section 6, page 9",
+       "url": "https://imagen.research.google/paper.pdf#page=9"
+      },
+      {
+       "key": "dalle",
+       "title": "DALL·E now available without waitlist",
+       "publisher": "OpenAI, 28 September 2022",
+       "locator": "Opening paragraphs",
+       "url": "https://openai.com/index/dall-e-now-available-without-waitlist/"
+      },
+      {
+       "key": "sd",
+       "title": "Stable Diffusion Public Release",
+       "publisher": "Stability AI, 22 August 2022",
+       "locator": "Opening paragraphs",
+       "url": "https://stability.ai/news-updates/stable-diffusion-public-release"
+      },
+      {
+       "key": "stab",
+       "title": "Stability AI announces $101 million in funding",
+       "publisher": "Stability AI, 17 October 2022",
+       "locator": "Opening paragraphs",
+       "url": "https://stability.ai/news/stability-ai-announces-101-million-in-funding-for-open-source-artificial-intelligence"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "slideTitle": "Corporate AI labs rush into AI for code research",
+     "heading": "AlphaCode finished in the middle",
+     "quote": "It ranked in the top half on Codeforces, a coding competitions platform.",
+     "evidence": [
+      "DeepMind wanted to know if a program could solve contest problems it had never seen. It simulated AlphaCode’s entry in ten past contests on Codeforces, each with more than 5,000 people.[alpha]",
+      "Limited to ten attempts per problem, AlphaCode placed in the top 54.3% on average. That is just below the middle. It reached the top half, 48.8%, only when the limit was lifted.[alpha]"
+     ],
+     "after": null,
+     "caution": "The slide mentions ten final submissions and the top half together. Those two facts come from different runs.",
+     "chart": "<figure class=\"rank\"><figcaption>Average rank among contestants</figcaption><div class=\"ln\"><span class=\"mid\"><em>Middle</em></span><span class=\"pt\" style=\"left:48.8%\"></span><span class=\"pt hot\" style=\"left:54.3%\"></span></div><div class=\"ends\"><span>Top of the field</span><span>Bottom</span></div><ul class=\"key\"><li><i class=\"hot\"></i>54.3%, with ten attempts per problem</li><li><i></i>48.8%, with no limit on attempts</li></ul></figure>",
+     "refs": [
+      {
+       "key": "alpha",
+       "title": "Competition-Level Code Generation with AlphaCode",
+       "publisher": "DeepMind, February 2022",
+       "locator": "Section 5.1 and Table 4",
+       "url": "https://arxiv.org/pdf/2203.07814v1#page=14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Industry",
+   "intro": "Thirty slides cover chips, products, medicine and money. We take five. They show who was being paid, what was ready to sell, and what was being held back.",
+   "entries": [
+    {
+     "page": 52,
+     "slideTitle": "NVIDIA’s chips are the most popular in AI research papers...and by a massive margin",
+     "heading": "Researchers had already chosen NVIDIA",
+     "quote": "GPUs are 131x more commonly used than ASICs, 90x more than chips from Graphcore, Habana, Cerebras, SambaNova and Cambricon combined",
+     "evidence": [
+      "The slide counts how often research papers name each maker’s chips. NVIDIA appears in 16,517 papers in 2022. The five best-known challengers appear in 183 between them.[slide]",
+      "A paper count shows habit among researchers. It can’t show who sold how much. For that, NVIDIA’s own accounts are better evidence."
+     ],
+     "after": "Data center sales were $10.6 billion in the year to January 2022.[nv22] Two years later they were $47.5 billion.[nv24]",
+     "caution": "The report’s slide 51 dates the $10.6 billion to fiscal 2021. NVIDIA reports it for fiscal 2022, the year that ended in January 2022.[nv22]",
+     "chart": "<figure class=\"bars\"><figcaption>NVIDIA data center sales, by fiscal year</figcaption><div class=\"b \"><span>2021</span><i><u style=\"width:14.11%\"></u></i><b>$6.7bn</b></div><div class=\"b \"><span>2022</span><i><u style=\"width:22.34%\"></u></i><b>$10.6bn</b></div><div class=\"b \"><span>2023</span><i><u style=\"width:31.60%\"></u></i><b>$15.0bn</b></div><div class=\"b hot\"><span>2024</span><i><u style=\"width:100.00%\"></u></i><b>$47.5bn</b></div><p class=\"fn\">NVIDIA’s fiscal years end in late January. The report came out during fiscal 2023.</p></figure>",
+     "refs": [
+      {
+       "key": "nv21",
+       "title": "Fourth quarter and fiscal 2021 results",
+       "publisher": "NVIDIA, 24 February 2021",
+       "locator": "Data Center, full-year sentence",
+       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2021"
+      },
+      {
+       "key": "nv22",
+       "title": "Fourth quarter and fiscal 2022 results",
+       "publisher": "NVIDIA, 16 February 2022",
+       "locator": "Data Center, fiscal-year sentence",
+       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2022#:~:text=Fiscal%2Dyear%20revenue%20rose%2058%20percent"
+      },
+      {
+       "key": "nv23",
+       "title": "Fourth quarter and fiscal 2023 results",
+       "publisher": "NVIDIA, 22 February 2023",
+       "locator": "Data Center, fiscal-year sentence",
+       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2023#:~:text=Fiscal%2Dyear%20revenue%20rose%2041%25"
+      },
+      {
+       "key": "nv24",
+       "title": "Fourth quarter and fiscal 2024 results",
+       "publisher": "NVIDIA, 21 February 2024",
+       "locator": "Data Center, full-year sentence",
+       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2024#:~:text=Full%2Dyear%20revenue%20rose%20217%25"
+      }
+     ]
+    },
+    {
+     "page": 59,
+     "slideTitle": "How should big tech deal with their language model consumer products?",
+     "heading": "Big tech had chatbots and kept them close",
+     "quote": "only by making these systems widely available can these companies fix those issues, understand user behaviour and create useful and profitable systems.",
+     "evidence": [
+      "This is the slide to read knowing what came next. In August 2022 Meta released a chatbot, BlenderBot 3, and the press caught it repeating misinformation. Google had described its own, LaMDA, in 2021 and kept it in-house.[slide]",
+      "The authors argued that hiding such systems would not fix them. Companies would learn only by letting people use them."
+     ],
+     "after": "Fifty days later OpenAI put ChatGPT online for anyone to try. Its announcement said the model could “admit its mistakes”.[cg]",
+     "caution": "The slide is about Meta and Google. It does not predict ChatGPT, and OpenAI does not appear in its argument.",
+     "chart": "<figure class=\"gap\"><figcaption>From the slide to ChatGPT</figcaption><div class=\"days\" role=\"img\" aria-label=\"Fifty days between 11 October and 30 November 2022\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class=\"ends\"><span>11 October 2022<br>Report published</span><span>30 November<br>ChatGPT released</span></div></figure>",
+     "refs": [
+      {
+       "key": "cg",
+       "title": "ChatGPT announcement",
+       "publisher": "OpenAI, 30 November 2022",
+       "locator": "Opening paragraphs and Methods",
+       "url": "https://openai.com/index/chatgpt/"
+      }
+     ]
+    },
+    {
+     "page": 62,
+     "slideTitle": "AI coding assistants are deployed fast, with early signs of developer productivity gains",
+     "heading": "Copilot saved time on one job",
+     "quote": "AI coding assistants are deployed fast, with early signs of developer productivity gains",
+     "evidence": [
+      "GitHub asked 95 programmers to build the same small web server. Those given its Copilot assistant finished in 71 minutes on average. The others took 161.[cop]",
+      "That is a careful test of one short, fresh task. Most programming is work on code that already exists."
+     ],
+     "after": "In 2025 the research group METR tried that harder case. It gave 16 experienced developers 246 real tasks in projects they knew well. With AI allowed, they took 19% longer, and afterwards they still believed it had saved them time.[metr]",
+     "caution": "The two studies used different tools, people and tasks. Together they show that the answer depends on the job. They don’t show the tools getting worse.",
+     "chart": "<figure class=\"bars\"><figcaption>Time taken with AI, if the same work without it takes 100</figcaption><div class=\"b \"><span>Without AI</span><i><u style=\"width:84.03%\"></u></i><b>100</b></div><div class=\"b hot\"><span>New web server, 2022</span><i><u style=\"width:37.14%\"></u></i><b>44</b></div><div class=\"b hot\"><span>Own project, 2025</span><i><u style=\"width:100.00%\"></u></i><b>119</b></div><p class=\"fn\">The first figure is our arithmetic from the two averages: 71.17 divided by 160.89.</p></figure>",
+     "refs": [
+      {
+       "key": "cop",
+       "title": "The Impact of AI on Developer Productivity",
+       "publisher": "Peng and colleagues, 13 February 2023",
+       "locator": "Results, page 5",
+       "url": "https://arxiv.org/pdf/2302.06590#page=5"
+      },
+      {
+       "key": "metr",
+       "title": "Early-2025 AI and Experienced Open-Source Developers",
+       "publisher": "METR, July 2025",
+       "locator": "Abstract and section 3",
+       "url": "https://arxiv.org/pdf/2507.09089#page=1"
+      }
+     ]
+    },
+    {
+     "page": 63,
+     "slideTitle": "AI-first drug discovery companies have 18 assets in clinical trials, up from 0 in 2020",
+     "heading": "Eighteen drugs had reached the starting line",
+     "quote": "AI-first drug discovery companies have 18 assets in clinical trials, up from 0 in 2020",
+     "evidence": [
+      "A clinical trial is where a drug first meets people. Getting there takes years, so 18 candidates was real progress for young companies.",
+      "Most drugs fail after that point. Across the whole industry from 2011 to 2020, 7.9% of drugs entering the first phase were eventually approved, and the ones that made it took 10.5 years on average.[bio]"
+     ],
+     "after": "One early AI-designed drug, DSP-1181, had already been dropped in January 2022 after missing its goal in a Phase 1 study.[dsp]",
+     "caution": "We have not found a list of the 18, so we can’t confirm the count. The approval rate describes all drugs. Nobody yet had enough AI-designed ones to know if they do better.",
+     "chart": "<figure class=\"dots\"><figcaption>Of 100 drugs entering human trials, about 8 were approved</figcaption><div role=\"img\" aria-label=\"Eight of one hundred dots are filled\"><i class=\"hot\"></i><i class=\"hot\"></i><i class=\"hot\"></i><i class=\"hot\"></i><i class=\"hot\"></i><i class=\"hot\"></i><i class=\"hot\"></i><i class=\"hot\"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class=\"fn\">All drugs, 2011 to 2020. The measured rate is 7.9%.</p></figure>",
+     "refs": [
+      {
+       "key": "bio",
+       "title": "Clinical Development Success Rates 2011–2020",
+       "publisher": "BIO, QLS Advisors and Informa, February 2021",
+       "locator": "Pages 3 and 24",
+       "url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf#page=3"
+      },
+      {
+       "key": "dsp",
+       "title": "Q3 FY2021 conference call transcript",
+       "publisher": "Sumitomo Dainippon Pharma, 31 January 2022",
+       "locator": "Page 15, DSP-1181",
+       "url": "https://www.sumitomo-pharma.com/ir/library/presentation/assets/pdf/etranscript20220131_01.pdf#page=15"
+      }
+     ]
+    },
+    {
+     "page": 70,
+     "slideTitle": "In 2022, investment in startups using AI has slowed down along with the broader market",
+     "heading": "The money fell harder than expected",
+     "quote": "Private companies using AI are expected to raise 36% less money in 2022* vs. last year, but are still on track to exceed the 2020 level.",
+     "evidence": [
+      "In October the report’s data partner, Dealroom, had counted $47.5 billion so far and expected $70.9 billion by December.[slide]",
+      "A year later its figure for 2022 was $64 billion. That was 46% below 2021, and below 2020 as well.[s23]"
+     ],
+     "after": null,
+     "caution": "Dealroom had also revised its earlier years, so compare within one set of bars. Stanford counts differently and found a 26.7% fall.[ai23]",
+     "chart": "<figure class=\"bars\"><figcaption>Counted in October 2022</figcaption><div class=\"b \"><span>2020</span><i><u style=\"width:58.73%\"></u></i><b>$69.3bn</b></div><div class=\"b \"><span>2021</span><i><u style=\"width:94.41%\"></u></i><b>$111.4bn</b></div><div class=\"b hot\"><span>2022, expected</span><i><u style=\"width:60.08%\"></u></i><b>$70.9bn</b></div></figure><figure class=\"bars\"><figcaption>Counted in September 2023</figcaption><div class=\"b \"><span>2020</span><i><u style=\"width:61.02%\"></u></i><b>$72bn</b></div><div class=\"b \"><span>2021</span><i><u style=\"width:100.00%\"></u></i><b>$118bn</b></div><div class=\"b hot\"><span>2022, actual</span><i><u style=\"width:54.24%\"></u></i><b>$64bn</b></div></figure>",
+     "refs": [
+      {
+       "key": "s23",
+       "title": "State of AI Report 2023",
+       "publisher": "Air Street Capital, 12 October 2023",
+       "locator": "Slide 109, left chart",
+       "url": "https://www.stateof.ai/State-of-AI-Report-2023.pdf#page=109"
+      },
+      {
+       "key": "ai23",
+       "title": "AI Index Report 2023, chapter 4",
+       "publisher": "Stanford HAI, April 2023",
+       "locator": "Page 4, private investment",
+       "url": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2023_chapter_4.pdf#page=4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Politics",
+   "intro": "Twelve slides follow one worry: a few companies, in a few countries, controlled the computers that AI needed. Governments had begun to act on it.",
+   "entries": [
+    {
+     "page": 82,
+     "slideTitle": "A widening compute chasm is separating industry from academia in large model AI",
+     "heading": "Universities fell behind, but not to zero",
+     "quote": "the % of these projects run by academics has plummeted from ～60% to almost 0%.",
+     "evidence": [
+      "The largest AI models had become too expensive for universities to train. The later evidence agrees on that direction.",
+      "A 2024 study counted again, using the quarter of notable models that took the most computing. Universities made about 65% of them in the early 2010s and about 10% in the early 2020s.[div]"
+     ],
+     "after": null,
+     "caution": "The slide and the study choose their models differently. Neither covers everything universities do in AI.",
+     "chart": "<figure class=\"bars\"><figcaption>Universities’ share of the largest models, 2024 study</figcaption><div class=\"b \"><span>Early 2010s</span><i><u style=\"width:65.00%\"></u></i><b>65%</b></div><div class=\"b hot\"><span>Early 2020s</span><i><u style=\"width:10.00%\"></u></i><b>10%</b></div></figure>",
+     "refs": [
+      {
+       "key": "div",
+       "title": "The Compute Divide in Machine Learning",
+       "publisher": "Besiroglu and colleagues, 4 January 2024",
+       "locator": "Section 1",
+       "url": "https://arxiv.org/html/2401.02452v1#:~:text=around%2065%25"
+      }
+     ]
+    },
+    {
+     "page": 90,
+     "slideTitle": "The US CHIPS and Science Act of 2022: $250B for US semiconductor R&D and production",
+     "heading": "$250 billion was mostly not for chips",
+     "quote": "The US CHIPS and Science Act of 2022: $250B for US semiconductor R&D and production",
+     "evidence": [
+      "The law gave chips $52.7 billion.[axios] Of that, $39 billion was for building and equipping factories.[law]",
+      "The other $200 billion or so was for science in general. Congress had only set it as a target, and another vote was needed before it could be spent.[axios]"
+     ],
+     "after": null,
+     "caution": "The slide’s own text gives the right figure, $53 billion. Only its headline is wrong. A separate 25% tax credit for chip factories is not in either total.",
+     "chart": "<figure class=\"stack\"><figcaption>What was in the $250 billion</figcaption><div role=\"img\" aria-label=\"About 53 billion dollars for chips and about 200 billion for wider science\"><span class=\"hot\" style=\"flex:52.7\"></span><span style=\"flex:200\"></span></div><ul class=\"key\"><li><i class=\"hot\"></i>$52.7 billion for chips, funded by the law</li><li><i></i>About $200 billion for science, a target that still needed funding</li></ul></figure>",
+     "refs": [
+      {
+       "key": "axios",
+       "title": "Chip billions won’t be a quick fix",
+       "publisher": "Axios, 1 August 2022",
+       "locator": "Paragraph on authorized and appropriated money",
+       "url": "https://www.axios.com/2022/08/01/chip-billions-quick-fix"
+      },
+      {
+       "key": "law",
+       "title": "CHIPS and Science Act, Public Law 117-167",
+       "publisher": "US Congress, 9 August 2022",
+       "locator": "Division A, section 102",
+       "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ167/html/PLAW-117publ167.htm"
+      }
+     ]
+    },
+    {
+     "page": 91,
+     "slideTitle": "The US cuts China off from NVIDIA and AMD chips...will this spur Chinese AI R&D?",
+     "heading": "The chip rules were moving as the report went out",
+     "quote": "Washington ordered NVIDIA and AMD to stop exporting their latest AI chips",
+     "evidence": [
+      "On 26 August the US government told NVIDIA it needed a license, starting at once, to sell its A100 and H100 chips to China. NVIDIA said about $400 million of that quarter’s expected sales were at risk.[nv8k]",
+      "The slide calls this an order to stop. On paper it was a license requirement, though a license could be refused."
+     ],
+     "after": "A much broader rule came on 7 October, four days before the report. It covered chipmaking tools and US workers as well as chips, and it took effect in three steps that month.[bis]",
+     "caution": "The slide asks if the limits would push China to build its own chips. Evidence from 2022 can’t answer that, so later years return to it.",
+     "chart": "<figure class=\"tl\"><figcaption>Seven weeks of chip rules, 2022</figcaption><ol><li><b>26 Aug</b>License needed for NVIDIA’s top chips</li><li><b>7 Oct</b>Broad rule announced, limits on chipmaking tools begin</li><li class=\"rep\"><b>11 Oct</b>The report is published</li><li><b>12 Oct</b>Limits on US workers begin</li><li><b>21 Oct</b>Limits on advanced chips begin</li></ol></figure>",
+     "refs": [
+      {
+       "key": "nv8k",
+       "title": "Form 8-K",
+       "publisher": "NVIDIA, filed 31 August 2022",
+       "locator": "Item 8.01",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm"
+      },
+      {
+       "key": "bis",
+       "title": "New Export Controls on Advanced Computing",
+       "publisher": "US Commerce Department, 7 October 2022",
+       "locator": "Paragraph on effective dates",
+       "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Safety",
+   "intro": "This was the first year the report gave safety its own segment. Its twelve slides ask how worried researchers were, who was paying, and what could be done to make a model behave.",
+   "entries": [
+    {
+     "page": 97,
+     "slideTitle": "AI researchers increasingly believe that AI safety is a serious concern",
+     "heading": "More researchers were worried, among those who replied",
+     "quote": "A survey of the ML community found that 69% believe AI safety should be prioritized more than it currently is.",
+     "evidence": [
+      "The survey asked people who had published at two leading AI conferences. In 2016, 49% wanted society to give AI safety research more priority. In 2022, 69% did.[imp]",
+      "It wrote to about 4,271 researchers and heard from 738, a 17% response rate.[imp] People who care about a subject may be likelier to answer."
+     ],
+     "after": null,
+     "caution": "Read the 69% as a share of those who replied, not of all researchers.",
+     "chart": "<figure class=\"bars\"><figcaption>Wanted more priority for AI safety research</figcaption><div class=\"b \"><span>2016</span><i><u style=\"width:49.00%\"></u></i><b>49%</b></div><div class=\"b hot\"><span>2022</span><i><u style=\"width:69.00%\"></u></i><b>69%</b></div></figure><figure class=\"bars\"><figcaption>Who answered in 2022</figcaption><div class=\"b \"><span>Replied</span><i><u style=\"width:17.00%\"></u></i><b>17%</b></div><div class=\"b mut\"><span>Did not</span><i><u style=\"width:83.00%\"></u></i><b>83%</b></div></figure>",
+     "refs": [
+      {
+       "key": "imp",
+       "title": "2022 Expert Survey on Progress in AI",
+       "publisher": "AI Impacts, August 2022",
+       "locator": "Method, and safety research priority",
+       "url": "https://aiimpacts.org/2022-expert-survey-on-progress-in-ai"
+      }
+     ]
+    },
+    {
+     "page": 99,
+     "slideTitle": "Funding secured, though trailing far behind what goes into capabilities",
+     "heading": "One of the main funders was about to vanish",
+     "quote": "primarily through donations and investments from sympathetic tech billionaires Dustin Moskovitz (Open Philanthropy) and Sam Bankman-Fried (FTX Foundation).",
+     "evidence": [
+      "Two donors stood behind much of the money for AI safety. One was Sam Bankman-Fried, who ran the crypto exchange FTX. Bankman-Fried had also led Anthropic’s $580 million funding round in April.[ant]"
+     ],
+     "after": "A month after the report, FTX failed. The team running its charitable fund resigned and said there were “many committed grants” it would be unable to honor.[ftx]",
+     "caution": "The slide compares safety giving with DeepMind’s costs. The two are measured so differently that we don’t repeat the ratio.",
+     "chart": null,
+     "refs": [
+      {
+       "key": "ant",
+       "title": "Anthropic raises Series B",
+       "publisher": "Anthropic, 29 April 2022",
+       "locator": "Opening paragraphs",
+       "url": "https://anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai"
+      },
+      {
+       "key": "ftx",
+       "title": "FTX Future Fund team resigns",
+       "publisher": "Fortune, 11 November 2022",
+       "locator": "Quoted open letter",
+       "url": "https://fortune.com/2022/11/11/team-behind-sam-bankman-fried-charity-ftx-future-fund-have-quit-over-possible-deception-or-dishonesty/"
+      }
+     ]
+    },
+    {
+     "page": 100,
+     "slideTitle": "Language Model Alignment: Reinforcement Learning from Human Feedback (RLHF)",
+     "heading": "The method behind ChatGPT was already in the report",
+     "quote": "RLHF has emerged as a key method to finetune LLMs and align them with human values.",
+     "evidence": [
+      "RLHF stands for reinforcement learning from human feedback. People compare a model’s answers, and the model is trained toward the ones they prefer.",
+      "OpenAI hired about 40 contractors to do this for GPT-3. Judges then preferred the new version, InstructGPT, to the original 85% of the time. When the original was shown examples of good answers first, the figure was 71%.[ins]"
+     ],
+     "after": "ChatGPT followed on 30 November. OpenAI called it a sibling of InstructGPT, trained in much the same way.[cg]",
+     "caution": "The slide says OpenAI’s customers preferred the new model. Customers wrote the prompts. The contractors did the judging. Being preferred is also different from being right.",
+     "chart": "<figure class=\"bars\"><figcaption>How often judges preferred InstructGPT</figcaption><div class=\"b hot\"><span>Over GPT-3</span><i><u style=\"width:85.00%\"></u></i><b>85%</b></div><div class=\"b hot\"><span>Over GPT-3 shown examples</span><i><u style=\"width:71.00%\"></u></i><b>71%</b></div><p class=\"fn\">The margins are 3 and 4 points.</p></figure>",
+     "refs": [
+      {
+       "key": "ins",
+       "title": "Training language models to follow instructions with human feedback",
+       "publisher": "OpenAI, 4 March 2022",
+       "locator": "Sections 3.4 and 4.1",
+       "url": "https://arxiv.org/pdf/2203.02155v1#page=11"
+      },
+      {
+       "key": "cg",
+       "title": "ChatGPT announcement",
+       "publisher": "OpenAI, 30 November 2022",
+       "locator": "Opening paragraphs and Methods",
+       "url": "https://openai.com/index/chatgpt/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

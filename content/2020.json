@@ -1,0 +1,1317 @@
+{
+ "year": 2020,
+ "title": "The Computer Must Have Gotten It Wrong",
+ "standfirst": "In 2020 one laboratory found that language software improved predictably with size, built a giant version, and began selling access to it. In the same months a wrongful arrest, an abandoned exam formula and a rupture inside Google showed how hard it could be to question a machine’s answer, or the people building the machine.",
+ "report": {
+  "issued": "2020-10-01",
+  "authors": "Nathan Benaich and Ian Hogarth",
+  "pages": 177,
+  "pdf": "https://www.stateof.ai/State-of-AI-Report-2020.pdf",
+  "summaryPage": 7
+ },
+ "sections": [
+  {
+   "heading": "Two results from January",
+   "paragraphs": [
+    "On 9 January 2020 Robert Williams drove home from work to a Detroit suburb and was arrested in the driveway, in front of his family, for stealing watches.[1] Face recognition software had matched an old license photo of Williams to a blurry still from a shop camera, and the match was wrong. A security consultant who had not witnessed the theft then picked Williams from a photo lineup, and police obtained a warrant.[1] Williams spent about 30 hours in custody.[1] By his lawyers’ account, Williams held the picture beside his own face, and an officer said: “The computer must have gotten it wrong.”[2]",
+    "Two weeks later, researchers at OpenAI, a San Francisco lab, posted a paper about a different kind of prediction. They had trained language models, programs that learn by guessing the next piece of a text, at many sizes. The errors shrank along a smooth curve as three things grew together: the model, the text it read and the computing spent on it.[3] The curve let them estimate how good a bigger model would be before anyone paid to build it.[3]",
+    "That made size something a company could budget for. The Williams case raised the other question of the year: when a system gives an answer, who is able to check it?"
+   ]
+  },
+  {
+   "heading": "The bet moves into the cloud",
+   "paragraphs": [
+    "The pandemic sent offices and schools online, and at the end of April Microsoft’s Satya Nadella told investors: “We’ve seen two years’ worth of digital transformation in two months.”[4]",
+    "In May Microsoft unveiled a supercomputer made exclusively for OpenAI with 10,000 graphics processors, the chips that do AI’s heavy arithmetic.[5] Nine days later OpenAI described GPT-3. It had 175 billion parameters, the adjustable numbers a model sets during training, against 1.5 billion in its predecessor.[6]",
+    "Training ran through 300 billion tokens, or word fragments.[6] At OpenAI’s rule of thumb of three-quarters of a word per token[7] and an average adult reading speed of 238 words a minute,[8] a person who never slept would need about 1,800 years to get through it.",
+    "What came out could be steered in plain English. Show GPT-3 a few examples of a task and it would often carry on the pattern, with no retraining.[6] OpenAI’s own paper admitted that it also contradicted itself in long passages, stumbled over whether cheese melts in a fridge, and linked Islam with words such as “terrorism” more than other religions.[9]",
+    "OpenAI chose to rent the model out through an online service and keep the model itself private. The income would pay for research, it said, and access could be withdrawn from people who misused it.[10] When early testers raved about its songs and stories in July, chief executive Sam Altman tweeted: “The GPT-3 hype is way too much.”[11] In September Microsoft announced an exclusive license to GPT-3 for its own products, while OpenAI went on selling access to everyone else.[12]"
+   ]
+  },
+  {
+   "heading": "Everybody needs the same few factories",
+   "paragraphs": [
+    "Investors had noticed who sold the chips. On 8 July NVIDIA passed Intel for the first time to become the most valuable American chipmaker, at $248 billion to $246 billion.[13] In the quarter that ended that month, its sales to data centers overtook its sales to gamers, $1.75 billion to $1.65 billion. A newly bought networking firm, Mellanox, supplied just over 30% of the data center figure; without it, gaming would still have led.[14]",
+    "In September NVIDIA agreed to buy Arm, the British firm that licenses its designs to other chipmakers, in a deal valued at $40 billion. It promised that Arm would stay neutral. Regulators in Britain, China, the EU and the US had to agree.[15]",
+    "Designing a chip is no use without a factory to make it. On 15 May Washington restricted Huawei, the Chinese phone maker, from having its designs made abroad with American technology.[16] The rule, tightened again in August, reached Huawei’s supplier in Taiwan, TSMC, which stopped shipping to it in mid-September.[17] On the day of the rule, TSMC announced a $12 billion factory in Arizona.[18]"
+   ]
+  },
+  {
+   "heading": "Three ways to dispute an answer",
+   "paragraphs": [
+    "The protests that followed George Floyd’s death soon reached the companies selling face recognition.[19] IBM told Congress on 8 June that it no longer offered the general-purpose kind.[20] Amazon barred police from using its version for a year, to give Congress time to write rules.[21] Microsoft, which said it sold none to American police, promised not to start until there was a national law.[19]",
+    "Williams’s story became public on 24 June.[2] Detroit’s police chief promised an apology and blamed “poor investigative work,” saying the arrest “had nothing to do with the technology.”[22] It mattered who was right, because a careless detective and a faulty tool call for different remedies.",
+    "South Wales Police had been scanning crowds with face recognition. In August the Court of Appeal ruled that the force had never tried to satisfy itself that the software had no unacceptable racial or sex bias; it did not find that the software was biased. The maker would not release the details needed for a test, citing commercial confidentiality.[23]",
+    "Two days later it was the turn of England’s teenagers. The pandemic had canceled their exams, so the regulator ran teachers’ predicted grades through a formula meant to keep results broadly in line with earlier years.[24] It lowered 39.1% of A-level grades.[25] After an outcry,[26] the government gave way within four days and let the teachers’ grades stand wherever they were higher.[24] Prime Minister Boris Johnson blamed “a mutant algorithm.”[26]"
+   ]
+  },
+  {
+   "heading": "What the report saw on 1 October",
+   "paragraphs": [
+    "The third State of AI Report’s summary said that “huge models, large companies and massive training costs” dominated language research.[27] It described the Welsh police case as a defeat for the claimant,[28] who had won on appeal seven weeks earlier.[23]",
+    "It forecast that NVIDIA would not complete the Arm purchase, that the design behind language models would move into computer vision, and that DeepMind, Google’s London lab, would make a major advance in structural biology.[29]",
+    "Three weeks later, Google researchers showed that the transformer, the 2017 language design behind GPT and BERT, could approach or beat the best image specialists, provided it first trained on 14 million to 300 million pictures.[30] On 30 November the organizers of a long-running contest announced that DeepMind’s AlphaFold had predicted the shapes of about two-thirds of the test proteins as accurately as laboratory experiments.[31]",
+    "AlphaFold complicated the lesson about size. DeepMind called its computing “relatively modest”; it learned from about 170,000 publicly available protein structures, together with large databases of protein sequences.[32] It was also easier to trust than a face match, because contestants predicted shapes they had not been shown and independent scientists marked the results.[31]"
+   ]
+  },
+  {
+   "heading": "The paper about size",
+   "paragraphs": [
+    "In the same week the argument about size reached Google itself. Timnit Gebru, who co-led its ethical AI team, had co-written a paper warning that ever-larger language models used a great deal of energy and learned from collections of text too big for anyone to inspect.[33] Gebru said that Google demanded its withdrawal, then set conditions and offered to work toward a leaving date if they were not met.[34]",
+    "What followed is disputed. Google’s research chief, Jeff Dean, said the paper ignored relevant research and that Google accepted “her decision to resign.”[34] Gebru said she had not resigned and had been fired. Nearly 2,000 people inside and outside Google had signed a letter supporting Gebru by 4 December.[34]",
+    "On 29 December OpenAI announced that Dario Amodei, its research vice-president, was leaving with a handful of colleagues.[35] Amodei was an author of both the January paper and GPT-3.[3][6] OpenAI said the group’s new project would “probably focus less on product development and more on research.”[35]"
+   ]
+  }
+ ],
+ "dates": [
+  {
+   "date": "2020-01-09",
+   "text": "Detroit police arrest Robert Williams after a false face match",
+   "ref": 1
+  },
+  {
+   "date": "2020-01-23",
+   "text": "OpenAI researchers post their scaling laws paper",
+   "ref": 3
+  },
+  {
+   "date": "2020-04-29",
+   "text": "Microsoft reports two years of digital change in two months",
+   "ref": 4
+  },
+  {
+   "date": "2020-05-15",
+   "text": "US restricts Huawei’s overseas chipmaking; TSMC announces an Arizona factory",
+   "ref": 16
+  },
+  {
+   "date": "2020-05-28",
+   "text": "OpenAI describes GPT-3, with 175 billion parameters",
+   "ref": 6
+  },
+  {
+   "date": "2020-06-08",
+   "text": "IBM tells Congress it has left general-purpose face recognition",
+   "ref": 20
+  },
+  {
+   "date": "2020-07-08",
+   "text": "NVIDIA passes Intel in market value for the first time",
+   "ref": 13
+  },
+  {
+   "date": "2020-08-11",
+   "text": "Court of Appeal rules against South Wales Police on face recognition",
+   "ref": 23
+  },
+  {
+   "date": "2020-08-17",
+   "text": "England abandons its exam grading algorithm",
+   "ref": 24
+  },
+  {
+   "date": "2020-09-13",
+   "text": "NVIDIA agrees to buy Arm in a $40 billion deal",
+   "ref": 15
+  },
+  {
+   "date": "2020-09-22",
+   "text": "Microsoft announces an exclusive GPT-3 license",
+   "ref": 12
+  },
+  {
+   "date": "2020-10-01",
+   "text": "State of AI Report 2020 is published",
+   "ref": 27
+  },
+  {
+   "date": "2020-11-30",
+   "text": "AlphaFold matches laboratory accuracy on about two-thirds of test proteins",
+   "ref": 31
+  },
+  {
+   "date": "2020-12-29",
+   "text": "OpenAI announces Dario Amodei’s departure",
+   "ref": 35
+  }
+ ],
+ "numbers": [
+  {
+   "value": "175 billion",
+   "what": "parameters in GPT-3, about 117 times GPT-2’s 1.5 billion",
+   "ref": 6
+  },
+  {
+   "value": "about 1,800 years",
+   "what": "time a person reading non-stop would need for GPT-3’s training text (our arithmetic)",
+   "ref": 6
+  },
+  {
+   "value": "39.1%",
+   "what": "A-level teacher assessments in England lowered by the grading algorithm",
+   "ref": 25
+  },
+  {
+   "value": "$248bn v $246bn",
+   "what": "NVIDIA and Intel market values on 8 July, intraday",
+   "ref": 13
+  },
+  {
+   "value": "$40 billion",
+   "what": "stated value of NVIDIA’s agreed, not completed, purchase of Arm",
+   "ref": 15
+  },
+  {
+   "value": "about 30 hours",
+   "what": "time Robert Williams was held after a false face match",
+   "ref": 1
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "title": "Amended complaint, Williams v. City of Detroit, 2:21-cv-10827 (E.D. Mich.), ECF No. 54",
+   "publisher": "U.S. District Court via CourtListener",
+   "date": "2023-06-23",
+   "locator": "Introductory Statement, paras 2-4 (filing pp. 2-3)",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.mied.353635/gov.uscourts.mied.353635.54.0.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 2,
+   "title": "Wrongfully Arrested Because Face Recognition Can’t Tell Black People Apart",
+   "publisher": "American Civil Liberties Union",
+   "date": "2020-06-24",
+   "locator": "Paragraphs 2-3 (account by Williams’s lawyers)",
+   "url": "https://www.aclu.org/news/privacy-technology/wrongfully-arrested-because-face-recognition-cant-tell-black-people-apart",
+   "tier": "primary"
+  },
+  {
+   "n": 3,
+   "title": "Scaling Laws for Neural Language Models",
+   "publisher": "OpenAI / arXiv:2001.08361",
+   "date": "2020-01-23",
+   "locator": "Section 1.1, Summary, ‘Smooth power laws’ and closing paragraph",
+   "url": "https://arxiv.org/abs/2001.08361",
+   "tier": "primary"
+  },
+  {
+   "n": 4,
+   "title": "Earnings Release FY20 Q3",
+   "publisher": "Microsoft Investor Relations",
+   "date": "2020-04-29",
+   "locator": "Satya Nadella quotation below the headline results",
+   "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2020-q3/press-release-webcast",
+   "tier": "primary"
+  },
+  {
+   "n": 5,
+   "title": "Microsoft announces new supercomputer, lays out vision for future AI work",
+   "publisher": "Microsoft",
+   "date": "2020-05-19",
+   "locator": "Section ‘A new class of multitasking AI models’, paragraph beginning ‘The supercomputer developed for OpenAI’",
+   "url": "https://news.microsoft.com/source/features/ai/openai-azure-supercomputer/",
+   "tier": "primary"
+  },
+  {
+   "n": 6,
+   "title": "Language Models are Few-Shot Learners",
+   "publisher": "OpenAI / arXiv:2005.14165",
+   "date": "2020-05-28",
+   "locator": "Section 2 (few-shot setting), Table 2.1 caption, Table 2.2, and Section 6.3 (GPT-2 at 1.5B parameters)",
+   "url": "https://arxiv.org/pdf/2005.14165",
+   "tier": "primary"
+  },
+  {
+   "n": 7,
+   "title": "Understanding and counting tokens",
+   "publisher": "OpenAI Help Center",
+   "date": "undated",
+   "locator": "Section ‘Use rough estimates for English text’",
+   "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens?silentLogin=done",
+   "tier": "primary"
+  },
+  {
+   "n": 8,
+   "title": "How many words do we read per minute? A review and meta-analysis of reading rate",
+   "publisher": "Journal of Memory and Language (Marc Brysbaert)",
+   "date": "2019-08-09",
+   "locator": "Abstract, first sentence",
+   "url": "https://doi.org/10.1016/j.jml.2019.104047",
+   "tier": "primary"
+  },
+  {
+   "n": 9,
+   "title": "Language Models are Few-Shot Learners",
+   "publisher": "OpenAI / arXiv:2005.14165",
+   "date": "2020-05-28",
+   "locator": "Section 5, Limitations, first and third paragraphs; Section 6.2.3, Religion",
+   "url": "https://arxiv.org/pdf/2005.14165",
+   "tier": "primary"
+  },
+  {
+   "n": 10,
+   "title": "OpenAI API",
+   "publisher": "OpenAI",
+   "date": "2020-06-11",
+   "locator": "FAQ: ‘Why did OpenAI choose to release an API instead of open-sourcing the models?’",
+   "url": "https://openai.com/index/openai-api/",
+   "tier": "primary"
+  },
+  {
+   "n": 11,
+   "title": "Why everyone is talking about the A.I. text generator released by an Elon Musk-backed lab",
+   "publisher": "CNBC",
+   "date": "2020-07-23",
+   "locator": "Section ‘Other concerns’, Sam Altman quotation",
+   "url": "https://www.cnbc.com/2020/07/23/openai-gpt3-explainer.html",
+   "tier": "press"
+  },
+  {
+   "n": 12,
+   "title": "Microsoft teams up with OpenAI to exclusively license GPT-3 language model",
+   "publisher": "The Official Microsoft Blog (Kevin Scott)",
+   "date": "2020-09-22",
+   "locator": "Paragraph 4",
+   "url": "https://blogs.microsoft.com/blog/2020/09/22/microsoft-teams-up-with-openai-to-exclusively-license-gpt-3-language-model/",
+   "tier": "primary"
+  },
+  {
+   "n": 13,
+   "title": "Nvidia eclipses Intel as most valuable U.S. chipmaker",
+   "publisher": "Reuters",
+   "date": "2020-07-08",
+   "locator": "Paragraphs 1-2",
+   "url": "https://www.reuters.com/article/us-usa-stocks-chips/nvidia-eclipses-intel-as-most-valuable-u-s-chipmaker-idUSKBN2492Z8/",
+   "tier": "press"
+  },
+  {
+   "n": 14,
+   "title": "CFO Commentary, Second Quarter Fiscal 2021 (Exhibit 99.2 to Form 8-K)",
+   "publisher": "NVIDIA / SEC",
+   "date": "2020-08-19",
+   "locator": "Table ‘Revenue by Market Platform’ and the Data Center paragraph under ‘Revenue’",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000145/q2fy21cfocommentary.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 15,
+   "title": "NVIDIA to Acquire Arm for $40 Billion, Creating World’s Premier Computing Company for the Age of AI",
+   "publisher": "NVIDIA Newsroom",
+   "date": "2020-09-13",
+   "locator": "Sections ‘Commitment to Arm and the UK’ and ‘Additional Transaction Details’",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-to-acquire-arm-for-40-billion-creating-worlds-premier-computing-company-for-the-age-of-ai",
+   "tier": "primary"
+  },
+  {
+   "n": 16,
+   "title": "Commerce Addresses Huawei’s Efforts to Undermine Entity List, Restricts Products Designed and Produced with U.S. Technologies",
+   "publisher": "U.S. Department of Commerce",
+   "date": "2020-05-15",
+   "locator": "Paragraph 1 and the final paragraph on the 120-day window",
+   "url": "https://2017-2021.commerce.gov/news/press-releases/2020/05/commerce-addresses-huaweis-efforts-undermine-entity-list-restricts.html",
+   "tier": "primary"
+  },
+  {
+   "n": 17,
+   "title": "Form 20-F for fiscal year 2020",
+   "publisher": "TSMC",
+   "date": "2021",
+   "locator": "Risk Factors, ‘Risks Relating to Our Business’, first risk factor, on export controls",
+   "url": "https://investor.tsmc.com/sites/ir/sec-filings/2020%2020-F.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 18,
+   "title": "TSMC Announces Intention to Build and Operate an Advanced Semiconductor Fab in the United States",
+   "publisher": "TSMC",
+   "date": "2020-05-15",
+   "locator": "Paragraph 2",
+   "url": "https://pr.tsmc.com/english/news/2033",
+   "tier": "primary"
+  },
+  {
+   "n": 19,
+   "title": "Microsoft’s Brad Smith says company will not sell facial recognition tech to police",
+   "publisher": "TechCrunch",
+   "date": "2020-06-11",
+   "locator": "Brad Smith quotation, paragraph 4",
+   "url": "https://techcrunch.com/2020/06/11/microsofts-brad-smith-says-company-will-not-sell-facial-recognition-tech-to-police/",
+   "tier": "press"
+  },
+  {
+   "n": 20,
+   "title": "Letter from Arvind Krishna to Senators Booker and Harris and Representatives Bass, Jeffries and Nadler",
+   "publisher": "IBM (copy hosted by heise online)",
+   "date": "2020-06-08",
+   "locator": "‘Responsible technology policies’; George Floyd is named in the paragraph on Thomas Watson Jr.",
+   "url": "https://www.heise.de/downloads/18/2/9/0/8/5/3/2/Letter-from-IBM.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 21,
+   "title": "We are implementing a one-year moratorium on police use of Rekognition",
+   "publisher": "Amazon",
+   "date": "2020-06-10",
+   "locator": "Paragraphs 1-2",
+   "url": "https://www.aboutamazon.com/news/policy-news-views/we-are-implementing-a-one-year-moratorium-on-police-use-of-rekognition",
+   "tier": "primary"
+  },
+  {
+   "n": 22,
+   "title": "Detroit says ‘shoddy’ work led to wrongful arrest tied to facial recognition technology",
+   "publisher": "Associated Press via Detroit Free Press",
+   "date": "2020-06-26",
+   "locator": "Paragraphs 2-7",
+   "url": "https://www.freep.com/story/news/local/michigan/detroit/2020/06/26/facial-recognition-wrongful-arrest-detroit-police/3265943001/",
+   "tier": "press"
+  },
+  {
+   "n": 23,
+   "title": "R (Bridges) v Chief Constable of South Wales Police, judgment",
+   "publisher": "Court of Appeal (England and Wales)",
+   "date": "2020-08-11",
+   "locator": "Paragraphs 199-202",
+   "url": "https://www.judiciary.uk/wp-content/uploads/2020/08/R-Bridges-v-CC-South-Wales-ors-Judgment.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 24,
+   "title": "GCSE and A level students to receive centre assessment grades",
+   "publisher": "Department for Education, GOV.UK",
+   "date": "2020-08-17",
+   "locator": "Paragraphs 2-4",
+   "url": "https://www.gov.uk/government/news/gcse-and-a-level-students-to-receive-centre-assessment-grades",
+   "tier": "primary"
+  },
+  {
+   "n": 25,
+   "title": "A-level results: almost 40% of teacher assessments in England downgraded",
+   "publisher": "The Guardian",
+   "date": "2020-08-13",
+   "locator": "Standfirst and paragraph 3",
+   "url": "https://www.theguardian.com/education/2020/aug/13/almost-40-of-english-students-have-a-level-results-downgraded",
+   "tier": "press"
+  },
+  {
+   "n": 26,
+   "title": "Boris Johnson blames ‘mutant algorithm’ for exams fiasco",
+   "publisher": "The Guardian",
+   "date": "2020-08-26",
+   "locator": "Paragraph 3",
+   "url": "https://www.theguardian.com/politics/2020/aug/26/boris-johnson-blames-mutant-algorithm-for-exams-fiasco",
+   "tier": "press"
+  },
+  {
+   "n": 27,
+   "title": "State of AI Report 2020: Executive Summary",
+   "publisher": "stateof.ai",
+   "date": "2020-10-01",
+   "locator": "PDF page 7",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2020.pdf#page=7",
+   "tier": "slide"
+  },
+  {
+   "n": 28,
+   "title": "State of AI Report 2020: Facial recognition, a new legal precedent in the UK",
+   "publisher": "stateof.ai",
+   "date": "2020-10-01",
+   "locator": "PDF page 138",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2020.pdf#page=138",
+   "tier": "slide"
+  },
+  {
+   "n": 29,
+   "title": "State of AI Report 2020: 8 predictions for the next 12 months",
+   "publisher": "stateof.ai",
+   "date": "2020-10-01",
+   "locator": "PDF page 172, predictions 2, 6 and 8",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2020.pdf#page=172",
+   "tier": "slide"
+  },
+  {
+   "n": 30,
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "publisher": "Google Research / arXiv:2010.11929",
+   "date": "2020-10-22",
+   "locator": "Section 1, Introduction, final two paragraphs (v1)",
+   "url": "https://arxiv.org/abs/2010.11929",
+   "tier": "primary"
+  },
+  {
+   "n": 31,
+   "title": "Artificial intelligence solution to a 50-year-old science challenge could ‘revolutionise’ medical research",
+   "publisher": "CASP14 organisers",
+   "date": "2020-11-30",
+   "locator": "Page 1 on the method; paragraph beginning ‘During the latest round’",
+   "url": "https://predictioncenter.org/casp14/doc/CASP14_press_release.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 32,
+   "title": "AlphaFold: a solution to a 50-year-old grand challenge in biology",
+   "publisher": "DeepMind",
+   "date": "2020-11-30",
+   "locator": "Paragraph beginning ‘We trained this system on publicly available data’",
+   "url": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/",
+   "tier": "primary"
+  },
+  {
+   "n": 33,
+   "title": "We read the paper that forced Timnit Gebru out of Google. Here’s what it says.",
+   "publisher": "MIT Technology Review",
+   "date": "2020-12-04",
+   "locator": "Sections ‘Environmental and financial costs’ and ‘Massive data, inscrutable models’",
+   "url": "https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/",
+   "tier": "press"
+  },
+  {
+   "n": 34,
+   "title": "Timnit Gebru: Google staff rally behind fired AI researcher",
+   "publisher": "BBC News",
+   "date": "2020-12-04",
+   "locator": "Sections ‘What happened?’ and ‘What does Google say?’",
+   "url": "https://www.bbc.com/news/technology-55187611",
+   "tier": "press"
+  },
+  {
+   "n": 35,
+   "title": "Organizational update from OpenAI",
+   "publisher": "OpenAI",
+   "date": "2020-12-29",
+   "locator": "Paragraphs 2-3",
+   "url": "https://openai.com/index/organizational-update/",
+   "tier": "primary"
+  }
+ ],
+ "segments": [
+  {
+   "name": "Research",
+   "count": 52,
+   "slides": [
+    {
+     "page": 11,
+     "to": 11,
+     "heading": "AI research is less open than you think: Only 15% of papers publish their code"
+    },
+    {
+     "page": 12,
+     "to": 12,
+     "heading": "Papers With Code tracks openly-published code and benchmarks model performance"
+    },
+    {
+     "page": 13,
+     "to": 13,
+     "heading": "Facebook’s PyTorch is fast outpacing Google’s TensorFlow in research papers, which tends to be a leading indicator of production use down the line"
+    },
+    {
+     "page": 14,
+     "to": 14,
+     "heading": "PyTorch is also more popular than TensorFlow in paper implementations on GitHub"
+    },
+    {
+     "page": 15,
+     "to": 15,
+     "heading": "Language models: Welcome to the Billion Parameter club"
+    },
+    {
+     "page": 16,
+     "to": 16,
+     "heading": "Bigger models, datasets and compute budgets clearly drive performance"
+    },
+    {
+     "page": 17,
+     "to": 17,
+     "heading": "Tuning billions of model parameters costs millions of dollars"
+    },
+    {
+     "page": 18,
+     "to": 18,
+     "heading": "To achieve the needed quality improvements in machine translation, Google’s final model trained for the equivalent of 22 TPU v3 core years or ~5 days with 2,048"
+    },
+    {
+     "page": 19,
+     "to": 19,
+     "heading": "We’re rapidly approaching outrageous computational, economic, and environmental costs to gain incrementally smaller improvements in model performance"
+    },
+    {
+     "page": 20,
+     "to": 20,
+     "heading": "A larger model needs less data than a smaller peer to achieve the same performance"
+    },
+    {
+     "page": 21,
+     "to": 21,
+     "heading": "Low resource languages with limited training data are a beneficiary of large models"
+    },
+    {
+     "page": 22,
+     "to": 22,
+     "heading": "Even as deep learning consumes more data, it continues to get more efficient"
+    },
+    {
+     "page": 23,
+     "to": 23,
+     "heading": "Yet, for some use cases like dialogue small, data-efficient models can trump large models"
+    },
+    {
+     "page": 24,
+     "to": 24,
+     "heading": "A new generation of transformer language models are unlocking new NLP use-cases"
+    },
+    {
+     "page": 25,
+     "to": 25,
+     "heading": "Computer, please convert my code into another programming language"
+    },
+    {
+     "page": 26,
+     "to": 26,
+     "heading": "Computer, can you automatically repair my buggy programs too?"
+    },
+    {
+     "page": 27,
+     "to": 27,
+     "heading": "NLP benchmarks take a beating: Over a dozen teams outrank the human GLUE baseline"
+    },
+    {
+     "page": 28,
+     "to": 28,
+     "heading": "What’s next after SuperGLUE? More challenging NLP benchmarks zero-in on knowledge"
+    },
+    {
+     "page": 29,
+     "to": 29,
+     "heading": "The transformer’s ability to generalise is remarkable. It can be thought of as a new layer type that is more powerful than convolutions because it can process s"
+    },
+    {
+     "page": 30,
+     "to": 30,
+     "heading": "Biology is experiencing its “AI moment”: Over 21,000 papers in 2020 alone"
+    },
+    {
+     "page": 31,
+     "to": 31,
+     "heading": "From physical object recognition to “cell painting”: Decoding biology through images"
+    },
+    {
+     "page": 32,
+     "to": 32,
+     "heading": "Deep learning on cellular microscopy accelerates biological discovery with drug screens"
+    },
+    {
+     "page": 33,
+     "to": 33,
+     "heading": "Ophthalmology advances as the sandbox for deep learning applied to medical imaging"
+    },
+    {
+     "page": 34,
+     "to": 34,
+     "heading": "AI-based screening mammography reduces false positives and false negatives in two large, clinically-representative datasets from the US and UK"
+    },
+    {
+     "page": 35,
+     "to": 35,
+     "heading": "Causal Inference: Taking ML beyond correlation"
+    },
+    {
+     "page": 36,
+     "to": 36,
+     "heading": "Causal reasoning is a vital missing ingredient for applying AI to medical diagnosis"
+    },
+    {
+     "page": 37,
+     "to": 37,
+     "heading": "Model explainability is an important area of AI safety: A new approach aims to incorporate causal structure between input features into model explanations"
+    },
+    {
+     "page": 38,
+     "to": 38,
+     "heading": "Reinforcement learning helps ensure that molecules you discover in silico can actually be synthesized in the lab. This helps chemists avoid dead ends during dru"
+    },
+    {
+     "page": 39,
+     "to": 39,
+     "heading": "Have your desired molecule? ML will generate a synthesis plan faster than you can"
+    },
+    {
+     "page": 40,
+     "to": 40,
+     "heading": "Graph neural networks: Solving problems by making use of 3D input data"
+    },
+    {
+     "page": 41,
+     "to": 41,
+     "heading": "Graph networks learn to guide antibiotic drug screening, leading to new drugs in vivo"
+    },
+    {
+     "page": 42,
+     "to": 42,
+     "heading": "Enhancing chemical property prediction using graph neural networks"
+    },
+    {
+     "page": 43,
+     "to": 43,
+     "heading": "AI sifts through chemical space using DNA-encoded small molecule libraries (DEL)"
+    },
+    {
+     "page": 44,
+     "to": 44,
+     "heading": "Language models show promise in learning to predict protein properties from amino acid sequences alone"
+    },
+    {
+     "page": 45,
+     "to": 45,
+     "heading": "COVID-19: Analyzing symptoms from over 4 million contributors detects novel disease symptom ahead of public health community and could inform diagnosis without"
+    },
+    {
+     "page": 46,
+     "to": 46,
+     "heading": "Drug discovery goes open source to tackle COVID-19. This is a rare example of where AI is being actively used on a clearly-defined problem that’s part of the CO"
+    },
+    {
+     "page": 47,
+     "to": 47,
+     "heading": "Missed out on strawberries and cream this year? A controllable synthetic video version of Wimbledon tennis matches"
+    },
+    {
+     "page": 48,
+     "to": 48,
+     "heading": "Attention turns to computer vision tasks like object detection and segmentation"
+    },
+    {
+     "page": 49,
+     "to": 49,
+     "heading": "Computer vision predicts where an agent can walk beyond what is seen"
+    },
+    {
+     "page": 50,
+     "to": 50,
+     "heading": "Computer vision learns stereo from single images"
+    },
+    {
+     "page": 51,
+     "to": 51,
+     "heading": "Enabling the use of consumer-grade 360° cameras in construction using deep learning"
+    },
+    {
+     "page": 52,
+     "to": 52,
+     "heading": "Learning dynamic behaviors through latent imagination"
+    },
+    {
+     "page": 53,
+     "to": 53,
+     "heading": "Learning to drive by predicting and reasoning about the future"
+    },
+    {
+     "page": 54,
+     "to": 54,
+     "heading": "Visual Question Answering about everyday images"
+    },
+    {
+     "page": 55,
+     "to": 55,
+     "heading": "Learning a multi-purpose generative model from a single natural image"
+    },
+    {
+     "page": 56,
+     "to": 56,
+     "heading": "On-device computer vision models that won’t drain your battery"
+    },
+    {
+     "page": 57,
+     "to": 57,
+     "heading": "Evolving entire algorithms from basic mathematical operations alone with AutoML-Zero"
+    },
+    {
+     "page": 58,
+     "to": 58,
+     "heading": "Kicked off by Google in 2016, federated learning research is now booming"
+    },
+    {
+     "page": 59,
+     "to": 59,
+     "heading": "OpenMined, the leading open-source community for privacy-preserving ML, demonstrates the first open-source federated learning platform for web, mobile, server,"
+    },
+    {
+     "page": 60,
+     "to": 60,
+     "heading": "Prospective testing begins for privacy-preserving AI applied to medical imaging"
+    },
+    {
+     "page": 61,
+     "to": 61,
+     "heading": "Gaussian Processes (GPs) Strike Back: Quantified uncertainty and faster training speed"
+    },
+    {
+     "page": 62,
+     "to": 62,
+     "heading": "2019 Prediction outcome: Google quantum supremacy"
+    }
+   ],
+   "summary": [
+    "A new generation of transformer language models are unlocking new NLP use-cases.",
+    "Huge models, large companies and massive training costs dominate the hottest area of AI today: Natural Language Processing.",
+    "Biology is experiencing its “AI moment”: From medical imaging, genetics, proteomics, chemistry to drug discovery.",
+    "AI is mostly closed source: Only 15% of papers publish their code, which harms accountability and reproducibility in AI."
+   ]
+  },
+  {
+   "name": "Talent",
+   "count": 18,
+   "slides": [
+    {
+     "page": 64,
+     "to": 64,
+     "heading": "The Great Brain Drain: AI professors depart US universities for technology companies"
+    },
+    {
+     "page": 65,
+     "to": 65,
+     "heading": "Tech companies endow AI professorships in return for poaching, but is this really enough?"
+    },
+    {
+     "page": 66,
+     "to": 66,
+     "heading": "The loss of AI professors seems to matter: Departures correlate with reduced graduate entrepreneurship across 69 US universities"
+    },
+    {
+     "page": 67,
+     "to": 67,
+     "heading": "Can €100M buy you 50 professors for a new AI Institute?"
+    },
+    {
+     "page": 68,
+     "to": 68,
+     "heading": "A $100M donation from Silver Lake founder to mint the Roux Institute at Northeastern University: New graduate degrees that focus on AI applied to the digital an"
+    },
+    {
+     "page": 69,
+     "to": 69,
+     "heading": "2019 Prediction outcome: Abu Dhabi opens the “World’s first AI University”"
+    },
+    {
+     "page": 70,
+     "to": 70,
+     "heading": "Chinese-educated researchers make increasingly significant contributions at NeurIPS"
+    },
+    {
+     "page": 71,
+     "to": 71,
+     "heading": "But after leaving university in China, 54% of graduates who go on to publish at NeurIPS move to the USA"
+    },
+    {
+     "page": 72,
+     "to": 72,
+     "heading": "The US is an incredibly strong talent retainer post-PhD"
+    },
+    {
+     "page": 73,
+     "to": 73,
+     "heading": "Foreign national graduates of US AI PhD programs are most likely to end up in large companies whereas American nationals are more likely to end up in startups o"
+    },
+    {
+     "page": 74,
+     "to": 74,
+     "heading": "The UK and China are the biggest beneficiaries of American-educated AI PhDs who leave the US after graduation"
+    },
+    {
+     "page": 75,
+     "to": 75,
+     "heading": "The majority of top AI researchers working in the US were not trained in America"
+    },
+    {
+     "page": 76,
+     "to": 76,
+     "heading": "Given how dependent America’s AI industry is on immigrants there has been a strong backlash to Trump’s proclamation to suspend H1-B visas. Eight federal lawsuit"
+    },
+    {
+     "page": 77,
+     "to": 77,
+     "heading": "American institutions and corporations continue to dominate NeurIPS 2019 papers"
+    },
+    {
+     "page": 78,
+     "to": 78,
+     "heading": "The same is true at ICML 2020: American organisations cement their leadership position"
+    },
+    {
+     "page": 79,
+     "to": 79,
+     "heading": "Leading Universities continue to expand AI course enrollment"
+    },
+    {
+     "page": 80,
+     "to": 80,
+     "heading": "Demand outstrips supply for AI talent"
+    },
+    {
+     "page": 81,
+     "to": 81,
+     "heading": "While hot, the AI talent market is not immune to the COVID-19 pandemic"
+    }
+   ],
+   "summary": [
+    "American institutions and corporations further their dominance of major academic conference papers acceptances.",
+    "Multiple new institutions of higher education dedicated to AI are formed.",
+    "Corporate-driven academic brain drain is significant and appears to negatively impact entrepreneurship.",
+    "US AI ecosystem is fuelled by foreign talent and the contribution of researchers educated in China to world-class papers is clear."
+   ]
+  },
+  {
+   "name": "Industry",
+   "count": 47,
+   "slides": [
+    {
+     "page": 83,
+     "to": 83,
+     "heading": "The first phase 1 clinical trial of an AI-designed drug begins in Japan to treat OCD patients"
+    },
+    {
+     "page": 84,
+     "to": 84,
+     "heading": "Emerging evidence that large pharma is validating AI-first therapeutic discovery outputs"
+    },
+    {
+     "page": 85,
+     "to": 85,
+     "heading": "AI-first drug discovery startups raising mega rounds and fulfilling their “platform strategies”"
+    },
+    {
+     "page": 86,
+     "to": 86,
+     "heading": "2019 Prediction outcome: Large pharma and startups ally around privacy-preserving machine learning for drug discovery"
+    },
+    {
+     "page": 87,
+     "to": 87,
+     "heading": "Deep learning models interpret protein biology to find new therapeutics"
+    },
+    {
+     "page": 88,
+     "to": 88,
+     "heading": "Deep learning revamps super-resolution microscopy imaging from acquisition to analysis"
+    },
+    {
+     "page": 89,
+     "to": 89,
+     "heading": "Using genetic, metabolomic, metagenomic and meal-context information from 1,100 study participants to predict individuals’ metabolic response to food at scale"
+    },
+    {
+     "page": 90,
+     "to": 90,
+     "heading": "In 2019, the FDA acknowledged that the traditional paradigm of medical device regulation was not designed for AI-first software which improves over time."
+    },
+    {
+     "page": 91,
+     "to": 91,
+     "heading": "New international guidelines are drafted for clinical trial protocols (SPIRIT-AI) and reports (CONSORT-AI) that involve AI systems in a bid to improve both qual"
+    },
+    {
+     "page": 92,
+     "to": 92,
+     "heading": "The first reimbursement approval for a deep learning-based medical imaging product has been granted by the Centers for Medicare and Medicaid Services (CMS) in t"
+    },
+    {
+     "page": 93,
+     "to": 93,
+     "heading": "US states continue to legislate autonomous vehicles policies"
+    },
+    {
+     "page": 94,
+     "to": 94,
+     "heading": "Even so, driverless cars are still not so driverless: Only 3 of 66 companies with AV testing permits in California are allowed to test without safety drivers si"
+    },
+    {
+     "page": 95,
+     "to": 95,
+     "heading": "Self-driving mileage in California remains microscopic compared to human driving"
+    },
+    {
+     "page": 96,
+     "to": 96,
+     "heading": "Sketchy metrics: Tracking AV progress is complicated by the industry’s focus on miles per disengagement, which is hard to benchmark and is not reported across a"
+    },
+    {
+     "page": 97,
+     "to": 97,
+     "heading": "Self-driving: When even a billion dollars isn’t enough"
+    },
+    {
+     "page": 98,
+     "to": 98,
+     "heading": "The main self-driving contenders raised almost $7B in private rounds since July 2019"
+    },
+    {
+     "page": 99,
+     "to": 99,
+     "heading": "Another self-driving group, DiDi, spins off from its parent and raises $500M"
+    },
+    {
+     "page": 100,
+     "to": 100,
+     "heading": "Capital is used to vertically-integrate and deepen technology moats, e.g. in-house LiDAR"
+    },
+    {
+     "page": 101,
+     "to": 101,
+     "heading": "Meanwhile, LiDAR incumbent Velodyne and challenger Luminar both go public on the Nasdaq via reverse mergers (SPAC) to compete with hardware and ADAS software"
+    },
+    {
+     "page": 102,
+     "to": 102,
+     "heading": "Supervised learning and the cost of edge cases: New technology approaches are needed"
+    },
+    {
+     "page": 103,
+     "to": 103,
+     "heading": "Leading companies crowdsource ideas from open source using data they’ve generated"
+    },
+    {
+     "page": 104,
+     "to": 104,
+     "heading": "The Next Step: New models and a shift in focus from perception to motion prediction"
+    },
+    {
+     "page": 105,
+     "to": 105,
+     "heading": "The new frontier of self-driving development is machine learning for planning"
+    },
+    {
+     "page": 106,
+     "to": 106,
+     "heading": "The consumer-first approach to self-driving: Tesla has hundreds of thousands of Autopilot-enabled cars in the wild and consumers help inch it towards “Full Self"
+    },
+    {
+     "page": 107,
+     "to": 107,
+     "heading": "AI problems like self-driving thrive on compute: New providers of specialized AI compute platforms are already onto their generation 2+ products"
+    },
+    {
+     "page": 108,
+     "to": 108,
+     "heading": "Graphcore M2000 offers faster training time to drop the cost of state-of-the-art models"
+    },
+    {
+     "page": 109,
+     "to": 109,
+     "heading": "Google’s new TPU v4 delivers up to a 3.7x training speedup over their TPU v3"
+    },
+    {
+     "page": 110,
+     "to": 110,
+     "heading": "NVIDIA will not rest either: Up to 2.5x training speedups with the new A100 GPU vs V100"
+    },
+    {
+     "page": 111,
+     "to": 111,
+     "heading": "The rise of MLOps (DevOps for ML) signals an industry shift from technology R&D (how to build models) to operations (how to run models)"
+    },
+    {
+     "page": 112,
+     "to": 112,
+     "heading": "As AI adoption grows, regulators give developers more to think about"
+    },
+    {
+     "page": 113,
+     "to": 113,
+     "heading": "Enterprises report that AI drives revenue in sales and marketing while reducing costs in supply chain management and manufacturing functions"
+    },
+    {
+     "page": 114,
+     "to": 114,
+     "heading": "RPA and computer vision are the most common deployed techniques in the enterprise. Speech, natural language generation and physical robots are the least common"
+    },
+    {
+     "page": 115,
+     "to": 115,
+     "heading": "Robotic process automation continues to tear through the enterprise"
+    },
+    {
+     "page": 116,
+     "to": 116,
+     "heading": "AI dialogue assistants are live and handling calls from UK customers today"
+    },
+    {
+     "page": 117,
+     "to": 117,
+     "heading": "Computer vision unlocks faster accident and disaster recovery intervention"
+    },
+    {
+     "page": 118,
+     "to": 118,
+     "heading": "No-code ML automation: A universal prediction API for 360 customer data"
+    },
+    {
+     "page": 119,
+     "to": 119,
+     "heading": "NLP is used to automate quantification of a company’s Environmental, Social and Governance (ESG) perception using the world’s news"
+    },
+    {
+     "page": 120,
+     "to": 120,
+     "heading": "Machine learning protects humans from email spear phishing attacks"
+    },
+    {
+     "page": 121,
+     "to": 121,
+     "heading": "Computer vision detects subtle evidence of tampered identity documents"
+    },
+    {
+     "page": 122,
+     "to": 122,
+     "heading": "AI is the key to Web-scale content analysis for money laundering and terrorist financing"
+    },
+    {
+     "page": 123,
+     "to": 123,
+     "heading": "Machine translation unlocks financial crime classification globally"
+    },
+    {
+     "page": 124,
+     "to": 124,
+     "heading": "BERT language model goes mainstream: Upgrading Google and Microsoft’s Bing search query understanding"
+    },
+    {
+     "page": 125,
+     "to": 125,
+     "heading": "Berkshire Grey robotic installations are achieving millions of robotic picks per month"
+    },
+    {
+     "page": 126,
+     "to": 126,
+     "heading": "Manufacturing: CNC Machine programming starts to be automated"
+    },
+    {
+     "page": 127,
+     "to": 127,
+     "heading": "Open source model and dataset sharing is driving NLP’s cambrian explosion"
+    },
+    {
+     "page": 128,
+     "to": 128,
+     "heading": "Open source conversational AI expands its footprint across industry"
+    },
+    {
+     "page": 129,
+     "to": 129,
+     "heading": "Private >$15M funding rounds for AI-first companies remain strong in spite of COVID-19"
+    }
+   ],
+   "summary": [
+    "The first trial of an AI-discovered drug begins in Japan and the first US medical reimbursement for AI-based imaging procedure is granted.",
+    "Self-driving car mileage remains microscopic and open sourcing of data grows to crowdsource new solutions.",
+    "Google, Graphcore, and NVIDIA continue to make major advances in their AI hardware platforms.",
+    "NLP applications in industry continue to expand their footprint and are implemented in Google Search and Microsoft Bing."
+   ]
+  },
+  {
+   "name": "Politics",
+   "count": 40,
+   "slides": [
+    {
+     "page": 131,
+     "to": 131,
+     "heading": "Ethical risks: A group of researchers have spent years helping to frame the ethical risks of deploying ML in certain sensitive contexts. This year those issues"
+    },
+    {
+     "page": 132,
+     "to": 132,
+     "heading": "Facial recognition is remarkably common around the world"
+    },
+    {
+     "page": 133,
+     "to": 133,
+     "heading": "Facial recognition: From potential risks to wrongful arrests"
+    },
+    {
+     "page": 134,
+     "to": 134,
+     "heading": "Facial recognition: Facebook settles class action lawsuit for $650M"
+    },
+    {
+     "page": 135,
+     "to": 135,
+     "heading": "Clearview exposes what is now technically possible with facial recognition"
+    },
+    {
+     "page": 136,
+     "to": 137,
+     "heading": "Facial recognition: More thoughtful approaches gather steam"
+    },
+    {
+     "page": 138,
+     "to": 138,
+     "heading": "Facial recognition: A new legal precedent in the UK emphasizes that facial recognition tools cannot “move fast and break things”"
+    },
+    {
+     "page": 139,
+     "to": 139,
+     "heading": "Facial recognition: Washington State passes new law with active support from Microsoft"
+    },
+    {
+     "page": 140,
+     "to": 140,
+     "heading": "Facial recognition: The first legal challenge in China"
+    },
+    {
+     "page": 141,
+     "to": 141,
+     "heading": "Lawmakers scramble to legislate against the use of deepfakes"
+    },
+    {
+     "page": 142,
+     "to": 142,
+     "heading": "Algorithmic decision making: Regulatory pressure builds"
+    },
+    {
+     "page": 143,
+     "to": 143,
+     "heading": "GPT-3, like GPT-2, still outputs biased predictions when prompted with topics of religion"
+    },
+    {
+     "page": 144,
+     "to": 144,
+     "heading": "From DeepMind to U.S. Army Research Lab, AI research agendas start to overlap"
+    },
+    {
+     "page": 145,
+     "to": 145,
+     "heading": "The U.S. continues to make major investments to implement military AI systems"
+    },
+    {
+     "page": 146,
+     "to": 146,
+     "heading": "Startups at intersection of AI and defense raise large financing rounds"
+    },
+    {
+     "page": 147,
+     "to": 147,
+     "heading": "Is US-China competition weakening the Missile Technology Control Regime?"
+    },
+    {
+     "page": 148,
+     "to": 148,
+     "heading": "After AlphaGo and AlphaStar...AlphaDogfight"
+    },
+    {
+     "page": 149,
+     "to": 149,
+     "heading": "The US Secretary of Defense targets 2024 for real-life AI vs human dogfight"
+    },
+    {
+     "page": 150,
+     "to": 150,
+     "heading": "Many actors attempt to define principles for responsible use of AI"
+    },
+    {
+     "page": 151,
+     "to": 151,
+     "heading": "Two of the leading AI conferences adopt new ethics codes"
+    },
+    {
+     "page": 152,
+     "to": 152,
+     "heading": "Google is leaning into fairness, interpretability, privacy and security of AI models"
+    },
+    {
+     "page": 153,
+     "to": 153,
+     "heading": "White House extends its ban on Chinese companies with ties to surveillance in Xinjiang"
+    },
+    {
+     "page": 154,
+     "to": 154,
+     "heading": "Huawei is an increasingly dominant player in smartphones and is investing heavily in machine learning technology"
+    },
+    {
+     "page": 155,
+     "to": 155,
+     "heading": "Semiconductors amplify the geopolitical significance of Taiwan and particularly TSMC"
+    },
+    {
+     "page": 156,
+     "to": 156,
+     "heading": "Taiwan’s TSMC remains dominant in R&D expenditure and semiconductor manufacturing"
+    },
+    {
+     "page": 157,
+     "to": 157,
+     "heading": "Chinese government sets up an additional $29B state-backed fund reduce its dependency on American semiconductor technology"
+    },
+    {
+     "page": 158,
+     "to": 158,
+     "heading": "China hires over 100 TSMC engineers in push to close gap in semiconductor capabilities"
+    },
+    {
+     "page": 159,
+     "to": 159,
+     "heading": "US Senate proposes the CHIPS for America Act"
+    },
+    {
+     "page": 160,
+     "to": 160,
+     "heading": "Given mounting concerns over chips, cross border M&A remains highly politicised"
+    },
+    {
+     "page": 161,
+     "to": 161,
+     "heading": "AI Nationalism: Governments increasingly plan to scrutinise acquisitions of AI companies"
+    },
+    {
+     "page": 162,
+     "to": 162,
+     "heading": "The likely sale of Arm to NVIDIA is questioned by many, including its founder"
+    },
+    {
+     "page": 163,
+     "to": 163,
+     "heading": "AI Nationalism in the US: AI budgets continue to expand"
+    },
+    {
+     "page": 164,
+     "to": 164,
+     "heading": "AI Nationalism in the US: A major new bi-partisan act is proposed"
+    },
+    {
+     "page": 165,
+     "to": 165,
+     "heading": "AI Nationalism in China: Decentralising policy experimentation to cities"
+    },
+    {
+     "page": 166,
+     "to": 166,
+     "heading": "AI Nationalism in the UK: China hawks in the UK become more active"
+    },
+    {
+     "page": 167,
+     "to": 167,
+     "heading": "Another wave of countries declare national AI strategies"
+    },
+    {
+     "page": 168,
+     "to": 168,
+     "heading": "Evidence suggests that the US tax code incentivises replacing humans with robots"
+    },
+    {
+     "page": 169,
+     "to": 169,
+     "heading": "Jobs at risk of automation in the EU 19 countries"
+    },
+    {
+     "page": 170,
+     "to": 170,
+     "heading": "Bengio, Hassabis, Ng and other AI research leaders unite at NeurIPS 2019 in a call to action for climate change"
+    }
+   ],
+   "summary": [
+    "After two wrongful arrests involving facial recognition, ethical risks that researchers have been warning about come into sharp focus.",
+    "Semiconductor companies continue to grow in geopolitical significance, particularly Taiwan’s TSMC.",
+    "The US Military is absorbing AI progress from academia and industry labs.",
+    "Nations pass laws to let them scrutinize foreign takeovers of AI companies and the UK’s Arm will be a key test."
+   ]
+  }
+ ]
+}

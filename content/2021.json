@@ -1,0 +1,1395 @@
+{
+ "year": 2021,
+ "title": "When Confidence Was Cheap",
+ "standfirst": "Money was nearly free in 2021, and companies used it to bet that software could buy houses, run offices and read faces. Meanwhile small teams and volunteers, often with borrowed computers, were building the tools that turned words into code and pictures.",
+ "report": {
+  "issued": "2021-10-12",
+  "authors": "Nathan Benaich and Ian Hogarth",
+  "pages": 188,
+  "pdf": "https://www.stateof.ai/State-of-AI-Report-2021.pdf",
+  "summaryPage": 7
+ },
+ "sections": [
+  {
+   "heading": "A website offers to buy your house",
+   "paragraphs": [
+    "On 25 February 2021, Zillow, the American property website, began treating its own estimates as bids. In more than 20 cities, the price its software guessed for a home became, for homes that qualified, an opening cash offer.[1] The estimate drew on public records, sales listings and a neural network that studied photographs, and chief operating officer Jeremy Wacksman said the move “demonstrates the confidence we have” in it.[1]",
+    "It was a good year for confidence. Because the pandemic was still hurting the economy, the US Federal Reserve held its main interest rate near zero and bought at least $120 billion of bonds a month to keep credit easy.[2]"
+   ]
+  },
+  {
+   "heading": "Everybody was buying",
+   "paragraphs": [
+    "Global venture funding reached $621 billion in 2021, more than double the year before, by CB Insights’ count.[3] Stanford’s AI Index put private investment in AI companies at about $93.5 billion, also more than double, while the number of newly funded AI companies slipped from 762 to 746.[4]",
+    "On 12 April Microsoft agreed to pay $19.7 billion, debt included, for Nuance, whose speech recognition took notes for doctors.[5] Nine days later UiPath, founded in Romania to automate repetitive office tasks, ended its first day of trading worth $35.8 billion.[6] That was about 59 times its previous year’s revenue, and the company was still losing money.[6]",
+    "Money could not hurry chips. Carmakers ran short first, then makers of phones, laptops and appliances, as the pandemic pushed up demand.[7] TSMC, the Taiwanese company that makes chips for Apple and others, promised $100 billion of new capacity over three years.[7] By September the consultancy AlixPartners expected the shortage to cost the world 7.7 million vehicles that year.[8]",
+    "NVIDIA, whose graphics chips (GPUs) also train AI, raised its data-center sales 58% to $10.61 billion in the financial year that ended in January 2022, though gaming still brought in more.[9] It also wanted to buy Arm, the British firm whose chip designs its rivals license, for $40 billion. On 2 December the US Federal Trade Commission sued to stop the deal, arguing it would give NVIDIA control of technology its competitors depend on.[10]"
+   ]
+  },
+  {
+   "heading": "The quieter work",
+   "paragraphs": [
+    "Other people were building things nobody could yet buy. On 5 January OpenAI had shown DALL-E, a program that drew pictures from a typed caption.[11] Its partner, CLIP, learned by playing a matching game: here is an image, here are 32,768 scraps of text, find the one that came with it.[12] Because the web supplied both pictures and captions, nobody had to label them by hand.[12] For the demonstration, DALL-E made 512 attempts at each caption and CLIP picked the best 32.[11]",
+    "OpenAI kept DALL-E to itself but released smaller versions of CLIP.[13] On the chat server of EleutherAI, a volunteer group, people learned to steer image programs with CLIP and discovered that adding the words “unreal engine,” the name of a video-game tool, made the results look better.[14] One member’s bot had produced more than 35,000 images by July.[14]",
+    "EleutherAI had started in 2020 with a message on Discord: “lets give OpenAI a run for their money.”[14] Google’s research program lent it chips. CoreWeave, a small cloud company, offered more, and no money changed hands.[14] The volunteers published 800 gigabytes of training text, then a language model with 6 billion parameters, the adjustable numbers a model tunes as it learns. They said it matched the similar-sized version of OpenAI’s GPT-3, and anyone could download it.[14]",
+    "In August another volunteer effort, LAION, released links to 400 million captioned images, sorted using CLIP.[13] Its authors warned that the uncurated links could lead to “disturbing content.”[13]",
+    "On 29 June GitHub, owned by Microsoft, previewed Copilot, which suggested whole lines or functions as a programmer typed.[15] The OpenAI model behind it had learned from public code. In OpenAI’s own test, a research version solved 28.8% of small programming problems at the first try; GPT-3 solved none.[16] One programmer whose code it had absorbed worried about copyright. Two legal scholars noted that no US court had ruled directly on such training, though they argued that it should be allowed.[17]",
+    "Some of the people behind GPT-3 had already left OpenAI. On 28 May their new company, Anthropic, led by siblings Dario and Daniela Amodei, announced $124 million to study how to make large AI systems reliable and steerable.[18]",
+    "DeepMind, Google’s London lab, gave away AlphaFold, a program that predicts the shape a protein folds into.[19] Decades of laboratory work had mapped 17% of the building blocks in human proteins; AlphaFold offered confident predictions for 58%.[19] On 22 July more than 350,000 predicted structures went online, free to everyone.[20]"
+   ]
+  },
+  {
+   "heading": "Two governments draft the rules",
+   "paragraphs": [
+    "On 21 April the European Commission proposed a law on AI that sorted uses by danger. Governments’ “social scoring” of citizens would be banned; software that screened job applicants or scored loans would face strict checks; spam filters would be left alone.[21] None of it was in force.",
+    "China moved faster and aimed at the feed. Rules issued on 31 December told apps to let people switch off algorithmic recommendations, and barred using customers’ habits to charge them unfairly different prices.[22] They would take effect on 1 March 2022.[22]"
+   ]
+  },
+  {
+   "heading": "What the report saw in October",
+   "paragraphs": [
+    "The fourth State of AI Report came out on 12 October. It read the stock-market listings as a sign that AI had entered its “deployment phase.”[23] It also paid attention to the quieter work, and admired EleutherAI as a “team of renegades.”[24]",
+    "Two ingredients of better picture-making were in its pages. Slide 36 explained diffusion, a method that starts with random noise and cleans it up step by step into an image, and called it a serious rival to the older technique.[25] Slide 39 noted that the wording of a prompt strongly affected what DALL-E drew.[26] The report did not put the two together. Its text does not mention Zillow, which stopped signing contracts for new homes six days later.[27]"
+   ]
+  },
+  {
+   "heading": "The second of November",
+   "paragraphs": [
+    "Zillow had bought 3,805 homes in the spring quarter.[28] Anonymous staff told Business Insider that managers, chasing a rival called Opendoor, raised their offers under the name Project Ketchup; Zillow declined to comment to Inman, which relayed the report. “No one pumped the brakes,” one said.[29] In the summer quarter Zillow bought 9,680 homes, about 105 a day, and sold 3,032.[30]",
+    "On 2 November it said it was closing the business and cutting about a quarter of its staff.[30] It marked down the homes it held by $304 million, roughly $31,000 apiece.[30] Co-founder Rich Barton said “the unpredictability in forecasting home prices far exceeds what we anticipated.”[30] That markdown was about two and a half times what Anthropic had raised.[18]",
+    "The same day Facebook, whose parent company had renamed itself Meta the week before, said it would stop recognizing faces in photos[31] and delete the face records of more than a billion people, while keeping the technology for narrow uses such as unlocking an account.[32] It cited public concern and the lack of clear rules.[31]"
+   ]
+  },
+  {
+   "heading": "Loose ends",
+   "paragraphs": [
+    "Face recognition still had buyers. On 10 December the US Treasury barred Americans from investing in SenseTime, one of China’s most valuable AI companies, saying a subsidiary had built software to pick out ethnic Uyghurs.[33] SenseTime called the accusations “unfounded” and postponed its Hong Kong listing.[34] It listed anyway on 30 December, raising $740 million, and the shares rose as much as 23% that day.[35]",
+    "On 15 December the Federal Reserve, with inflation above its target, said it would trim its monthly bond-buying by $30 billion, leaving interest rates near zero.[36] Five days later OpenAI researchers posted a paper on GLIDE, which joined text prompts to diffusion. Human judges preferred its pictures to DALL-E’s, for realism, 87% of the time.[37] Europe’s law was still a draft, no court had ruled on Copilot, and NVIDIA’s trial over Arm was set for the following August.[10]"
+   ]
+  }
+ ],
+ "dates": [
+  {
+   "date": "2021-01-05",
+   "text": "OpenAI shows DALL-E and CLIP",
+   "ref": 11
+  },
+  {
+   "date": "2021-02-25",
+   "text": "Zillow turns its price estimates into opening cash offers",
+   "ref": 1
+  },
+  {
+   "date": "2021-04-01",
+   "text": "TSMC promises $100 billion of new capacity over three years",
+   "ref": 7
+  },
+  {
+   "date": "2021-04-12",
+   "text": "Microsoft agrees to buy Nuance for $19.7 billion",
+   "ref": 5
+  },
+  {
+   "date": "2021-04-21",
+   "text": "European Commission proposes the AI Act",
+   "ref": 21
+  },
+  {
+   "date": "2021-04-21",
+   "text": "UiPath closes its first trading day worth $35.8 billion",
+   "ref": 6
+  },
+  {
+   "date": "2021-05-28",
+   "text": "Anthropic announces a $124 million first round",
+   "ref": 18
+  },
+  {
+   "date": "2021-06-29",
+   "text": "GitHub previews Copilot",
+   "ref": 15
+  },
+  {
+   "date": "2021-07-22",
+   "text": "AlphaFold database opens with more than 350,000 predicted structures",
+   "ref": 20
+  },
+  {
+   "date": "2021-08-20",
+   "text": "LAION releases 400 million captioned image links",
+   "ref": 13
+  },
+  {
+   "date": "2021-10-12",
+   "text": "State of AI Report 2021 is published",
+   "ref": 23
+  },
+  {
+   "date": "2021-11-02",
+   "text": "Zillow closes its home-buying business",
+   "ref": 30
+  },
+  {
+   "date": "2021-12-10",
+   "text": "US bars Americans from investing in SenseTime",
+   "ref": 33
+  },
+  {
+   "date": "2021-12-20",
+   "text": "OpenAI posts GLIDE, joining text prompts to diffusion",
+   "ref": 37
+  }
+ ],
+ "numbers": [
+  {
+   "value": "$93.5 billion",
+   "what": "private investment in AI companies in 2021, more than double 2020",
+   "ref": 4
+  },
+  {
+   "value": "105 homes a day",
+   "what": "Zillow’s average buying pace, July to September (9,680 homes over 92 days)",
+   "ref": 30
+  },
+  {
+   "value": "$304 million",
+   "what": "Zillow’s write-down on homes it held at the end of September",
+   "ref": 30
+  },
+  {
+   "value": "$124 million",
+   "what": "Anthropic’s first funding round",
+   "ref": 18
+  },
+  {
+   "value": "7.7 million",
+   "what": "vehicles AlixPartners expected would not be built in 2021 for lack of parts, chiefly chips",
+   "ref": 8
+  },
+  {
+   "value": "350,000+",
+   "what": "protein structures AlphaFold put online for free",
+   "ref": 20
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "title": "Zillow Starts Making Cash Offers For the Zestimate",
+   "publisher": "Zillow",
+   "date": "2021-02-25",
+   "locator": "Paragraphs 1, 4 and 6",
+   "url": "https://zillow.mediaroom.com/2021-02-25-Zillow-Starts-Making-Cash-Offers-For-the-Zestimate",
+   "tier": "primary"
+  },
+  {
+   "n": 2,
+   "title": "Federal Reserve issues FOMC statement, January 27, 2021",
+   "publisher": "Federal Reserve",
+   "date": "2021-01-27",
+   "locator": "Paragraph 4",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 3,
+   "title": "State of Venture 2021 Report",
+   "publisher": "CB Insights",
+   "date": "2022-01-12",
+   "locator": "TLDR page, ‘Global financing. Record year.’",
+   "url": "https://www.cbinsights.com/reports/CB-Insights_Venture-Report-2021.pdf",
+   "tier": "press"
+  },
+  {
+   "n": 4,
+   "title": "The 2022 AI Index Report",
+   "publisher": "Stanford HAI",
+   "date": "2022-03-16",
+   "locator": "Key Takeaways, ‘Private investment in AI soared while investment concentration intensified’",
+   "url": "https://hai.stanford.edu/ai-index/2022-ai-index-report",
+   "tier": "primary"
+  },
+  {
+   "n": 5,
+   "title": "Microsoft accelerates industry cloud strategy for healthcare with the acquisition of Nuance",
+   "publisher": "Microsoft",
+   "date": "2021-04-12",
+   "locator": "Paragraphs 1 and 3",
+   "url": "https://news.microsoft.com/source/2021/04/12/microsoft-accelerates-industry-cloud-strategy-for-healthcare-with-the-acquisition-of-nuance/",
+   "tier": "primary"
+  },
+  {
+   "n": 6,
+   "title": "UiPath climbs 23% in stock market debut after one of largest US software IPOs in history",
+   "publisher": "CNBC",
+   "date": "2021-04-21",
+   "locator": "Paragraphs 1, 2 and 4",
+   "url": "https://www.cnbc.com/2021/04/21/uipath-rises-17percent-in-nyse-debut-after-one-of-top-software-ipos-ever.html",
+   "tier": "press"
+  },
+  {
+   "n": 7,
+   "title": "TSMC to invest $100 billion over 3 years to meet chip demand",
+   "publisher": "Reuters",
+   "date": "2021-04-01",
+   "locator": "Paragraphs 1 and 3",
+   "url": "https://www.reuters.com/article/us-tsmc-investment-plan/tsmc-to-invest-100-billion-over-3-years-to-meet-chip-demand-idUSKBN2BO3ZJ/",
+   "tier": "press"
+  },
+  {
+   "n": 8,
+   "title": "Shortages related to semiconductors to cost the auto industry $210 billion in revenues this year",
+   "publisher": "AlixPartners",
+   "date": "2021-09-23",
+   "locator": "Paragraph 1",
+   "url": "https://www.alixpartners.com/newsroom/press-release-shortages-related-to-semiconductors-to-cost-the-auto-industry-210-billion-in-revenues-this-year-says-new-alixpartners-forecast/",
+   "tier": "primary"
+  },
+  {
+   "n": 9,
+   "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2022",
+   "publisher": "NVIDIA",
+   "date": "2022-02-16",
+   "locator": "Gaming and Data Center bullets (fiscal year ended January 30, 2022)",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2022",
+   "tier": "primary"
+  },
+  {
+   "n": 10,
+   "title": "FTC Sues to Block $40 Billion Semiconductor Chip Merger (copy of the press release)",
+   "publisher": "Federal Trade Commission, copy at appliedantitrust.com",
+   "date": "2021-12-02",
+   "locator": "Page 1, paragraph 1; page 2 for the trial date",
+   "url": "https://www.appliedantitrust.com/14_merger_litigation/cases_ftc/nvidia_arm2021/1_ftc/nvidia_ftc_complaint2021_12_02nr.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 11,
+   "title": "DALL·E: Creating images from text",
+   "publisher": "OpenAI",
+   "date": "2021-01-05",
+   "locator": "Introduction; ‘Capabilities’, paragraph 1; ‘Drawing multiple objects’",
+   "url": "https://openai.com/index/dall-e/",
+   "tier": "primary"
+  },
+  {
+   "n": 12,
+   "title": "CLIP: Connecting text and images",
+   "publisher": "OpenAI",
+   "date": "2021-01-05",
+   "locator": "Section ‘Approach’, paragraph 1",
+   "url": "https://openai.com/index/clip/",
+   "tier": "primary"
+  },
+  {
+   "n": 13,
+   "title": "LAION-400-Million Open Dataset",
+   "publisher": "LAION",
+   "date": "2021-08-20",
+   "locator": "‘What can we do with the LAION-400M dataset?’, ‘Who ran this?’ and ‘Disclaimer & Content Warning’",
+   "url": "https://laion.ai/blog/laion-400-open-dataset/",
+   "tier": "primary"
+  },
+  {
+   "n": 14,
+   "title": "What A Long, Strange Trip It’s Been: EleutherAI One Year Retrospective",
+   "publisher": "EleutherAI",
+   "date": "2021-07-07",
+   "locator": "Sections ‘From Humble Beginnings’, ‘The Pile’, ‘First Results’, ‘GPT-Neo and GPT-J’, ‘The Revival of #art’",
+   "url": "https://blog.eleuther.ai/year-one/",
+   "tier": "primary"
+  },
+  {
+   "n": 15,
+   "title": "Introducing GitHub Copilot: your AI pair programmer",
+   "publisher": "GitHub",
+   "date": "2021-06-29",
+   "locator": "Paragraphs 1 and 2",
+   "url": "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+   "tier": "primary"
+  },
+  {
+   "n": 16,
+   "title": "Evaluating Large Language Models Trained on Code",
+   "publisher": "OpenAI, arXiv",
+   "date": "2021-07-07",
+   "locator": "Abstract, page 1",
+   "url": "https://arxiv.org/pdf/2107.03374v1",
+   "tier": "primary"
+  },
+  {
+   "n": 17,
+   "title": "GitHub’s automatic coding tool rests on untested legal ground",
+   "publisher": "The Verge",
+   "date": "2021-07-07",
+   "locator": "Paragraphs 5 to 7",
+   "url": "https://www.theverge.com/2021/7/7/22561180/github-copilot-legal-copyright-fair-use-public-code",
+   "tier": "press"
+  },
+  {
+   "n": 18,
+   "title": "Anthropic raises $124 million to build more reliable, general AI systems",
+   "publisher": "Anthropic",
+   "date": "2021-05-28",
+   "locator": "Paragraph 1",
+   "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+   "tier": "primary"
+  },
+  {
+   "n": 19,
+   "title": "Highly accurate protein structure prediction for the human proteome",
+   "publisher": "Nature",
+   "date": "2021-07-22",
+   "locator": "Abstract",
+   "url": "https://www.nature.com/articles/s41586-021-03828-1",
+   "tier": "primary"
+  },
+  {
+   "n": 20,
+   "title": "Putting the power of AlphaFold into the world’s hands",
+   "publisher": "DeepMind",
+   "date": "2021-07-22",
+   "locator": "Paragraphs on the database launch and on the human proteome (the page now shows a later date)",
+   "url": "https://deepmind.google/blog/putting-the-power-of-alphafold-into-the-worlds-hands/",
+   "tier": "primary"
+  },
+  {
+   "n": 21,
+   "title": "Europe fit for the Digital Age: Commission proposes new rules and actions for excellence and trust in Artificial Intelligence",
+   "publisher": "European Commission",
+   "date": "2021-04-21",
+   "locator": "‘The European approach to trustworthy AI’, risk categories",
+   "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_21_1682/IP_21_1682_EN.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 22,
+   "title": "Provisions on the Management of Algorithmic Recommendations in Internet Information Services (translation)",
+   "publisher": "China Law Translate",
+   "date": "2021-12-31",
+   "locator": "Header (promulgation date); Articles 17, 21 and 35",
+   "url": "https://www.chinalawtranslate.com/en/algorithms/",
+   "tier": "primary"
+  },
+  {
+   "n": 23,
+   "title": "State of AI Report 2021, slide 7: Executive Summary",
+   "publisher": "State of AI Report",
+   "date": "2021-10-12",
+   "locator": "PDF page 7, Industry, first bullet",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2021.pdf#page=7",
+   "tier": "slide"
+  },
+  {
+   "n": 24,
+   "title": "State of AI Report 2021, slide 163",
+   "publisher": "State of AI Report",
+   "date": "2021-10-12",
+   "locator": "PDF page 163, first line",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2021.pdf#page=163",
+   "tier": "slide"
+  },
+  {
+   "n": 25,
+   "title": "State of AI Report 2021, slide 36",
+   "publisher": "State of AI Report",
+   "date": "2021-10-12",
+   "locator": "PDF page 36, ‘Principle’ and final bullet",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2021.pdf#page=36",
+   "tier": "slide"
+  },
+  {
+   "n": 26,
+   "title": "State of AI Report 2021, slide 39",
+   "publisher": "State of AI Report",
+   "date": "2021-10-12",
+   "locator": "PDF page 39, final bullet",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2021.pdf#page=39",
+   "tier": "slide"
+  },
+  {
+   "n": 27,
+   "title": "At Operational Capacity, “Zillow Offers” to Focus on Signed Customer Contracts and Current Inventory; Suspends Signing of New Contracts Through 2021",
+   "publisher": "Zillow Group",
+   "date": "2021-10-18",
+   "locator": "Paragraph 1",
+   "url": "https://zillowgroup.mediaroom.com/2021-10-18-At-Operational-Capacity,-Zillow-Offers-to-Focus-on-Signed-Customer-Contracts-and-Current-Inventory-Suspends-Signing-of-New-Contracts-Through-2021",
+   "tier": "primary"
+  },
+  {
+   "n": 28,
+   "title": "Zillow Group Q2 2021 shareholder letter (8-K, Exhibit 99.3)",
+   "publisher": "SEC",
+   "date": "2021-08-05",
+   "locator": "‘Homes Segment Results’, page 5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764021000053/exhibit993.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 29,
+   "title": "Zillow raced to catch up with Opendoor in a secret initiative called ‘Project Ketchup’: Report",
+   "publisher": "Inman",
+   "date": "2021-11-09",
+   "locator": "Paragraphs 3 and 4, relaying Business Insider’s interviews",
+   "url": "https://www.inman.com/2021/11/09/zillow-raced-to-catch-up-with-opendoor-in-a-secret-initiative-called-project-ketchup-report/",
+   "tier": "press"
+  },
+  {
+   "n": 30,
+   "title": "Zillow Group 8-K: Q3 2021 results and shareholder letter",
+   "publisher": "SEC",
+   "date": "2021-11-02",
+   "locator": "Shareholder letter, page 8, ‘Homes Segment Results’; press release, paragraphs 2 and 3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/0001617640-21-000085.txt",
+   "tier": "primary"
+  },
+  {
+   "n": 31,
+   "title": "Facebook will shut down facial recognition system",
+   "publisher": "Reuters",
+   "date": "2021-11-02",
+   "locator": "Paragraphs 1 and 2",
+   "url": "https://www.reuters.com/technology/facebook-will-shut-down-facial-recognition-system-2021-11-02/",
+   "tier": "press"
+  },
+  {
+   "n": 32,
+   "title": "Facebook announces to shut down its facial recognition system",
+   "publisher": "India Today",
+   "date": "2021-11-02",
+   "locator": "Paragraph 3, quoting the company statement",
+   "url": "https://www.indiatoday.in/technology/story/facebook-announces-to-shut-down-its-facial-recognition-system-1872652-2021-11-02",
+   "tier": "press"
+  },
+  {
+   "n": 33,
+   "title": "Treasury Sanctions Perpetrators of Serious Human Rights Abuse on International Human Rights Day",
+   "publisher": "US Treasury",
+   "date": "2021-12-10",
+   "locator": "Section on Xinjiang, SenseTime paragraph; ‘Sanctions Implications’",
+   "url": "https://home.treasury.gov/news/press-releases/jy0526",
+   "tier": "primary"
+  },
+  {
+   "n": 34,
+   "title": "China’s AI giant SenseTime postpones IPO after US blacklisting",
+   "publisher": "TechCrunch",
+   "date": "2021-12-13",
+   "locator": "Paragraphs 1 and 5",
+   "url": "https://techcrunch.com/2021/12/12/chinas-ai-giant-sensetime-postpones-ipo-after-us-blacklisting/",
+   "tier": "press"
+  },
+  {
+   "n": 35,
+   "title": "SenseTime shares jump as much as 23% on debut after $740 mln Hong Kong IPO",
+   "publisher": "Reuters",
+   "date": "2021-12-30",
+   "locator": "Headline and paragraph 1",
+   "url": "https://www.reuters.com/technology/sensetime-shares-open-up-16-hong-kong-debut-2021-12-30/",
+   "tier": "press"
+  },
+  {
+   "n": 36,
+   "title": "Federal Reserve issues FOMC statement, December 15, 2021",
+   "publisher": "Federal Reserve",
+   "date": "2021-12-15",
+   "locator": "Paragraph 4",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 37,
+   "title": "GLIDE: Towards Photorealistic Image Generation and Editing with Text-Guided Diffusion Models",
+   "publisher": "OpenAI, arXiv",
+   "date": "2021-12-20",
+   "locator": "Abstract; introduction for the 87% figure",
+   "url": "https://arxiv.org/abs/2112.10741",
+   "tier": "primary"
+  }
+ ],
+ "segments": [
+  {
+   "name": "Research",
+   "count": 64,
+   "slides": [
+    {
+     "page": 11,
+     "to": 11,
+     "heading": "2020 Prediction: Vision Transformers"
+    },
+    {
+     "page": 12,
+     "to": 12,
+     "heading": "Self-supervision is taking over computer vision"
+    },
+    {
+     "page": 13,
+     "to": 13,
+     "heading": "What do self-supervised Vision Transformers see in an image that other models don’t?"
+    },
+    {
+     "page": 14,
+     "to": 14,
+     "heading": "Transformers take over other major AI applications, e.g. audio and 3D point clouds"
+    },
+    {
+     "page": 15,
+     "to": 15,
+     "heading": "Transformers extend into efficient self-attention-based architectures"
+    },
+    {
+     "page": 16,
+     "to": 16,
+     "heading": "More evidence for the general purpose nature of Transformers"
+    },
+    {
+     "page": 17,
+     "to": 17,
+     "heading": "Beyond transformers: MLPs and CNNs make a comeback"
+    },
+    {
+     "page": 18,
+     "to": 18,
+     "heading": "Remarkable progress in Novel View Synthesis"
+    },
+    {
+     "page": 19,
+     "to": 19,
+     "heading": "2020 Prediction: AlphaFold 2"
+    },
+    {
+     "page": 20,
+     "to": 20,
+     "heading": "The ideas behind AlphaFold 2 rapidly diffused into academia and open source"
+    },
+    {
+     "page": 21,
+     "to": 21,
+     "heading": "Large language models can generate functional proteins that are unseen in nature"
+    },
+    {
+     "page": 22,
+     "to": 22,
+     "heading": "Learning the language of Covid-19 to predict its evolution and escape mutants"
+    },
+    {
+     "page": 23,
+     "to": 23,
+     "heading": "New state-of-the-art for predicting the 3D structure of RNA molecules"
+    },
+    {
+     "page": 24,
+     "to": 24,
+     "heading": "Cryo-EM and AI: the next frontier in structural biology and drug discovery"
+    },
+    {
+     "page": 25,
+     "to": 25,
+     "heading": "Predicting and prioritising novel drug combinations, dosages, and timing for therapy"
+    },
+    {
+     "page": 26,
+     "to": 26,
+     "heading": "Accelerating high-throughput virtual drug screening with model-guided search"
+    },
+    {
+     "page": 27,
+     "to": 27,
+     "heading": "Predicting chemical reaction performance using Transformers"
+    },
+    {
+     "page": 28,
+     "to": 28,
+     "heading": "Games continue to drive Reinforcement Learning research"
+    },
+    {
+     "page": 29,
+     "to": 29,
+     "heading": "Superhuman world models for Atari, but on a budget"
+    },
+    {
+     "page": 30,
+     "to": 30,
+     "heading": "Zero-shot generalisation in reinforcement learning"
+    },
+    {
+     "page": 31,
+     "to": 31,
+     "heading": "Trained by AI: AlphaGo coaches professional Go players"
+    },
+    {
+     "page": 32,
+     "to": 32,
+     "heading": "Researchers call for more rigorous use of statistics in Reinforcement Learning"
+    },
+    {
+     "page": 33,
+     "to": 33,
+     "heading": "Less is more: watching a few clips is enough to learn how to caption a video"
+    },
+    {
+     "page": 34,
+     "to": 34,
+     "heading": "For large-scale multilingual speech recognition too, the bigger the better"
+    },
+    {
+     "page": 35,
+     "to": 35,
+     "heading": "Beyond ASR for speech generation: textless NLP"
+    },
+    {
+     "page": 36,
+     "to": 36,
+     "heading": "GANs have a serious new adversary: diffusion models"
+    },
+    {
+     "page": 37,
+     "to": 37,
+     "heading": "Learning medical image representations from text-image pairings"
+    },
+    {
+     "page": 38,
+     "to": 38,
+     "heading": "Multimodal self-supervision plus scale equals a powerful representer"
+    },
+    {
+     "page": 39,
+     "to": 39,
+     "heading": "DALL-E draws what you want, but be sure to instruct it well"
+    },
+    {
+     "page": 40,
+     "to": 40,
+     "heading": "Using CLIP’s learned representations for zero-shot object detection"
+    },
+    {
+     "page": 41,
+     "to": 41,
+     "heading": "Codex for coders"
+    },
+    {
+     "page": 42,
+     "to": 42,
+     "heading": "Yet, code generation models still cannot crack the coding interview"
+    },
+    {
+     "page": 43,
+     "to": 43,
+     "heading": "And don’t expect language models to help you with your math tests either"
+    },
+    {
+     "page": 44,
+     "to": 44,
+     "heading": "Big fat liars: large language models are less truthful than their smaller peers"
+    },
+    {
+     "page": 45,
+     "to": 45,
+     "heading": "Pre-train, prompt, predict: a new paradigm for NLP models"
+    },
+    {
+     "page": 46,
+     "to": 46,
+     "heading": "Prompting is key to zero-shot learning"
+    },
+    {
+     "page": 47,
+     "to": 47,
+     "heading": "But prompting is also challenging and brittle"
+    },
+    {
+     "page": 48,
+     "to": 48,
+     "heading": "One year after General Language Understanding Evaluation (GLUE), SuperGLUE is solved"
+    },
+    {
+     "page": 49,
+     "to": 49,
+     "heading": "CLIP, but now in Chinese"
+    },
+    {
+     "page": 50,
+     "to": 50,
+     "heading": "The “democratization” of large language models"
+    },
+    {
+     "page": 51,
+     "to": 51,
+     "heading": "New study suggests human evaluation should be re-evaluated"
+    },
+    {
+     "page": 52,
+     "to": 52,
+     "heading": "Data deserts in biomedical AI research are likely to result in model bias in the clinic"
+    },
+    {
+     "page": 53,
+     "to": 53,
+     "heading": "Measuring bias: a first step towards more inclusive health research outcomes"
+    },
+    {
+     "page": 54,
+     "to": 54,
+     "heading": "Beware of overstated claims: 94% of AI systems for breast cancer screening are less accurate than the original radiologist"
+    },
+    {
+     "page": 55,
+     "to": 55,
+     "heading": "Medical AI racism: models reliably identify the self-reported racial identity of patients"
+    },
+    {
+     "page": 56,
+     "to": 56,
+     "heading": "26% of AI research papers make their code available and 60% make use of PyTorch"
+    },
+    {
+     "page": 57,
+     "to": 57,
+     "heading": "Data becomes more critical when the stakes are high"
+    },
+    {
+     "page": 58,
+     "to": 58,
+     "heading": "Large language training datasets need better documentation"
+    },
+    {
+     "page": 59,
+     "to": 59,
+     "heading": "Better datasets for machine learning in production: legal documents and malware"
+    },
+    {
+     "page": 60,
+     "to": 60,
+     "heading": "Careful data selection saves time and money by mitigating the pains of big data"
+    },
+    {
+     "page": 61,
+     "to": 61,
+     "heading": "Can you trust the quality of papers you read at academic conferences?"
+    },
+    {
+     "page": 62,
+     "to": 62,
+     "heading": "Providing code alongside a research paper submission isn’t mandatory, but growing"
+    },
+    {
+     "page": 63,
+     "to": 63,
+     "heading": "The rise of research communications: Twitter threads drive citations 3-fold higher"
+    },
+    {
+     "page": 64,
+     "to": 64,
+     "heading": "Graph Neural Networks: From niche to one of the hottest fields of AI research"
+    },
+    {
+     "page": 65,
+     "to": 65,
+     "heading": "Graph Neural Networks applications: mesh-based simulation"
+    },
+    {
+     "page": 66,
+     "to": 66,
+     "heading": "Graph Neural Networks applications: improving ETA predictions in Google Maps"
+    },
+    {
+     "page": 67,
+     "to": 67,
+     "heading": "Graph Neural Networks: improving the memory and parameter efficiency of large models"
+    },
+    {
+     "page": 68,
+     "to": 68,
+     "heading": "Graphs for model-based reinforcement learning"
+    },
+    {
+     "page": 69,
+     "to": 69,
+     "heading": "Chinese institutions also sweep a major Graph Neural Networks competition"
+    },
+    {
+     "page": 70,
+     "to": 70,
+     "heading": "Deep generative models offer highly accurate probabilistic predictions of precipitation"
+    },
+    {
+     "page": 71,
+     "to": 71,
+     "heading": "Computer vision unlocks accurate and fast disease assessment using digital biomarkers for drug discovery"
+    },
+    {
+     "page": 72,
+     "to": 72,
+     "heading": "Citizen science with 1.2M participants demonstrates real-world vaccine effectiveness"
+    },
+    {
+     "page": 73,
+     "to": 73,
+     "heading": "Reducing the carbon emissions of large neural network training by 100-1000x"
+    },
+    {
+     "page": 74,
+     "to": 74,
+     "heading": "Here comes a new framework challenger: JAX"
+    }
+   ],
+   "summary": [
+    "The Transformer architecture has expanded far beyond NLP and is emerging as a general purpose architecture for machine learning.",
+    "Large language models (LLM) are in the scale-out phase and have become “nationalised” where each country wants their own LLM.",
+    "AI-first approaches have taken structural biology by storm: proteins and RNA (cellular machinery) is being simulated with high fidelity.",
+    "JAX emerges as a popular ML framework as the pace of research productivity accelerates/researchers become first class citizens."
+   ]
+  },
+  {
+   "name": "Talent",
+   "count": 16,
+   "slides": [
+    {
+     "page": 76,
+     "to": 76,
+     "heading": "India and China see significant growth of AI talent, and India’s AI research is most diverse"
+    },
+    {
+     "page": 77,
+     "to": 77,
+     "heading": "白手起家: A Chinese institution publishes the largest volume of quality AI research today"
+    },
+    {
+     "page": 78,
+     "to": 78,
+     "heading": "China is outpacing the US in STEM PhD growth..."
+    },
+    {
+     "page": 79,
+     "to": 79,
+     "heading": "...without sacrificing program quality"
+    },
+    {
+     "page": 80,
+     "to": 80,
+     "heading": "Where do students from leading Chinese universities go?"
+    },
+    {
+     "page": 81,
+     "to": 81,
+     "heading": "Elites work with elites: a compute divide drives the “de-democratization” of AI research"
+    },
+    {
+     "page": 82,
+     "to": 82,
+     "heading": "Academia to industry transitioning is increasingly popular amongst top universities"
+    },
+    {
+     "page": 83,
+     "to": 83,
+     "heading": "The Great Academic Brain Drain...continued"
+    },
+    {
+     "page": 84,
+     "to": 84,
+     "heading": "Depletion of academic faculty and the worsening of faculty:student ratios"
+    },
+    {
+     "page": 85,
+     "to": 85,
+     "heading": "Government funding cuts to higher education threatens more expensive STEM students"
+    },
+    {
+     "page": 86,
+     "to": 86,
+     "heading": "Research groups struggle to compete given institutionally limited budgets"
+    },
+    {
+     "page": 87,
+     "to": 87,
+     "heading": "More money, more influence: 88% of top AI faculty have received funding from Big Tech"
+    },
+    {
+     "page": 88,
+     "to": 88,
+     "heading": "Universities team up with private companies to fill research resources gap"
+    },
+    {
+     "page": 89,
+     "to": 89,
+     "heading": "The US AI workforce: gender and racial diversity"
+    },
+    {
+     "page": 90,
+     "to": 90,
+     "heading": "Market forces in action: supply of technical US AI talent grows 26.5% to meet demand"
+    },
+    {
+     "page": 91,
+     "to": 91,
+     "heading": "Tech workers are staying home (for now)"
+    }
+   ],
+   "summary": [
+    "China universities have rocketed from publishing no AI research in 1980 to the largest volume of quality AI research today.",
+    "The de-democratisation of AI research continues as big tech companies collaborate with elite, but not lower tier, universities.",
+    "Academic groups struggle to compete on compute resources, while 88% of top AI faculty have received funding from big tech."
+   ]
+  },
+  {
+   "name": "Industry",
+   "count": 60,
+   "slides": [
+    {
+     "page": 93,
+     "to": 93,
+     "heading": "2020 Prediction: An AI-first drug discovery companies IPOs or is acquired for $1B"
+    },
+    {
+     "page": 94,
+     "to": 94,
+     "heading": "Computer vision identifies the most potent drug for each cancer patient to improve survival"
+    },
+    {
+     "page": 95,
+     "to": 95,
+     "heading": "2020 Prediction: An AI-first drug discovery companies IPOs or is acquired for $1B"
+    },
+    {
+     "page": 96,
+     "to": 96,
+     "heading": "Active learning using custom GNNs for improved drug discovery lead-finding with DEL data"
+    },
+    {
+     "page": 97,
+     "to": 97,
+     "heading": "Convolutional neural networks help design better protein therapeutics"
+    },
+    {
+     "page": 98,
+     "to": 98,
+     "heading": "Real-time computer vision protects employees from workplace injuries (or worse)"
+    },
+    {
+     "page": 99,
+     "to": 99,
+     "heading": "Computer vision unlocks faster recovery from natural disasters"
+    },
+    {
+     "page": 100,
+     "to": 100,
+     "heading": "UK National Grid ESO halves error of electricity demand forecast using transformers"
+    },
+    {
+     "page": 101,
+     "to": 101,
+     "heading": "Improving the sustainability and carbon efficiency of farms using predictive models"
+    },
+    {
+     "page": 102,
+     "to": 102,
+     "heading": "Nutrition: Good and bad gut microbiome bacteria and their connections to food identified from metagenomic sequencing of 1,100 study participants"
+    },
+    {
+     "page": 103,
+     "to": 103,
+     "heading": "Eye disease is a petri dish for medical AI development in the clinic"
+    },
+    {
+     "page": 104,
+     "to": 104,
+     "heading": "Reinforcement learning for an effective Covid testing strategy"
+    },
+    {
+     "page": 105,
+     "to": 105,
+     "heading": "Viz.ai’s stroke detection software helps 1 patient every 47 seconds in the US today"
+    },
+    {
+     "page": 106,
+     "to": 106,
+     "heading": "Insights from ML in production nudge researchers from model-centric to data-centric AI"
+    },
+    {
+     "page": 107,
+     "to": 107,
+     "heading": "Machine Learning in production: active benchmarking"
+    },
+    {
+     "page": 108,
+     "to": 108,
+     "heading": "Machine Learning in production: distribution shifts"
+    },
+    {
+     "page": 109,
+     "to": 109,
+     "heading": "Machine Learning in production: underspecification"
+    },
+    {
+     "page": 110,
+     "to": 110,
+     "heading": "Machine Learning in production: beware of bad data"
+    },
+    {
+     "page": 111,
+     "to": 111,
+     "heading": "Data-driven AI: training datasets grow with models in the loop"
+    },
+    {
+     "page": 112,
+     "to": 112,
+     "heading": "2020 Prediction outcome: NVIDIA does not complete its acquisition of Arm"
+    },
+    {
+     "page": 113,
+     "to": 113,
+     "heading": "Europe and the US want to buy themselves semiconductor sovereignty. Is this realistic?"
+    },
+    {
+     "page": 114,
+     "to": 114,
+     "heading": "Europe woke up to its largest company, ASML, the linchpin to global semiconductors"
+    },
+    {
+     "page": 115,
+     "to": 115,
+     "heading": "Manufacturers suffer from Covid-induced supply chain disruptions for semiconductors"
+    },
+    {
+     "page": 116,
+     "to": 116,
+     "heading": "A semiconductor drought is costing the automotive sector upwards of $110B in lost sales"
+    },
+    {
+     "page": 117,
+     "to": 117,
+     "heading": "Major semiconductor fabs commit $400B for new capacity as global market hits $551B"
+    },
+    {
+     "page": 118,
+     "to": 118,
+     "heading": "$52B CHIPS for America Act gains support from Semiconductors in America Coalition"
+    },
+    {
+     "page": 119,
+     "to": 119,
+     "heading": "Public market investors favor AI-first cybersecurity players: CrowdStrike ($60B), Darktrace (£5B), SentinelOne ($18B), Riskified ($6B)"
+    },
+    {
+     "page": 120,
+     "to": 120,
+     "heading": "The enterprise data and automation sector is on fire: Snowflake, UiPath, Confluent IPOs"
+    },
+    {
+     "page": 121,
+     "to": 121,
+     "heading": "Databricks: The enterprise data/AI juggernaut reaches $38B valuation and $600M ARR"
+    },
+    {
+     "page": 122,
+     "to": 122,
+     "heading": "All seven major private LiDAR companies have SPAC’d and trade below their IPO price"
+    },
+    {
+     "page": 123,
+     "to": 123,
+     "heading": "Survival of the fittest: Waymo, Cruise, Aurora rev up their balance sheets and trucks SPAC"
+    },
+    {
+     "page": 124,
+     "to": 124,
+     "heading": "Learning to drive with a large network, trained end-to-end with perception"
+    },
+    {
+     "page": 125,
+     "to": 125,
+     "heading": "Learn to simulate, then train an RL driving system in the simulation"
+    },
+    {
+     "page": 126,
+     "to": 126,
+     "heading": "Chinese institutions dominate research in Smart Cities"
+    },
+    {
+     "page": 127,
+     "to": 127,
+     "heading": "Facial recognition: upcoming IPOs and fundraising despite controversy and lawsuits"
+    },
+    {
+     "page": 128,
+     "to": 128,
+     "heading": "Clearview AI: despite lawsuits and bans in Europe and Canada, the company continues"
+    },
+    {
+     "page": 129,
+     "to": 129,
+     "heading": "Google infuses AI capabilities into more of its business and consumer applications"
+    },
+    {
+     "page": 130,
+     "to": 130,
+     "heading": "OpenAI GPT-3 integrations: Microsoft Power Apps, GitHub Copilot, and 300 other apps"
+    },
+    {
+     "page": 131,
+     "to": 131,
+     "heading": "Large language models for all: startups raise $375M to translate research into industry"
+    },
+    {
+     "page": 132,
+     "to": 132,
+     "heading": "Image super-resolution enables super-zoom on consumer grade smartphones"
+    },
+    {
+     "page": 133,
+     "to": 133,
+     "heading": "The rapid growth of consumers selling products online is supported by AI-first photo app"
+    },
+    {
+     "page": 134,
+     "to": 134,
+     "heading": "Deep reinforcement learning-enhanced picking robots support a surge in online grocery"
+    },
+    {
+     "page": 135,
+     "to": 135,
+     "heading": "Deep learning automates 98% of stock replenishment decisions for online grocers"
+    },
+    {
+     "page": 136,
+     "to": 136,
+     "heading": "AI-last: large scale first party data unlocks new AI product opportunities at Shopify"
+    },
+    {
+     "page": 137,
+     "to": 137,
+     "heading": "Apple faces the complex problem of AI-based privacy"
+    },
+    {
+     "page": 138,
+     "to": 138,
+     "heading": "Browser-based federated learning thrives in a post-cookie world"
+    },
+    {
+     "page": 139,
+     "to": 139,
+     "heading": "But is Google’s Federated Learning of Cohorts a good alternative to third party data?"
+    },
+    {
+     "page": 140,
+     "to": 140,
+     "heading": "AIs play Go. AIs paint. AIs make music. Now AIs... invent?"
+    },
+    {
+     "page": 141,
+     "to": 141,
+     "heading": "Investing in AI: 182 active AI unicorns totaling $1.3T of combined enterprise value"
+    },
+    {
+     "page": 142,
+     "to": 142,
+     "heading": "Investing in AI: American AI startups attract the most money but EU+UK is growing fast"
+    },
+    {
+     "page": 143,
+     "to": 143,
+     "heading": "Investing in AI: mega rounds are now commonplace as AI startups mature globally"
+    },
+    {
+     "page": 144,
+     "to": 144,
+     "heading": "Investing in AI: the combined enterprise value of private AI startups & scaleups is 2⁄3 that of private SaaS startups & scaleups"
+    },
+    {
+     "page": 145,
+     "to": 145,
+     "heading": "Investing in AI: over €600B of combined enterprise value of private AI-first SaaS startups & scaleups and SaaS startups & scaleups actively using AI"
+    },
+    {
+     "page": 146,
+     "to": 146,
+     "heading": "Investing in AI: enterprise software is the most invested category globally, 2010-2021"
+    },
+    {
+     "page": 147,
+     "to": 147,
+     "heading": "Investing in AI: software leads while robotics, AI biotech and defense are growing"
+    },
+    {
+     "page": 148,
+     "to": 148,
+     "heading": "Exits in AI: American AI startups consistently account for 2⁄3 of exits globally and EU+UK account for roughly 1⁄3 with the remainder to China"
+    },
+    {
+     "page": 149,
+     "to": 149,
+     "heading": "Exits in AI: almost 3-fold increase in enterprise value creation in the last 12 months"
+    },
+    {
+     "page": 150,
+     "to": 150,
+     "heading": "Exits in AI: $2.3T of enterprise value has been created by AI companies since 2010"
+    },
+    {
+     "page": 151,
+     "to": 151,
+     "heading": "Exits in AI: almost 3.5-fold growth in AI-first SaaS enterprise value creation in 12 months"
+    },
+    {
+     "page": 152,
+     "to": 152,
+     "heading": "Exits in AI: corporates show growing interest in companies that are actively using AI"
+    }
+   ],
+   "summary": [
+    "The AI and data company ecosystem has matured significantly with significant IPOs, signalling the entry into the deployment phase of AI.",
+    "Two major AI-first drug discovery and development companies complete IPOs with drugs in the clinic, further validating their potential.",
+    "AI-first products are deployed for high-stakes use cases: the UK’s National Grid (energy), employee health and safety, and warehouses.",
+    "The community brings a renewed focus on data issues that affect model performance in production (bias, drift, specification, labels, etc).",
+    "Semiconductor-related companies accelerate massively as nations seek supply chain sovereignty and NVIDIA’s Arm takeover is investigated."
+   ]
+  },
+  {
+   "name": "Politics",
+   "count": 28,
+   "slides": [
+    {
+     "page": 154,
+     "to": 154,
+     "heading": "AI Ethics: Timnit Gebru’s firing from Google shocks the AI community"
+    },
+    {
+     "page": 155,
+     "to": 155,
+     "heading": "AI Safety: new quantitative model extrapolates from current research and compute trends to estimate when ‘transformative AI’ (TAI) might be possible"
+    },
+    {
+     "page": 156,
+     "to": 156,
+     "heading": "AI Safety: an overwhelming majority (68%) of machine learning researchers surveyed believe that AI Safety research should be prioritised more than at present"
+    },
+    {
+     "page": 157,
+     "to": 157,
+     "heading": "AI Safety: fewer than 100 researchers work on AI Alignment in 7 leading AI organisations"
+    },
+    {
+     "page": 158,
+     "to": 158,
+     "heading": "AI Safety: if transformative AI might happen in the next 30 years, how many people are working on making sure it goes well for humanity?"
+    },
+    {
+     "page": 159,
+     "to": 159,
+     "heading": "AI Safety: new initiatives and organisations are cause for some optimism"
+    },
+    {
+     "page": 160,
+     "to": 160,
+     "heading": "AI Governance: DeepMind fails to gain independence from Google"
+    },
+    {
+     "page": 161,
+     "to": 162,
+     "heading": "AI Governance: enter Anthropic as a potential third pole for AGI research"
+    },
+    {
+     "page": 163,
+     "to": 163,
+     "heading": "AI Governance: EleutherAI mounts an attempt to decentralise power via open source"
+    },
+    {
+     "page": 164,
+     "to": 164,
+     "heading": "AI Governance: EleutherAI mounts attempt to decentralise power via open source"
+    },
+    {
+     "page": 165,
+     "to": 165,
+     "heading": "AI Governance: the BigScience workshop is an attempt at a hybrid alternative"
+    },
+    {
+     "page": 166,
+     "to": 166,
+     "heading": "The EU continues to be the first (and heavy handed) mover in AI regulation"
+    },
+    {
+     "page": 167,
+     "to": 167,
+     "heading": "The AI Act: regulatory requirements in Europe"
+    },
+    {
+     "page": 168,
+     "to": 168,
+     "heading": "Regulating AI systems presents unique technical, economic and legal challenges"
+    },
+    {
+     "page": 169,
+     "to": 169,
+     "heading": "In China, industrial policy and regulation go hand in hand"
+    },
+    {
+     "page": 170,
+     "to": 170,
+     "heading": "AI ethics in China: numerous initiatives, but to what end?"
+    },
+    {
+     "page": 171,
+     "to": 171,
+     "heading": "AI ethics in China: will a new draft on ethics norms change the status quo?"
+    },
+    {
+     "page": 172,
+     "to": 172,
+     "heading": "Meanwhile, in the US, there still isn’t a federal law protecting consumer data privacy"
+    },
+    {
+     "page": 173,
+     "to": 173,
+     "heading": "At the state level, comprehensive data privacy laws are rare and differ in strength"
+    },
+    {
+     "page": 174,
+     "to": 174,
+     "heading": "20 of 42 US federal agencies own or use facial recognition systems for law enforcement"
+    },
+    {
+     "page": 175,
+     "to": 175,
+     "heading": "Military AI moves into production: Israel uses AI guided drone swarm in Gaza attacks"
+    },
+    {
+     "page": 176,
+     "to": 176,
+     "heading": "Military AI moves into production: US Air Force flew an AI copilot on a U-2 Spy Plane"
+    },
+    {
+     "page": 177,
+     "to": 177,
+     "heading": "Military AI moves into production: US Air Force Research Lab tests autonomous Skyborg"
+    },
+    {
+     "page": 178,
+     "to": 178,
+     "heading": "Military AI: governments have doubled down on rhetoric and defense spending"
+    },
+    {
+     "page": 179,
+     "to": 179,
+     "heading": "Military AI: Anduril continues to gain momentum"
+    },
+    {
+     "page": 180,
+     "to": 180,
+     "heading": "Military AI: large tech companies scale up military contracts"
+    },
+    {
+     "page": 181,
+     "to": 181,
+     "heading": "Military AI: AI provisions are smuggled through military legislation"
+    }
+   ],
+   "summary": [
+    "AI is now literally an arms race: autonomous weapons have been deployed on the battlefield with more testing happening regularly.",
+    "AI safety is now top of mind, but fewer than 50 researchers are working in this domain full-time at the major AI labs.",
+    "New experiments on AI governance emerge: totally distributed + open source, private + open source, and public benefit corporation.",
+    "AI regulation begins in Europe."
+   ]
+  }
+ ]
+}

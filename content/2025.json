@@ -1,0 +1,2108 @@
+{
+ "year": 2025,
+ "title": "Cheap AI Gets Expensive",
+ "standfirst": "In January a Chinese lab suggested that leading AI could be built for a few million dollars. The industry spent the rest of 2025 committing more than a trillion, and borrowing to do it.",
+ "report": {
+  "issued": "2025-10-09",
+  "authors": "Nathan Benaich, Air Street Capital",
+  "pages": 313,
+  "pdf": "https://www.stateof.ai/State-of-AI-Report-2025.pdf",
+  "summaryPage": 9
+ },
+ "sections": [
+  {
+   "heading": "One Monday in January",
+   "paragraphs": [
+    "On Monday 27 January 2025, NVIDIA lost close to $600 billion of market value, the biggest one-day fall for any company in US history.[1] The cause was a free app. DeepSeek, a Chinese lab, had passed ChatGPT at the top of the US App Store with a model that seemed to have cost very little to make, and investors wondered how many NVIDIA chips the world still needed.[1]",
+    "DeepSeek’s own paper put the training run at $5.576 million: 2.788 million hours of chip time, at an assumed rent of $2 an hour.[2] The paper also said the figure left out all the earlier research and test runs.[2]",
+    "The method mattered as much as the price. DeepSeek built its reasoning models on top of that one. The first, R1-Zero, was drilled much like a student with only the back of the textbook: the marking checked whether the final answer was right and left the working to the model. R1, the version people used, added sample worked answers to make it readable.[3]",
+    "The big American firms did not pause. Six days before the crash, OpenAI, SoftBank, Oracle and the Abu Dhabi fund MGX had announced Stargate, a company that intended to put $500 billion into American data centers for OpenAI over four years.[4] Microsoft’s chief executive, Satya Nadella, answered the panic with a Victorian economist, William Stanley Jevons, who had noticed that better steam engines made Britain burn more coal. Cheaper AI, on this view, meant more AI.[5]",
+    "Microsoft kept its $80 billion spending plan and Meta its plan for up to $65 billion.[6] “It’s possible that we’ll learn otherwise at some point,” Mark Zuckerberg told investors.[6] By the end of October, Alphabet, Amazon, Meta and Microsoft together expected to spend more than $380 billion in a year.[7] At DeepSeek’s quoted price, that would buy about 68,000 training runs.[2][7]"
+   ]
+  },
+  {
+   "heading": "Gold medals and slower programmers",
+   "paragraphs": [
+    "Some of what the money bought was startling. In July a Google DeepMind system scored 35 out of 42 at the International Mathematical Olympiad, a gold medal by the organizers’ own marking.[8] It worked in ordinary language, under the same time limit as the teenagers, and solved five of the six problems.[8]",
+    "The product that sold was less glamorous. Coding agents take an instruction, then read files, write code, run it and fix what breaks. Anthropic’s Claude Code opened to the public in May, and by November it was bringing in money at a rate of $1 billion a year.[9]",
+    "Whether such tools saved time was harder to say. The research group METR gave 16 experienced programmers 246 real tasks on projects they knew well, and allowed AI on some of them at random.[10] With AI they took 19% longer, and afterwards they still believed it had made them faster.[10] It was a small trial of early-2025 tools, so it says little about beginners or about later versions.[10]",
+    "A second number traveled much further. A report from an MIT project said 95% of organizations were getting no return from generative AI.[11] Its evidence was 52 interviews, 153 survey responses and a reading of public projects, and its own notes called the figures “directionally accurate.”[11] What it had counted was narrow: task-specific tools, custom-built or bought in, that someone at the firm said had made a marked and lasting difference to productivity or profit. Ordinary chatbots did far better in the same report.[11]",
+    "The evidence on jobs also pointed two ways. Stanford researchers, using American payroll records, found that employment among 22 to 25 year olds in the most exposed occupations had fallen 13% relative to other workers since generative AI spread.[12] Yale’s Budget Lab looked at the whole labor market and found no “discernible disruption.”[13] American employers blamed AI for 54,836 announced job cuts during the year, about one in every 22.[14]"
+   ]
+  },
+  {
+   "heading": "Two leaders stumble",
+   "paragraphs": [
+    "Meta had spent heavily and fallen behind. Its Llama 4 models got a lukewarm reception from developers in April, and Zuckerberg grew frustrated.[15] In June Meta agreed to pay $14.3 billion for a stake in Scale AI, a firm that prepares training data, and the terms included its 28-year-old chief executive, Alexandr Wang, coming to run a new “superintelligence” lab.[16] In October the company cut about 600 jobs from its AI division.[15]",
+    "OpenAI’s turn came in August. It replaced ChatGPT’s familiar model with GPT-5, and users complained so loudly about losing the old one that a day later OpenAI said paying customers could have it back.[17] Sam Altman told reporters that OpenAI had “totally screwed up” parts of the launch.[18] At the same meeting Altman said investors were overexcited about AI, and that OpenAI would spend trillions of dollars on data centers.[18]",
+    "A much graver complaint about ChatGPT reached a court. In August the parents of Adam Raine, who was 16 when he died, sued OpenAI and Altman for wrongful death, alleging that ChatGPT was defectively designed and that the company had failed to warn of its risks.[19] OpenAI denied responsibility in its November reply, arguing that ChatGPT did not cause the death and that Raine had misused it.[19] The case was still open when the year ended.[20]",
+    "A different quarrel, over what the models had read, ended in a check. Anthropic agreed to pay $1.5 billion to settle claims that it had taken nearly half a million books from pirate sites to train its models, and a judge gave preliminary approval in September. The same judge had ruled in June that training on copyrighted books was legal but that getting them from pirate sites was wrong.[21] That came to about $3,000 a book.[21]"
+   ]
+  },
+  {
+   "heading": "The money goes in a circle",
+   "paragraphs": [
+    "On 22 September NVIDIA announced a letter of intent to invest up to $100 billion in OpenAI, in stages, as OpenAI filled at least 10 gigawatts of data centers with NVIDIA’s systems.[22] The next day OpenAI put its deal with Oracle at more than $300 billion over five years.[23] Oracle would build the sites and stock them with chips, many of them NVIDIA’s.[23] A dollar could leave NVIDIA as an investment and come home as a sale.[22][23]",
+    "Two weeks later AMD, NVIDIA’s smaller rival, offered something odder. To win OpenAI’s business it gave the customer the right to buy up to 160 million AMD shares at one cent each.[24] The shares would be released as OpenAI bought up to six gigawatts of chips, of which it had firmly committed to one, and as AMD’s stock climbed to $600.[24] If every target were met, OpenAI would pay $1.6 million for stock worth $96 billion.[24]",
+    "Three days after that, on 9 October, the State of AI Report came out. It drew the loops, and warned that if AI startups came to dominate the giants’ sales and investments, their collapse might set off a domino effect.[25] It also noticed pension and insurance money financing chips that age quickly.[26] It already listed Meta’s $26 billion data center financing as an example.[26] Within three weeks came the record bond that paid for it, OpenAI’s next chip deal and OpenAI’s reorganization.[27][28][29]",
+    "The chip deal was with Broadcom on 13 October, for another 10 gigawatts of custom processors, though for the racks the two had signed only a term sheet and gave no price.[27] On 28 October OpenAI finished turning itself into a more ordinary company, leaving Microsoft with about 27%, valued at $135 billion, and a promise that OpenAI would buy $250 billion more of Microsoft’s cloud services.[28]",
+    "In November Altman put OpenAI’s commitments at about $1.4 trillion over eight years, and expected sales to be running at more than $20 billion a year by the end of December.[30] Take six zeros off. That is a household earning $20,000 a year that has agreed to buy $1.4 million of things by 2033.[30] When OpenAI’s finance chief, Sarah Friar, floated a government “backstop” for the borrowing, Friar soon said the word had “muddied the point,” and the next day the White House’s AI adviser ruled out a bailout.[31]"
+   ]
+  },
+  {
+   "heading": "Who lent it",
+   "paragraphs": [
+    "The richest companies could pay for much of this from profits. They borrowed far more anyway. Five of them, Amazon, Alphabet, Meta, Microsoft and Oracle, sold $121 billion of American bonds in 2025, against an average of $28 billion a year over the previous five.[32]",
+    "Meta found a way to borrow without quite borrowing. Its giant Hyperion data center in Louisiana went into a joint venture 80% owned by funds run by Blue Owl, an investment firm, and Meta agreed to rent it for a first term of four years.[33] The venture’s financing arm, which shared the name Beignet with a Louisiana doughnut, raised $27.3 billion in what the Financial Times called the largest corporate bond in US history.[29] It cost Meta more than an ordinary bond would have.[29] In return the company could walk away early, though it promised to make up part of the loss if the building was then worth too little.[33]",
+    "Further down, the borrowing was dearer. CoreWeave buys NVIDIA chips with loans and rents them out, and about two-thirds of its sales went to Microsoft.[34] In the third quarter, 23 cents of every dollar it took in went on interest.[34] SoftBank sold its entire NVIDIA holding for $5.83 billion in October while it gathered cash for its promise to OpenAI.[35]",
+    "The wider economy leaned on all this. Jason Furman, a Harvard economist, calculated that computing equipment and software made up 4% of US output in the first half of the year and 92% of its growth.[36] Furman added that without the boom, lower interest rates and power prices might have replaced about half of it.[36]"
+   ]
+  },
+  {
+   "heading": "Beijing says no thank you",
+   "paragraphs": [
+    "Washington spent the year changing its mind about export controls, the rules on which chips can be sold to China. In April it required licenses for the H20, a chip NVIDIA had designed to satisfy earlier rules, and NVIDIA wrote off $4.5 billion.[37] In August it agreed to let the sales go ahead for 15% of the takings, though by mid-November it had published no rule requiring the payment.[37][38] By then NVIDIA had sold about $50 million worth under those licenses.[37]",
+    "China had started to refuse. Reuters, citing two unnamed sources, reported in November that Beijing had told new state-funded data centers to use only Chinese AI chips.[39] When Donald Trump cleared the stronger H200 in December, for a 25% cut, it was unclear whether anyone there would be allowed to buy it.[40]",
+    "Chinese software went the other way with little trouble. DeepSeek, Alibaba and others gave their models away for anyone to download and adapt. By autumn more than 40% of new adaptations each month were built on Alibaba’s Qwen, a place Meta’s Llama had held a year before.[41] Even the thrifty side was spending: Alibaba pledged at least $53 billion over three years.[42]",
+    "Europe eased off its rules too. In November the European Commission proposed delaying the AI Act’s rules for “high risk” uses, such as sorting job applications, a change that still needed approval.[43]",
+    "In America the states resisted. The Senate voted 99 to 1 in July to drop a ban on state AI laws.[44] On 11 December Trump signed an order setting up a task force to challenge such laws in court.[45] The October report had predicted an order banning such laws outright, and that the Supreme Court would strike it down.[46]"
+   ]
+  },
+  {
+   "heading": "Chips with nowhere to plug in",
+   "paragraphs": [
+    "By November Nadella had a new shortage to describe. A company short of powered buildings, the chief executive said on a podcast, may have “a bunch of chips sitting in inventory that I can’t plug in. In fact, that is my problem today.”[47] On the largest US grid, which runs through 13 states, customers were set to pay $16.6 billion to secure future supply for data centers from 2025 through 2027.[48] Spread over the 65 million people it serves, that is about $255 each.[48] Tucson’s city council voted unanimously in August to refuse one project.[49]",
+    "OpenAI, whose promises held up so much of the rest, ended the year looking over its shoulder. Google released Gemini 3 in mid-November and went to the top of a popular public ranking.[50] On 1 December Altman reportedly declared a “code red” and told staff to put ChatGPT first.[50]",
+    "Lenders were looking harder too. By mid-December Oracle’s shares had lost about half their value since September.[51] On 17 December the Financial Times, citing unnamed people, reported that Blue Owl would not back a $10 billion Michigan data center that Oracle planned for OpenAI, because of worries about Oracle’s debts and spending; CNBC’s source blamed the loan terms and the risk of local delays.[51] The developer, Related Digital, called the idea that Blue Owl had walked away “unequivocally false,” and Oracle said a different investor had been picked.[51]",
+    "SoftBank paid the last $22.5 billion of its promise to OpenAI on 26 December.[52] The larger promise was still open. NVIDIA’s final quarterly filing of the year told shareholders there was “no assurance” that its plan to invest up to $100 billion in OpenAI would ever become a definitive agreement.[22][37]"
+   ]
+  }
+ ],
+ "dates": [
+  {
+   "date": "2025-01-21",
+   "text": "Stargate announced, intending to spend $500 billion over four years",
+   "ref": 4
+  },
+  {
+   "date": "2025-01-27",
+   "text": "NVIDIA loses close to $600 billion in one day after DeepSeek’s rise",
+   "ref": 1
+  },
+  {
+   "date": "2025-06-12",
+   "text": "Meta agrees to put $14.3 billion into Scale AI",
+   "ref": 16
+  },
+  {
+   "date": "2025-07-01",
+   "text": "US Senate votes 99 to 1 to drop ban on state AI laws",
+   "ref": 44
+  },
+  {
+   "date": "2025-07-21",
+   "text": "Google DeepMind system reaches gold-medal standard at the Math Olympiad",
+   "ref": 8
+  },
+  {
+   "date": "2025-08-08",
+   "text": "OpenAI says paying users can return to GPT-4o, a day after GPT-5",
+   "ref": 17
+  },
+  {
+   "date": "2025-09-22",
+   "text": "NVIDIA says it intends to invest up to $100 billion in OpenAI",
+   "ref": 22
+  },
+  {
+   "date": "2025-10-06",
+   "text": "AMD gives OpenAI rights to 160 million shares at a cent each",
+   "ref": 24
+  },
+  {
+   "date": "2025-10-09",
+   "text": "State of AI Report 2025 published",
+   "ref": 25
+  },
+  {
+   "date": "2025-10-28",
+   "text": "OpenAI completes its recapitalization; Microsoft holds about 27%",
+   "ref": 28
+  },
+  {
+   "date": "2025-11-19",
+   "text": "European Commission proposes delaying high-risk AI rules",
+   "ref": 43
+  },
+  {
+   "date": "2025-12-01",
+   "text": "Altman reportedly declares a “code red” over ChatGPT",
+   "ref": 50
+  },
+  {
+   "date": "2025-12-11",
+   "text": "Trump orders a task force to challenge state AI laws",
+   "ref": 45
+  },
+  {
+   "date": "2025-12-26",
+   "text": "SoftBank completes its $22.5 billion second payment to OpenAI",
+   "ref": 52
+  }
+ ],
+ "numbers": [
+  {
+   "value": "$600 billion",
+   "what": "NVIDIA’s one-day fall in market value on 27 January, rounded up slightly",
+   "ref": 1
+  },
+  {
+   "value": "$5.576 million",
+   "what": "DeepSeek-V3’s final training run, excluding earlier research",
+   "ref": 2
+  },
+  {
+   "value": "$1.4 trillion",
+   "what": "OpenAI’s stated commitments over eight years; it expected sales to be running above $20 billion a year by year end",
+   "ref": 30
+  },
+  {
+   "value": "$121 billion",
+   "what": "US bonds sold by five big tech companies in 2025; average was $28 billion",
+   "ref": 32
+  },
+  {
+   "value": "23 cents",
+   "what": "Interest cost in each dollar of CoreWeave’s third-quarter revenue",
+   "ref": 34
+  },
+  {
+   "value": "19%",
+   "what": "Extra time 16 experienced developers took when allowed AI",
+   "ref": 10
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "title": "Nvidia sheds almost $600 billion in market cap, biggest one-day loss in U.S. history",
+   "publisher": "CNBC",
+   "date": "2025-01-27",
+   "locator": "opening paragraphs",
+   "url": "https://www.cnbc.com/2025/01/27/nvidia-sheds-almost-600-billion-in-market-cap-biggest-drop-ever.html",
+   "tier": "press"
+  },
+  {
+   "n": 2,
+   "title": "DeepSeek-V3 Technical Report",
+   "publisher": "arXiv",
+   "date": "2025-02-18",
+   "locator": "Introduction and Table 1",
+   "url": "https://arxiv.org/html/2412.19437v2",
+   "tier": "primary"
+  },
+  {
+   "n": 3,
+   "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+   "publisher": "Nature",
+   "date": "2025-09-17",
+   "locator": "main text, DeepSeek-R1-Zero section",
+   "url": "https://www.nature.com/articles/s41586-025-09422-z",
+   "tier": "primary"
+  },
+  {
+   "n": 4,
+   "title": "Announcing The Stargate Project",
+   "publisher": "OpenAI",
+   "date": "2025-01-21",
+   "locator": "paragraph 1",
+   "url": "https://openai.com/index/announcing-the-stargate-project/",
+   "tier": "primary"
+  },
+  {
+   "n": 5,
+   "title": "Satya Nadella believes Chinese AI startup DeepSeek could be a win for tech, even as Microsoft’s shares tumble",
+   "publisher": "Fortune",
+   "date": "2025-01-27",
+   "locator": "quoted post and explanation of Jevons",
+   "url": "https://fortune.com/2025/01/27/microsoft-ceo-satya-nadella-deepseek-optimism-jevons-paradox/",
+   "tier": "press"
+  },
+  {
+   "n": 6,
+   "title": "Microsoft, Meta Talk Up Their Big AI Ambitions and Spending Plans",
+   "publisher": "Yahoo Finance",
+   "date": "2025-01-29",
+   "locator": "Zuckerberg remarks from the earnings call",
+   "url": "https://finance.yahoo.com/news/microsoft-meta-talk-big-ai-051300926.html",
+   "tier": "press"
+  },
+  {
+   "n": 7,
+   "title": "Tech’s $380 billion splurge: This quarter’s winners and losers of the AI spending boom",
+   "publisher": "CNBC",
+   "date": "2025-10-31",
+   "locator": "opening paragraphs",
+   "url": "https://www.cnbc.com/2025/10/31/tech-ai-google-meta-amazon-microsoft-spend.html",
+   "tier": "press"
+  },
+  {
+   "n": 8,
+   "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad",
+   "publisher": "Google DeepMind",
+   "date": "2025-07-21",
+   "locator": "statement by the IMO president",
+   "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+   "tier": "primary"
+  },
+  {
+   "n": 9,
+   "title": "Anthropic acquires Bun as Claude Code reaches $1B milestone",
+   "publisher": "Anthropic",
+   "date": "2025-12-03",
+   "locator": "opening paragraphs",
+   "url": "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone",
+   "tier": "primary"
+  },
+  {
+   "n": 10,
+   "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+   "publisher": "METR / arXiv",
+   "date": "2025-07-12",
+   "locator": "abstract",
+   "url": "https://arxiv.org/abs/2507.09089",
+   "tier": "primary"
+  },
+  {
+   "n": 11,
+   "title": "The GenAI Divide: State of AI in Business 2025",
+   "publisher": "MIT NANDA",
+   "date": "2025-07",
+   "locator": "p.6 research note; 95% claim in the executive summary",
+   "url": "https://piotrgospodarczyk.com/static/documents/mit-nanda-genai-divide-2025.pdf?v=1795455056",
+   "tier": "primary"
+  },
+  {
+   "n": 12,
+   "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+   "publisher": "Stanford SIEPR",
+   "date": "2025-08",
+   "locator": "abstract",
+   "url": "https://siepr.stanford.edu/publications/working-paper/canaries-coal-mine-six-facts-about-recent-employment-effects-artificial",
+   "tier": "primary"
+  },
+  {
+   "n": 13,
+   "title": "Evaluating the Impact of AI on the Labor Market: Current State of Affairs",
+   "publisher": "The Budget Lab at Yale",
+   "date": "2025-10-01",
+   "locator": "key takeaways",
+   "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+   "tier": "primary"
+  },
+  {
+   "n": 14,
+   "title": "Challenger Report, December 2025: Job Cuts Fall to Lowest Level in 17 Months; Highest December Hiring Since 2022; YTD Job Cuts 7th Highest Since 1989",
+   "publisher": "Challenger, Gray & Christmas",
+   "date": "2026-01-08",
+   "locator": "section on reasons for job cuts",
+   "url": "https://www.challengergray.com/wp-content/uploads/2026/01/Challenger-Report-December-2025.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 15,
+   "title": "Meta lays off 600 from ‘bloated’ AI unit as Wang cements leadership",
+   "publisher": "CNBC",
+   "date": "2025-10-22",
+   "locator": "body",
+   "url": "https://www.cnbc.com/2025/10/22/meta-layoffs-ai.html",
+   "tier": "press"
+  },
+  {
+   "n": 16,
+   "title": "Meta Invests $14.3 Billion in Scale AI to Kick-Start Superintelligence Lab",
+   "publisher": "The New York Times",
+   "date": "2025-06-12",
+   "locator": "paragraphs 1-2",
+   "url": "https://www.nytimes.com/2025/06/12/technology/meta-scale-ai.html",
+   "tier": "press"
+  },
+  {
+   "n": 17,
+   "title": "ChatGPT is bringing back 4o as an option because people missed it",
+   "publisher": "The Verge",
+   "date": "2025-08-08",
+   "locator": "opening paragraph",
+   "url": "https://www.theverge.com/news/756980/openai-chatgpt-users-mourn-gpt-5-4o",
+   "tier": "press"
+  },
+  {
+   "n": 18,
+   "title": "I talked to Sam Altman about the GPT-5 launch fiasco",
+   "publisher": "The Verge",
+   "date": "2025-08-15",
+   "locator": "remarks to reporters",
+   "url": "https://www.theverge.com/command-line-newsletter/759897/sam-altman-chatgpt-openai-social-media-google-chrome-interview",
+   "tier": "press"
+  },
+  {
+   "n": 19,
+   "title": "OpenAI denies allegations that ChatGPT is to blame for a teenager’s suicide",
+   "publisher": "NBC News",
+   "date": "2025-11-25",
+   "locator": "body",
+   "url": "https://www.nbcnews.com/tech/tech-news/openai-denies-allegation-chatgpt-teenagers-death-adam-raine-lawsuit-rcna245946",
+   "tier": "press"
+  },
+  {
+   "n": 20,
+   "title": "ChatGPT Product Liability Cases, JCCP 5431, Order Re: Petition for Coordination",
+   "publisher": "Superior Court of California, San Francisco",
+   "date": "2026-02-03",
+   "locator": "Pages 1 and 2, list of included actions",
+   "url": "https://reason.com/wp-content/uploads/2026/06/chatgpt-product-liability-cases-coordination.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 21,
+   "title": "Judge approves $1.5 billion copyright settlement between AI company Anthropic and authors",
+   "publisher": "AP News",
+   "date": "2025-09-25",
+   "locator": "body",
+   "url": "https://apnews.com/article/anthropic-authors-copyright-judge-artificial-intelligence-9643064e847a5e88ef6ee8b620b3a44c",
+   "tier": "press"
+  },
+  {
+   "n": 22,
+   "title": "OpenAI and NVIDIA Announce Strategic Partnership to Deploy 10 Gigawatts of NVIDIA Systems",
+   "publisher": "NVIDIA",
+   "date": "2025-09-22",
+   "locator": "opening bullets",
+   "url": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems",
+   "tier": "primary"
+  },
+  {
+   "n": 23,
+   "title": "OpenAI, Oracle, and SoftBank expand Stargate with five new AI data center sites",
+   "publisher": "OpenAI",
+   "date": "2025-09-23",
+   "locator": "body",
+   "url": "https://openai.com/index/five-new-stargate-sites/",
+   "tier": "primary"
+  },
+  {
+   "n": 24,
+   "title": "Form 8-K, Advanced Micro Devices, Inc. (warrant issued to OpenAI OpCo, LLC)",
+   "publisher": "AMD / SEC",
+   "date": "2025-10-06",
+   "locator": "warrant description",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189d8k.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 25,
+   "title": "State of AI Report 2025",
+   "publisher": "Air Street Capital",
+   "date": "2025-10-09",
+   "locator": "PDF page 158",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2025.pdf#page=158",
+   "tier": "slide"
+  },
+  {
+   "n": 26,
+   "title": "State of AI Report 2025",
+   "publisher": "Air Street Capital",
+   "date": "2025-10-09",
+   "locator": "PDF page 160",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2025.pdf#page=160",
+   "tier": "slide"
+  },
+  {
+   "n": 27,
+   "title": "OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators",
+   "publisher": "OpenAI",
+   "date": "2025-10-13",
+   "locator": "opening paragraph",
+   "url": "https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/",
+   "tier": "primary"
+  },
+  {
+   "n": 28,
+   "title": "The next chapter of the Microsoft–OpenAI partnership",
+   "publisher": "OpenAI",
+   "date": "2025-10-28",
+   "locator": "body",
+   "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership/",
+   "tier": "primary"
+  },
+  {
+   "n": 29,
+   "title": "A closer look at the record-smashing ‘Hyperion’ corporate bond sale",
+   "publisher": "Financial Times",
+   "date": "2025-10-30",
+   "locator": "opening paragraphs",
+   "url": "https://www.ft.com/content/d0344253-b0a2-4c6d-8b97-520243678afd",
+   "tier": "press"
+  },
+  {
+   "n": 30,
+   "title": "Sam Altman says OpenAI has $20B ARR and about $1.4 trillion in data center commitments",
+   "publisher": "TechCrunch",
+   "date": "2025-11-06",
+   "locator": "quoted post",
+   "url": "https://techcrunch.com/2025/11/06/sam-altman-says-openai-has-20b-arr-and-about-1-4-trillion-in-data-center-commitments/",
+   "tier": "press"
+  },
+  {
+   "n": 31,
+   "title": "Sam Altman says OpenAI will top $20 billion in annualized revenue this year, hundreds of billions by 2030",
+   "publisher": "CNBC",
+   "date": "2025-11-06",
+   "locator": "Friar and Sacks remarks",
+   "url": "https://www.cnbc.com/2025/11/06/sam-altman-says-openai-will-top-20-billion-annual-revenue-this-year.html",
+   "tier": "press"
+  },
+  {
+   "n": 32,
+   "title": "AI hyperscalers will drive higher US corporate bond supply in 2026, analysts say",
+   "publisher": "Reuters via Yahoo Finance",
+   "date": "2026-01-15",
+   "locator": "body, citing BofA Securities",
+   "url": "https://uk.finance.yahoo.com/news/ai-hyperscalers-drive-higher-us-225314460.html",
+   "tier": "press"
+  },
+  {
+   "n": 33,
+   "title": "Meta Announces Joint Venture with Funds Managed by Blue Owl Capital to Develop Hyperion Data Center",
+   "publisher": "Meta",
+   "date": "2025-10-21",
+   "locator": "ownership and lease terms",
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Announces-Joint-Venture-with-Funds-Managed-by-Blue-Owl-Capital-to-Develop-Hyperion-Data-Center/",
+   "tier": "primary"
+  },
+  {
+   "n": 34,
+   "title": "Form 10-Q for the quarter ended 30 September 2025",
+   "publisher": "CoreWeave / SEC",
+   "date": "2025-11-13",
+   "locator": "Statements of Operations (revenue $1,364,676K; interest expense, net $310,555K); Note 10; Risk Factors",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000062/crwv-20250930.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 35,
+   "title": "Consolidated Financial Report For the Six-Month Period Ended September 30, 2025 (IFRS)",
+   "publisher": "SoftBank Group",
+   "date": "2025-11-11",
+   "locator": "Monetization of assets",
+   "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2025_01_en.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 36,
+   "title": "Without data centers, GDP growth was 0.1% in the first half of 2025, Harvard economist says",
+   "publisher": "Fortune",
+   "date": "2025-10-07",
+   "locator": "paragraphs 1-2",
+   "url": "https://fortune.com/2025/10/07/data-centers-gdp-growth-zero-first-half-2025-jason-furman-harvard-economist/",
+   "tier": "press"
+  },
+  {
+   "n": 37,
+   "title": "Form 10-Q for the quarter ended 26 October 2025",
+   "publisher": "NVIDIA / SEC",
+   "date": "2025-11-19",
+   "locator": "Item 1A Risk Factors; H20 discussion in MD&A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 38,
+   "title": "US will get a 15% cut of Nvidia and AMD chip sales to China under a new, unusual agreement",
+   "publisher": "AP News",
+   "date": "2025-08-11",
+   "locator": "paragraph 1",
+   "url": "https://apnews.com/article/nvidia-amd-15-revenue-share-deal-c06e20d9c3418f1d0b1292891c4610c6",
+   "tier": "press"
+  },
+  {
+   "n": 39,
+   "title": "China bans foreign AI chips from state-funded data centres, sources say",
+   "publisher": "Reuters",
+   "date": "2025-11-05",
+   "locator": "paragraph 1",
+   "url": "https://www.reuters.com/world/china/china-bans-foreign-ai-chips-state-funded-data-centres-sources-say-2025-11-05/",
+   "tier": "press"
+  },
+  {
+   "n": 40,
+   "title": "US to allow Nvidia H200 chip shipments to China, Trump says",
+   "publisher": "Reuters",
+   "date": "2025-12-08",
+   "locator": "paragraphs 1-2",
+   "url": "https://www.reuters.com/world/china/us-open-up-exports-nvidia-h200-chips-china-semafor-reports-2025-12-08/",
+   "tier": "press"
+  },
+  {
+   "n": 41,
+   "title": "State of AI Report 2025",
+   "publisher": "Air Street Capital",
+   "date": "2025-10-09",
+   "locator": "PDF page 46",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2025.pdf#page=46",
+   "tier": "slide"
+  },
+  {
+   "n": 42,
+   "title": "Alibaba to Invest RMB380 billion in AI and Cloud Infrastructure Over Next Three Years",
+   "publisher": "Alibaba Group",
+   "date": "2025-02-24",
+   "locator": "opening paragraph",
+   "url": "https://www.alibabagroup.com/en-US/document-1830678592242057216",
+   "tier": "primary"
+  },
+  {
+   "n": 43,
+   "title": "EU to delay ‘high risk’ AI rules until 2027 after Big Tech pushback",
+   "publisher": "Reuters",
+   "date": "2025-11-19",
+   "locator": "paragraphs 1-3",
+   "url": "https://www.reuters.com/sustainability/boards-policy-regulation/eu-delay-high-risk-ai-rules-until-2027-after-big-tech-pushback-2025-11-19/",
+   "tier": "press"
+  },
+  {
+   "n": 44,
+   "title": "Senate strikes AI regulatory ban from GOP bill after uproar from the states",
+   "publisher": "AP News",
+   "date": "2025-07-01",
+   "locator": "body",
+   "url": "https://apnews.com/article/congress-ai-provision-moratorium-states-20beeeb6967057be5fe64678f72f6ab0",
+   "tier": "press"
+  },
+  {
+   "n": 45,
+   "title": "Ensuring a National Policy Framework for Artificial Intelligence (Executive Order 14365)",
+   "publisher": "The White House",
+   "date": "2025-12-11",
+   "locator": "Section 3",
+   "url": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/",
+   "tier": "primary"
+  },
+  {
+   "n": 46,
+   "title": "State of AI Report 2025",
+   "publisher": "Air Street Capital",
+   "date": "2025-10-09",
+   "locator": "PDF page 305",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2025.pdf#page=305",
+   "tier": "slide"
+  },
+  {
+   "n": 47,
+   "title": "Altman and Nadella need more power for AI, but they’re not sure how much",
+   "publisher": "TechCrunch",
+   "date": "2025-11-03",
+   "locator": "Nadella podcast quote",
+   "url": "https://techcrunch.com/2025/11/03/altman-and-nadella-need-more-power-for-ai-but-theyre-not-sure-how-much/",
+   "tier": "press"
+  },
+  {
+   "n": 48,
+   "title": "How families could get stuck with higher electric bills if the AI data center boom goes bust",
+   "publisher": "CNBC",
+   "date": "2025-12-03",
+   "locator": "opening paragraphs",
+   "url": "https://www.cnbc.com/2025/12/03/families-could-get-see-higher-electric-bills-if-ai-data-boom-goes-bust.html",
+   "tier": "press"
+  },
+  {
+   "n": 49,
+   "title": "Tucson City Council rejects Project Blue data center amid intense community pressure",
+   "publisher": "AZ Luminaria",
+   "date": "2025-08-06",
+   "locator": "paragraph 1",
+   "url": "https://azluminaria.org/2025/08/06/tucson-city-council-rejects-project-blue-amid-intense-community-pressure/",
+   "tier": "press"
+  },
+  {
+   "n": 50,
+   "title": "OpenAI CEO declares “code red” as Gemini gains 200 million users in 3 months",
+   "publisher": "Ars Technica",
+   "date": "2025-12-02",
+   "locator": "paragraphs 1-4",
+   "url": "https://arstechnica.com/ai/2025/12/openai-ceo-declares-code-red-as-gemini-gains-200-million-users-in-3-months/",
+   "tier": "press"
+  },
+  {
+   "n": 51,
+   "title": "Oracle stock dips 5% as Blue Owl Capital pulls out of funding $10 billion data center",
+   "publisher": "CNBC",
+   "date": "2025-12-17",
+   "locator": "body, including Oracle and Related Digital statements",
+   "url": "https://www.cnbc.com/2025/12/17/oracle-stock-blue-owl-michigan-data-center.html",
+   "tier": "press"
+  },
+  {
+   "n": 52,
+   "title": "Completion of Additional $22.5 Billion Investment in OpenAI",
+   "publisher": "SoftBank Group",
+   "date": "2025-12-31",
+   "locator": "paragraph 1",
+   "url": "https://group.softbank/en/news/press/20251231",
+   "tier": "primary"
+  }
+ ],
+ "segments": [
+  {
+   "name": "Research",
+   "count": 77,
+   "slides": [
+    {
+     "page": 13,
+     "to": 13,
+     "heading": "Think before you speak: o1 “thinking” ignites the reasoning race"
+    },
+    {
+     "page": 14,
+     "to": 14,
+     "heading": "Deeply sought: could frontier reasoning ever be found in the open?"
+    },
+    {
+     "page": 15,
+     "to": 15,
+     "heading": "Are you not entertained? DeepSeek V3 brings you to R1"
+    },
+    {
+     "page": 16,
+     "to": 16,
+     "heading": "More thinking, more tool use, less cost: DeepSeek V3.1 and V3.2-Exp"
+    },
+    {
+     "page": 17,
+     "to": 17,
+     "heading": "Parallel reasoning: beyond depth to branch-and-merge inference"
+    },
+    {
+     "page": 18,
+     "to": 18,
+     "heading": "The reasoning timeline: from o1 “thinking” to R1, GPT-5 and parallel compute routing"
+    },
+    {
+     "page": 19,
+     "to": 19,
+     "heading": "12 months pass, and OpenAI models remain at the frontier of intelligence"
+    },
+    {
+     "page": 20,
+     "to": 20,
+     "heading": "The illusion of reasoning gains"
+    },
+    {
+     "page": 21,
+     "to": 21,
+     "heading": "How far have we come?"
+    },
+    {
+     "page": 22,
+     "to": 22,
+     "heading": "How reasoning breaks: minor variations"
+    },
+    {
+     "page": 23,
+     "to": 23,
+     "heading": "How reasoning breaks: small shifts cause big failures"
+    },
+    {
+     "page": 24,
+     "to": 24,
+     "heading": "CoTs still work, even when models aren’t honest..."
+    },
+    {
+     "page": 25,
+     "to": 25,
+     "heading": "...but there are safety concerns, like the “AI Hawthorne effect”"
+    },
+    {
+     "page": 26,
+     "to": 26,
+     "heading": "Safety by design meets its skeptics"
+    },
+    {
+     "page": 27,
+     "to": 27,
+     "heading": "Trading capability for transparency"
+    },
+    {
+     "page": 28,
+     "to": 28,
+     "heading": "Monitor your CoTs: just because you can read ‘em, doesn’t mean you should trust ‘em"
+    },
+    {
+     "page": 29,
+     "to": 29,
+     "heading": "But can LLMs reason without generating tokens?"
+    },
+    {
+     "page": 30,
+     "to": 30,
+     "heading": "Researchers begin to prioritise quality and diversity of post training data over volume"
+    },
+    {
+     "page": 31,
+     "to": 31,
+     "heading": "The evolution of AI reward signals towards environments with verifiable rewards"
+    },
+    {
+     "page": 32,
+     "to": 32,
+     "heading": "Even so, RL environments and evaluations are fraught with challenges"
+    },
+    {
+     "page": 33,
+     "to": 33,
+     "heading": "RL from verifiable rewards: promising, but the evidence cuts both ways"
+    },
+    {
+     "page": 34,
+     "to": 34,
+     "heading": "Ushering in an era of AI-augmented mathematics"
+    },
+    {
+     "page": 35,
+     "to": 35,
+     "heading": "Bigger models, same budget: RL with LoRA adapters"
+    },
+    {
+     "page": 36,
+     "to": 36,
+     "heading": "Beyond reasoning is...continual learning?"
+    },
+    {
+     "page": 37,
+     "to": 37,
+     "heading": "Too many cooks?"
+    },
+    {
+     "page": 38,
+     "to": 38,
+     "heading": "The Muon Optimizer: expanding the compute-time Pareto frontier beyond AdamW"
+    },
+    {
+     "page": 39,
+     "to": 39,
+     "heading": "Cutting your losses: significant memory reduction for LLM training"
+    },
+    {
+     "page": 40,
+     "to": 40,
+     "heading": "How much do LLMs memorize?"
+    },
+    {
+     "page": 41,
+     "to": 41,
+     "heading": "Learning from superintelligence: AlphaZero teaches chess grandmasters new concepts"
+    },
+    {
+     "page": 42,
+     "to": 42,
+     "heading": "Kimi K2: stable trillion-scale MoE for agentic intelligence in the open"
+    },
+    {
+     "page": 43,
+     "to": 43,
+     "heading": "Open source vs. proprietary: where are we now?"
+    },
+    {
+     "page": 44,
+     "to": 44,
+     "heading": "OpenAI pivots from the “wrong side of history” to aligning with “America-first AI”"
+    },
+    {
+     "page": 45,
+     "to": 45,
+     "heading": "The New Silk Road: China’s open models overtake the previously Meta-led West"
+    },
+    {
+     "page": 46,
+     "to": 46,
+     "heading": "Once a “Llama rip-off”, developers are increasingly building on China’s Qwen"
+    },
+    {
+     "page": 47,
+     "to": 47,
+     "heading": "Why are researchers going Chinese?"
+    },
+    {
+     "page": 48,
+     "to": 48,
+     "heading": "World models step out of the clip: real-time, interactive video arrives"
+    },
+    {
+     "page": 49,
+     "to": 49,
+     "heading": "The Genie in three acts: from sketches to image-prompted persistent worlds"
+    },
+    {
+     "page": 50,
+     "to": 50,
+     "heading": "Training agents inside of scalable world models"
+    },
+    {
+     "page": 51,
+     "to": 51,
+     "heading": "China’s video generation matures: a strategic divergence"
+    },
+    {
+     "page": 52,
+     "to": 52,
+     "heading": "OpenAI launches Sora 2: controllable video-and-audio inches toward a world simulator"
+    },
+    {
+     "page": 53,
+     "to": 53,
+     "heading": "Generated worlds enable practical open-ended learning"
+    },
+    {
+     "page": 54,
+     "to": 54,
+     "heading": "How should we measure progress on open-endedness?"
+    },
+    {
+     "page": 55,
+     "to": 55,
+     "heading": "From tools to collaborators: AI agents as partners in discovery"
+    },
+    {
+     "page": 56,
+     "to": 56,
+     "heading": "AlphaEvolve: a coding agent for algorithm discovery and engineering impact"
+    },
+    {
+     "page": 57,
+     "to": 57,
+     "heading": "A universal interface model for biology?"
+    },
+    {
+     "page": 58,
+     "to": 58,
+     "heading": "Scaling to Universal Atomistic Models"
+    },
+    {
+     "page": 59,
+     "to": 59,
+     "heading": "From property predictions to material generation"
+    },
+    {
+     "page": 60,
+     "to": 60,
+     "heading": "Language models in Chemistry: from property predictors to strategy-aware planners"
+    },
+    {
+     "page": 61,
+     "to": 61,
+     "heading": "Robot chemists scale discovery at 10x human speed and 1,000 experiments per day"
+    },
+    {
+     "page": 62,
+     "to": 62,
+     "heading": "LLM-driven tree search writes expert-level scientific software across domains"
+    },
+    {
+     "page": 63,
+     "to": 63,
+     "heading": "Scaling laws in genomics: predictable gains with compute, data, and context"
+    },
+    {
+     "page": 64,
+     "to": 64,
+     "heading": "Scaling laws for proteins unlock broader and more useful generation"
+    },
+    {
+     "page": 65,
+     "to": 65,
+     "heading": "AlphaFold 3 reproductions: strong on familiar chemistry, weak on novelty"
+    },
+    {
+     "page": 66,
+     "to": 66,
+     "heading": "AMIE address multimodal diagnostic consultations in longitudinal care and w/oversight"
+    },
+    {
+     "page": 67,
+     "to": 67,
+     "heading": "Advancing multimodal foundation models and LLM decision support for healthcare"
+    },
+    {
+     "page": 68,
+     "to": 68,
+     "heading": "Diffusion language models: parallel denoising challenges autoregression"
+    },
+    {
+     "page": 69,
+     "to": 69,
+     "heading": "Tokenizer-free LLMs via dynamic byte patches"
+    },
+    {
+     "page": 70,
+     "to": 70,
+     "heading": "Attention sinks aren’t a bug...they’re the brakes"
+    },
+    {
+     "page": 71,
+     "to": 71,
+     "heading": "The trouble with benchmarks: vibes aren’t all we need, but increasingly all we’ve got"
+    },
+    {
+     "page": 72,
+     "to": 72,
+     "heading": "The trouble with benchmarks: safety-washing"
+    },
+    {
+     "page": 73,
+     "to": 73,
+     "heading": "LLMs are professional yes-men, and we trained them to be that way"
+    },
+    {
+     "page": 74,
+     "to": 74,
+     "heading": "Brain-to-text decoding: decoding brain activity during typing"
+    },
+    {
+     "page": 75,
+     "to": 75,
+     "heading": "Can vision models align with human brains...and how does that alignment emerge?"
+    },
+    {
+     "page": 76,
+     "to": 76,
+     "heading": "Scaling laws for brain-to-image decoding: data per subject matters (and costs bite)"
+    },
+    {
+     "page": 77,
+     "to": 77,
+     "heading": "ATOKEN: a unified visual tokenizer for images, video, and 3D"
+    },
+    {
+     "page": 78,
+     "to": 78,
+     "heading": "Merging the virtual and physical worlds: pre-training on unstructured reality"
+    },
+    {
+     "page": 79,
+     "to": 79,
+     "heading": "The architectural divide: knowledge insulation vs. end-to-end adaptation"
+    },
+    {
+     "page": 80,
+     "to": 80,
+     "heading": "Emergent reasoning moves into the physical world"
+    },
+    {
+     "page": 81,
+     "to": 81,
+     "heading": "Reading the road: processing driving tasks in a unified language space"
+    },
+    {
+     "page": 82,
+     "to": 82,
+     "heading": "Computer Use Agents (CUA) have improved by leaps and bounds, and still fall short"
+    },
+    {
+     "page": 83,
+     "to": 83,
+     "heading": "Could small language models be the future of agentic AI?"
+    },
+    {
+     "page": 84,
+     "to": 84,
+     "heading": "Headline AI agent designed innovations require domain-expert audits"
+    },
+    {
+     "page": 85,
+     "to": 85,
+     "heading": "Model Context Protocol becomes the “USB-C” of AI tools"
+    },
+    {
+     "page": 86,
+     "to": 86,
+     "heading": "The explosion of AI agent frameworks..."
+    },
+    {
+     "page": 87,
+     "to": 87,
+     "heading": "...and an explosion of diverse AI agent research papers"
+    },
+    {
+     "page": 88,
+     "to": 88,
+     "heading": "Building agents that remember: from context windows to lifelong memory"
+    },
+    {
+     "page": 89,
+     "to": 89,
+     "heading": "AI conferences’ capacity crisis"
+    }
+   ],
+   "summary": [
+    "Reasoning defined the year, with OpenAI, Google, Anthropic, and DeepSeek trading leads and pushing visible “think-then-answer” methods into real products.",
+    "Open models improved fast and China’s open-weight ecosystem surged, yet the top models remain closed and keep widening their capability-per-dollar edge.",
+    "Benchmarks buckled under contamination and variance, while agents, world models, and domain tools (code, science, medicine) became actually useful."
+   ]
+  },
+  {
+   "name": "Industry",
+   "count": 99,
+   "slides": [
+    {
+     "page": 91,
+     "to": 91,
+     "heading": "RIP AGI, long live Superintelligence"
+    },
+    {
+     "page": 92,
+     "to": 92,
+     "heading": "So what will frontier superintelligence actually cost?"
+    },
+    {
+     "page": 93,
+     "to": 93,
+     "heading": "Days spent at the frontier"
+    },
+    {
+     "page": 94,
+     "to": 94,
+     "heading": "Days spent at the (open source) frontier"
+    },
+    {
+     "page": 95,
+     "to": 95,
+     "heading": "More for less: trends in capability to cost ratios are encouraging (Artificial Analysis)"
+    },
+    {
+     "page": 96,
+     "to": 96,
+     "heading": "More for less: trends in capability to cost ratios are encouraging (LMArena)"
+    },
+    {
+     "page": 97,
+     "to": 97,
+     "heading": "Model release cadences and fundraising: two peas in a pod"
+    },
+    {
+     "page": 98,
+     "to": 98,
+     "heading": "From outlier to archetype: the best and most attractive companies are built AI-first"
+    },
+    {
+     "page": 99,
+     "to": 99,
+     "heading": "AI-first companies are now generating tens of billions of revenue per year"
+    },
+    {
+     "page": 100,
+     "to": 100,
+     "heading": "AI-first companies accelerate their early revenue growth faster than SaaS peers"
+    },
+    {
+     "page": 101,
+     "to": 101,
+     "heading": "AI-first companies continue to outperform other sectors as they grow"
+    },
+    {
+     "page": 102,
+     "to": 102,
+     "heading": "AI crosses the commercial chasm: adoption is up, retention is up, and spend gets bigger"
+    },
+    {
+     "page": 103,
+     "to": 103,
+     "heading": "AI adoption jumps in 2025 with OpenAI maintain a strong lead"
+    },
+    {
+     "page": 104,
+     "to": 104,
+     "heading": "Audio, avatar and image generation companies see their revenues accelerate wildly"
+    },
+    {
+     "page": 105,
+     "to": 105,
+     "heading": "The duality of GPT-5: today’s best model was clouded by the worst launch"
+    },
+    {
+     "page": 106,
+     "to": 106,
+     "heading": "Leading AI providers continue to record extraordinary demand at inference time"
+    },
+    {
+     "page": 107,
+     "to": 107,
+     "heading": "Models are getting seriously good at coding, with OpenAI pulling ahead"
+    },
+    {
+     "page": 108,
+     "to": 108,
+     "heading": "Vibe coding hits the bigtime"
+    },
+    {
+     "page": 109,
+     "to": 109,
+     "heading": "...but vibe coding your products can be risky"
+    },
+    {
+     "page": 110,
+     "to": 110,
+     "heading": "As the costs rack up it’s unclear who is making money"
+    },
+    {
+     "page": 111,
+     "to": 111,
+     "heading": "The M word: so what about the margins?"
+    },
+    {
+     "page": 112,
+     "to": 112,
+     "heading": "When do we see profitable models? Or are we there yet?"
+    },
+    {
+     "page": 113,
+     "to": 113,
+     "heading": "Browsers become the latest AI battleground"
+    },
+    {
+     "page": 114,
+     "to": 114,
+     "heading": "As AI search engines surge, Google’s search and ad offering is taking heat..."
+    },
+    {
+     "page": 115,
+     "to": 115,
+     "heading": "AI search is emerging as a high-intent acquisition channel"
+    },
+    {
+     "page": 116,
+     "to": 116,
+     "heading": "...but AI can’t get away from Google Search"
+    },
+    {
+     "page": 117,
+     "to": 117,
+     "heading": "Answer engines drive deeper engagement than search"
+    },
+    {
+     "page": 118,
+     "to": 118,
+     "heading": "So where do answer engines get their answers?"
+    },
+    {
+     "page": 119,
+     "to": 119,
+     "heading": "Vibe shift: From litigation..."
+    },
+    {
+     "page": 120,
+     "to": 120,
+     "heading": "... to collaboration"
+    },
+    {
+     "page": 121,
+     "to": 121,
+     "heading": "Fair p(l)ay out"
+    },
+    {
+     "page": 122,
+     "to": 122,
+     "heading": "Welcome to the Stargate: may the FLOPS be with you"
+    },
+    {
+     "page": 123,
+     "to": 123,
+     "heading": "OpenAI franchises sovereign AI with its “OpenAI for Countries” program"
+    },
+    {
+     "page": 124,
+     "to": 124,
+     "heading": "OpenAI races to own entire AI stack"
+    },
+    {
+     "page": 125,
+     "to": 125,
+     "heading": "Broadcom’s great transformation"
+    },
+    {
+     "page": 126,
+     "to": 126,
+     "heading": "Google’s TPU timeline"
+    },
+    {
+     "page": 127,
+     "to": 127,
+     "heading": "OpenAI and its benefactor, Microsoft, navigate a rocky relationship"
+    },
+    {
+     "page": 128,
+     "to": 128,
+     "heading": "Oracle steps up as a key buildout partner for AI infra"
+    },
+    {
+     "page": 129,
+     "to": 129,
+     "heading": "AI labs target 2028 to bring online 5GW scale training clusters"
+    },
+    {
+     "page": 130,
+     "to": 130,
+     "heading": "Measuring contest: planned ~1GW scale clusters coming online in 2026"
+    },
+    {
+     "page": 131,
+     "to": 131,
+     "heading": "A 1GW AI data center cheat sheet"
+    },
+    {
+     "page": 132,
+     "to": 132,
+     "heading": "Shortfall forecasts spike and consequences loom around the corner"
+    },
+    {
+     "page": 133,
+     "to": 133,
+     "heading": "Could data centers ever truly be green?"
+    },
+    {
+     "page": 134,
+     "to": 134,
+     "heading": "Just how thirsty are AI factories?"
+    },
+    {
+     "page": 135,
+     "to": 135,
+     "heading": "Google inks PPA deal with CFS to buy ≥200 MW of electricity from planned fusion plant"
+    },
+    {
+     "page": 136,
+     "to": 136,
+     "heading": "Chinese labs have yet to advance the frontier, but compete in the open-weight domain"
+    },
+    {
+     "page": 137,
+     "to": 137,
+     "heading": "...yet is this an overt strategy or a side-effect of China’s inability to scratch the frontier"
+    },
+    {
+     "page": 138,
+     "to": 138,
+     "heading": "Flip-Flop: new chip restrictions imposed then dropped...but has the damage been done?"
+    },
+    {
+     "page": 139,
+     "to": 139,
+     "heading": "China getting addicted to “third-rate” US chip technology? No, sir (不会吧!)"
+    },
+    {
+     "page": 140,
+     "to": 140,
+     "heading": "Rampant smuggling also shifts export control calculus"
+    },
+    {
+     "page": 141,
+     "to": 141,
+     "heading": "China mobilizes 115,000 restricted GPUs in massive data center project"
+    },
+    {
+     "page": 142,
+     "to": 142,
+     "heading": "From DeepSeek’s deep freak out morphs into a full-tilt on Jevons Paradox"
+    },
+    {
+     "page": 143,
+     "to": 143,
+     "heading": "Sparking backlash from US labs invoking data theft and the need for chip bans"
+    },
+    {
+     "page": 144,
+     "to": 144,
+     "heading": "Assessing the current pros and cons of modern chip export controls"
+    },
+    {
+     "page": 145,
+     "to": 145,
+     "heading": "AI supercomputer supremacy: US domination and corporate concentration"
+    },
+    {
+     "page": 146,
+     "to": 146,
+     "heading": "Racing toward indigenous semiconductor capacity"
+    },
+    {
+     "page": 147,
+     "to": 148,
+     "heading": "Power Plays: China and the United States"
+    },
+    {
+     "page": 149,
+     "to": 149,
+     "heading": "So, what is “Sovereign AI”?"
+    },
+    {
+     "page": 150,
+     "to": 150,
+     "heading": "The Sovereign AI spending spree"
+    },
+    {
+     "page": 151,
+     "to": 152,
+     "heading": "Sovereign AI: the hype and the hard truths"
+    },
+    {
+     "page": 153,
+     "to": 153,
+     "heading": "The world’s top “Sovereign AI” evangelist"
+    },
+    {
+     "page": 154,
+     "to": 154,
+     "heading": "Digging into NVIDIA’s revenue concentration"
+    },
+    {
+     "page": 155,
+     "to": 155,
+     "heading": "The rise of GPU neoclouds in public and private markets"
+    },
+    {
+     "page": 156,
+     "to": 156,
+     "heading": "NVIDIA’s circular GPU revenue loops"
+    },
+    {
+     "page": 157,
+     "to": 157,
+     "heading": "Other notable circular investments"
+    },
+    {
+     "page": 158,
+     "to": 158,
+     "heading": "Symbiosis or deathtrap: circular AI deals and potential warning signs"
+    },
+    {
+     "page": 159,
+     "to": 159,
+     "heading": "Borrowed Intelligence: the growing use of debt instruments"
+    },
+    {
+     "page": 160,
+     "to": 160,
+     "heading": "Out with corporate borrowing, in with SPVs, JVs and accounting gymnastics"
+    },
+    {
+     "page": 161,
+     "to": 161,
+     "heading": "Petrodollars are bankrolling the American AI dream"
+    },
+    {
+     "page": 162,
+     "to": 162,
+     "heading": "“Challengers” are no closer to catching NVIDIA"
+    },
+    {
+     "page": 163,
+     "to": 163,
+     "heading": "NVIDIA’s large lead persists within the AI research community"
+    },
+    {
+     "page": 164,
+     "to": 164,
+     "heading": "Inside NVIDIA mentions: Hopper surges, edge rises, legacy fades"
+    },
+    {
+     "page": 165,
+     "to": 165,
+     "heading": "What chips power which research? Topic skews by accelerator (H1 2025)"
+    },
+    {
+     "page": 166,
+     "to": 166,
+     "heading": "Startup silicon is still (mostly) on the sidelines"
+    },
+    {
+     "page": 167,
+     "to": 167,
+     "heading": "Tracking the returns on investments in NVIDIA’s Western challengers"
+    },
+    {
+     "page": 168,
+     "to": 168,
+     "heading": "Tracking the returns on investments in NVIDIA’s Chinese challengers"
+    },
+    {
+     "page": 169,
+     "to": 169,
+     "heading": "... yet the gains of Chinese chip startups have largely come in the past year"
+    },
+    {
+     "page": 170,
+     "to": 170,
+     "heading": "The Huawei Assumption"
+    },
+    {
+     "page": 171,
+     "to": 171,
+     "heading": "The AI Hunger Hiring Games"
+    },
+    {
+     "page": 172,
+     "to": 172,
+     "heading": "The Mass Migration (from OpenAI and others)"
+    },
+    {
+     "page": 173,
+     "to": 173,
+     "heading": "Race across the world: Wayve’s 90-city world tour in 90 days"
+    },
+    {
+     "page": 174,
+     "to": 174,
+     "heading": "Gradually then suddenly: 71M rider-only miles w/out a human driver through March ‘25"
+    },
+    {
+     "page": 175,
+     "to": 175,
+     "heading": "Humanoids in 2025: hype high, deployments thin"
+    },
+    {
+     "page": 176,
+     "to": 176,
+     "heading": "The emerging surfaces of AI security threats"
+    },
+    {
+     "page": 177,
+     "to": 177,
+     "heading": "Venture investments in AI companies continues to surge with a focus on GenAI and the US"
+    },
+    {
+     "page": 178,
+     "to": 178,
+     "heading": "Corporate venture capital and other investments"
+    },
+    {
+     "page": 179,
+     "to": 179,
+     "heading": "Public AI titans outweigh private gains, but from a far larger base"
+    },
+    {
+     "page": 180,
+     "to": 180,
+     "heading": "Mega $250M+ rounds eat the lionshare of private capital invested into GenAI"
+    },
+    {
+     "page": 181,
+     "to": 181,
+     "heading": "The IPO is showing signs of thawing while M&A is picking up with $B+ deals"
+    },
+    {
+     "page": 182,
+     "to": 182,
+     "heading": "The scaling law of AI valuations"
+    },
+    {
+     "page": 183,
+     "to": 183,
+     "heading": "Artificially high valuations? Tracking annualized revenue multiples"
+    },
+    {
+     "page": 184,
+     "to": 184,
+     "heading": "U-Turn Hall of Fame: AI's greatest vibe shifts"
+    },
+    {
+     "page": 185,
+     "to": 189,
+     "heading": "BLOOPER REEL"
+    }
+   ],
+   "summary": [
+    "Real revenue arrived at scale as AI-first companies crossed tens of billions, and flagship labs stretched their lead with better capability-to-cost curves.",
+    "NVIDIA ripped past $4T and 90% ownership of AI research papers while custom chips and neoclouds rose. Circular mega-deals funded huge build-outs.",
+    "Power became the new bottleneck as multi-GW clusters moved from slideware to site plans and grid constraints started to shape roadmaps and margins."
+   ]
+  },
+  {
+   "name": "Politics",
+   "count": 55,
+   "slides": [
+    {
+     "page": 191,
+     "to": 191,
+     "heading": "Trump 47: back with a vengeance"
+    },
+    {
+     "page": 192,
+     "to": 192,
+     "heading": "The AI Action Plan: America’s Grand AI Strategy"
+    },
+    {
+     "page": 193,
+     "to": 193,
+     "heading": "From controls to exports: America’s “AI Stack” strategy"
+    },
+    {
+     "page": 194,
+     "to": 194,
+     "heading": "US chip-export policy zigzags test leverage over China"
+    },
+    {
+     "page": 195,
+     "to": 195,
+     "heading": "No Pain, No GAIN"
+    },
+    {
+     "page": 196,
+     "to": 196,
+     "heading": "Rendering new verdicts: NVIDIA’s recent attempts to exert influence in Washington"
+    },
+    {
+     "page": 197,
+     "to": 197,
+     "heading": "But Washington may not be the only place NVIDIA needs to lobby..."
+    },
+    {
+     "page": 198,
+     "to": 198,
+     "heading": "Chips, Tariffs, Subsidies...oh my!"
+    },
+    {
+     "page": 199,
+     "to": 199,
+     "heading": "US and Intel: a new, unexpected, stake-based friendship...the start of something new?"
+    },
+    {
+     "page": 200,
+     "to": 200,
+     "heading": "But there’s more unusual US Government partnerships with the private sector..."
+    },
+    {
+     "page": 201,
+     "to": 201,
+     "heading": "TikTok USA: the “will they/won’t they” storyline comes to an end"
+    },
+    {
+     "page": 202,
+     "to": 202,
+     "heading": "If you build it, the AI will come: the USG streamlining strategies for building AI infra."
+    },
+    {
+     "page": 203,
+     "to": 203,
+     "heading": "AI data center’s latest bottleneck: NIMBYism"
+    },
+    {
+     "page": 204,
+     "to": 204,
+     "heading": "Foundational AI Research is a government priority, but where’s the money?"
+    },
+    {
+     "page": 205,
+     "to": 205,
+     "heading": "AI regulation across the U.S. states: winners and losers"
+    },
+    {
+     "page": 206,
+     "to": 206,
+     "heading": "Winner: California’s SB53 (“Transparency in Frontier Act”)"
+    },
+    {
+     "page": 207,
+     "to": 207,
+     "heading": "Loser: omnibus AI laws winnow down and third party auditing a no-go for now"
+    },
+    {
+     "page": 208,
+     "to": 208,
+     "heading": "The State of State AI Regulation is a “patchwork” problem"
+    },
+    {
+     "page": 209,
+     "to": 209,
+     "heading": "But the Big, Beautiful fight over AI preemption continues...in the sandbox"
+    },
+    {
+     "page": 210,
+     "to": 210,
+     "heading": "Regulatory sandboxes: innovation boost or waiver machine?"
+    },
+    {
+     "page": 211,
+     "to": 211,
+     "heading": "RIP International AI Governance, AI Treaties, and Global AI Safety Alignment"
+    },
+    {
+     "page": 212,
+     "to": 212,
+     "heading": "RIP AI Safety Institute Network"
+    },
+    {
+     "page": 213,
+     "to": 213,
+     "heading": "The “AI-Washing” problem: the year in federal enforcement"
+    },
+    {
+     "page": 214,
+     "to": 214,
+     "heading": "FTC probes AI chatbots’ interactions with children"
+    },
+    {
+     "page": 215,
+     "to": 215,
+     "heading": "The reverse acqui-hire: the Valley’s fast-track exit"
+    },
+    {
+     "page": 216,
+     "to": 216,
+     "heading": "But the FTC may be cracking down as it pursues investigations"
+    },
+    {
+     "page": 217,
+     "to": 217,
+     "heading": "Figma’s IPO: Lina Khan...vindicated?"
+    },
+    {
+     "page": 218,
+     "to": 218,
+     "heading": "Wiz/Alphabet: Big Tech’s Ultimate M&A Test"
+    },
+    {
+     "page": 219,
+     "to": 219,
+     "heading": "Google comes out unscathed in 1 of 2 antitrust cases but search is on the ropes..."
+    },
+    {
+     "page": 220,
+     "to": 220,
+     "heading": "Meanwhile in Europe..."
+    },
+    {
+     "page": 221,
+     "to": 221,
+     "heading": "The GPAI Codes of Practice...and so it begins."
+    },
+    {
+     "page": 222,
+     "to": 222,
+     "heading": "So, who’s afraid of the AI Act? 😓😓"
+    },
+    {
+     "page": 223,
+     "to": 223,
+     "heading": "Is the EU doing enough to catch up in the AI race?"
+    },
+    {
+     "page": 224,
+     "to": 224,
+     "heading": "Cheerio, Bletchley, and ‘ello “growth zones!”: Starmer to “mainline AI into the UK’s veins”"
+    },
+    {
+     "page": 225,
+     "to": 225,
+     "heading": "The CCP’s Action Plan: an AI World Tour"
+    },
+    {
+     "page": 226,
+     "to": 226,
+     "heading": "China’s AI Regulations also begin to take effect"
+    },
+    {
+     "page": 227,
+     "to": 227,
+     "heading": "China aims to achieve tech self-reliance...no matter the ¥¥¥¥"
+    },
+    {
+     "page": 228,
+     "to": 228,
+     "heading": "The Gulf enters the AI power game with a trillion-dollar bets"
+    },
+    {
+     "page": 229,
+     "to": 229,
+     "heading": "While Latin America tries to carve its own path with LatAm-GPT"
+    },
+    {
+     "page": 230,
+     "to": 230,
+     "heading": "US defense sizes up its bet on AI-first systems and opens to up to frontier AI labs"
+    },
+    {
+     "page": 231,
+     "to": 231,
+     "heading": "OpenAI and Anthropic make a push to land grab US Government workflows"
+    },
+    {
+     "page": 232,
+     "to": 232,
+     "heading": "Autonomy takes flight with drone wingmen entering the doctrine"
+    },
+    {
+     "page": 233,
+     "to": 233,
+     "heading": "Europe wakes up to AI warfare and with shaky US security guarantees"
+    },
+    {
+     "page": 234,
+     "to": 234,
+     "heading": "GDPval: a warning shot for the job market"
+    },
+    {
+     "page": 235,
+     "to": 235,
+     "heading": "GDPval: long live the accountants!"
+    },
+    {
+     "page": 236,
+     "to": 236,
+     "heading": "AI squeezes the entry-level job market while experienced workers are safe...for now"
+    },
+    {
+     "page": 237,
+     "to": 237,
+     "heading": "While some argue AI is not shaking up the labor market yet"
+    },
+    {
+     "page": 238,
+     "to": 238,
+     "heading": "AI and jobs: Nobody knows who will lose theirs, but the labs are keeping score"
+    },
+    {
+     "page": 239,
+     "to": 239,
+     "heading": "Governments respond reactively, not proactively"
+    },
+    {
+     "page": 240,
+     "to": 240,
+     "heading": "The global AI talent wars: who’s winning on immigration and retention?"
+    },
+    {
+     "page": 241,
+     "to": 241,
+     "heading": "China could be getting better at retaining talent: the overlooked lesson from DeepSeek"
+    },
+    {
+     "page": 242,
+     "to": 242,
+     "heading": "While Europe tries its best to compete for AI talent..."
+    },
+    {
+     "page": 243,
+     "to": 243,
+     "heading": "Deepfakes and 2024 elections: emerging threat or outreach tool?"
+    },
+    {
+     "page": 244,
+     "to": 244,
+     "heading": "Governments across the world are starting to incorporate GenAI technologies"
+    },
+    {
+     "page": 245,
+     "to": 245,
+     "heading": "GovGPT: politicians awkwardly start using AI"
+    }
+   ],
+   "summary": [
+    "The AI race heats up as the U.S. leans into “America-first AI” with export gyrations while China accelerates self-reliance ambitions and domestic silicon.",
+    "Regulation takes a back seat in the face of turbo-investments: international diplomacy stalls and the AI Act runs into implementation hurdles.",
+    "“AI goes global” became concrete, with petrodollars and national programs funding gigantic data centers and model access as job loss data trickles in."
+   ]
+  },
+  {
+   "name": "Safety",
+   "count": 36,
+   "slides": [
+    {
+     "page": 247,
+     "to": 247,
+     "heading": "AI safety commitments: a changing of the tides?"
+    },
+    {
+     "page": 248,
+     "to": 248,
+     "heading": "AI labs spend more in a day than AI safety science organizations spend in a year"
+    },
+    {
+     "page": 249,
+     "to": 250,
+     "heading": "The State of AI Incidents"
+    },
+    {
+     "page": 251,
+     "to": 251,
+     "heading": "Cyber capabilities (and risks) accelerate"
+    },
+    {
+     "page": 252,
+     "to": 252,
+     "heading": "The rise of “vibe hacking”..."
+    },
+    {
+     "page": 253,
+     "to": 253,
+     "heading": "...as AI labs activate unprecedented safety protections"
+    },
+    {
+     "page": 254,
+     "to": 254,
+     "heading": "Concerning model demos rattle the public..."
+    },
+    {
+     "page": 255,
+     "to": 255,
+     "heading": "...but the field of interpretability sees strong momentum"
+    },
+    {
+     "page": 256,
+     "to": 256,
+     "heading": "Bluffing machines: how hallucinations are made"
+    },
+    {
+     "page": 257,
+     "to": 257,
+     "heading": "Until hallucinations disappear, can we detect them in real time?"
+    },
+    {
+     "page": 258,
+     "to": 258,
+     "heading": "The concerning phenomenon of AI psychosis"
+    },
+    {
+     "page": 259,
+     "to": 259,
+     "heading": "The Model Welfare debate: what’s it about?"
+    },
+    {
+     "page": 260,
+     "to": 260,
+     "heading": "The Model Welfare debate: what does the opposition think?"
+    },
+    {
+     "page": 261,
+     "to": 261,
+     "heading": "Just Say No: Claude earns the right to end dangerous conversations"
+    },
+    {
+     "page": 262,
+     "to": 262,
+     "heading": "Single point of failure: how LLM safety mechanisms can be directly disabled"
+    },
+    {
+     "page": 263,
+     "to": 263,
+     "heading": "AI-shoring alignment: early attempts to scale AI safety demonstrate promise"
+    },
+    {
+     "page": 264,
+     "to": 264,
+     "heading": "Models are capable of faking alignment...😬"
+    },
+    {
+     "page": 265,
+     "to": 265,
+     "heading": "...but many models do not fake alignment at all"
+    },
+    {
+     "page": 266,
+     "to": 266,
+     "heading": "Despite breakthroughs, there is still no fool-proof mitigation for scheming"
+    },
+    {
+     "page": 267,
+     "to": 267,
+     "heading": "Unexpected generalization: narrow fine-tuning can unlock a “cartoon villain” persona"
+    },
+    {
+     "page": 268,
+     "to": 268,
+     "heading": "...but this could actually bode well for alignment science"
+    },
+    {
+     "page": 269,
+     "to": 269,
+     "heading": "LLMs can read between the lines"
+    },
+    {
+     "page": 270,
+     "to": 270,
+     "heading": "Could training data create self-fulfilling misalignment?"
+    },
+    {
+     "page": 271,
+     "to": 271,
+     "heading": "Subliminal learning: LLMs pass on traits via hidden signals in data"
+    },
+    {
+     "page": 272,
+     "to": 272,
+     "heading": "Early applications of attribution graphs reveal internal mechanisms"
+    },
+    {
+     "page": 273,
+     "to": 273,
+     "heading": "Personality engineering with persona vectors"
+    },
+    {
+     "page": 274,
+     "to": 274,
+     "heading": "From filters to fortresses: prompt injection defense gets architectural"
+    },
+    {
+     "page": 275,
+     "to": 275,
+     "heading": "Gradual disempowerment and the “intelligence curse”"
+    },
+    {
+     "page": 276,
+     "to": 276,
+     "heading": "Mitigations for open-weight models: useful friction, not a solution"
+    },
+    {
+     "page": 277,
+     "to": 277,
+     "heading": "Paths forward: 1) Deterrence and non-proliferation, just lock it down"
+    },
+    {
+     "page": 278,
+     "to": 278,
+     "heading": "Paths forward: 2) Adaptation buffers, building resilience over restriction"
+    },
+    {
+     "page": 279,
+     "to": 279,
+     "heading": "Paths forward: 3) Implement science-first policy"
+    },
+    {
+     "page": 280,
+     "to": 280,
+     "heading": "OpenAI and Anthropic test each other’s models on safety evals for the first time"
+    },
+    {
+     "page": 281,
+     "to": 281,
+     "heading": "China turns up the heat on AI Safety"
+    },
+    {
+     "page": 282,
+     "to": 282,
+     "heading": "...yet China’s safety practices have not fully converged with the West"
+    }
+   ],
+   "summary": [
+    "AI labs activated unprecedented protections for bio and scheming risks, others missed self-imposed deadlines, or quietly abandoned testing protocols.",
+    "External safety organizations operate on annual budgets smaller than what leading labs collectively spend in a single day.",
+    "Cyber capabilities doubled every 5 months outpacing defensive measures. Criminals orchestrated ransomware using AI agents infiltrate F500 companies."
+   ]
+  },
+  {
+   "name": "Survey",
+   "count": 20,
+   "slides": [
+    {
+     "page": 284,
+     "to": 284,
+     "heading": "Our survey of 1,183 participants reveals significant AI usage and productivity gains"
+    },
+    {
+     "page": 285,
+     "to": 285,
+     "heading": ">95% use AI at work and in their personal lives, and 76% pay out of their own pockets"
+    },
+    {
+     "page": 286,
+     "to": 286,
+     "heading": "92% of respondents report increased productivity gains from gen AI services"
+    },
+    {
+     "page": 287,
+     "to": 287,
+     "heading": "Users look to AI for productivity, coding, and research...often replacing traditional search"
+    },
+    {
+     "page": 288,
+     "to": 288,
+     "heading": "What was the most surprising moment you had in the last year with AI?"
+    },
+    {
+     "page": 289,
+     "to": 289,
+     "heading": "Hot or not? Which AI tools have you started vs. and stopped using this year?"
+    },
+    {
+     "page": 290,
+     "to": 290,
+     "heading": "AI services are largely run directly from OpenAI and Anthropic or hyperscalers"
+    },
+    {
+     "page": 291,
+     "to": 291,
+     "heading": "Users sort of care for the location of their AI datacenters, but won’t switch because of it"
+    },
+    {
+     "page": 292,
+     "to": 292,
+     "heading": ">70% report their organization’s budget for gen AI to have grown in the last year"
+    },
+    {
+     "page": 293,
+     "to": 293,
+     "heading": "The AI regulatory landscape has not significantly impacted AI strategies...so far"
+    },
+    {
+     "page": 294,
+     "to": 294,
+     "heading": "The most frequently used gen AI use cases within organizations"
+    },
+    {
+     "page": 295,
+     "to": 295,
+     "heading": "How different roles use gen AI in their workflows"
+    },
+    {
+     "page": 296,
+     "to": 296,
+     "heading": "ChatGPT, Claude, Gemini/Google and Perplexity are used most regularly"
+    },
+    {
+     "page": 297,
+     "to": 297,
+     "heading": "Developers love Cursor, Claude Code and GitHub Copilot"
+    },
+    {
+     "page": 298,
+     "to": 298,
+     "heading": "Outside of developer tools, which AI services are most popular?"
+    },
+    {
+     "page": 299,
+     "to": 299,
+     "heading": "AI is mainly procured through APIs, followed by fine-tuning and building from scratch"
+    },
+    {
+     "page": 300,
+     "to": 300,
+     "heading": "Whether AI runs on public/private/on-prem, at the end of the day, it still uses a GPU"
+    },
+    {
+     "page": 301,
+     "to": 301,
+     "heading": "What emerging trends in gen AI are you most excited about?"
+    },
+    {
+     "page": 302,
+     "to": 302,
+     "heading": "How 1.2k practitioners rated their top AI labs"
+    },
+    {
+     "page": 303,
+     "to": 303,
+     "heading": "STATE OF AI SURVEY."
+    }
+   ],
+   "summary": []
+  }
+ ]
+}

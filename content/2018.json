@@ -1,0 +1,1185 @@
+{
+ "year": 2018,
+ "title": "Who Gets to Decide?",
+ "standfirst": "A test car killed a woman in Arizona, thousands of Google staff told their employer to stay out of war, and Europe strengthened people’s rights against decisions made by machines. While they argued over who should control AI, researchers were teaching computers language from plain, unlabeled text.",
+ "report": {
+  "issued": "2018-06-29",
+  "authors": "Nathan Benaich and Ian Hogarth",
+  "pages": 156,
+  "pdf": "https://www.stateof.ai/State-of-AI-Report-2018.pdf",
+  "summaryPage": null
+ },
+ "sections": [
+  {
+   "heading": "5.6 seconds in Tempe",
+   "paragraphs": [
+    "At 9:58 p.m. on 18 March 2018, an Uber test car driving itself struck and killed Elaine Herzberg, who was pushing a bicycle across a road in Tempe, Arizona.[1][2] The car’s sensors had picked up a figure 5.6 seconds earlier.[1] At the car’s 45 miles an hour, that is more than 100 meters, about the length of a football field.[1] The software never recognized a pedestrian or worked out where the figure was heading.[1]",
+    "By design, the car would not brake hard on its own to soften a crash. That was left to the person in the driver’s seat, who was looking down, and whose phone was streaming a television show.[1] Federal investigators later put the crash down to the distracted operator, and also faulted Uber’s “inadequate safety culture” and Arizona’s oversight of testing.[1]",
+    "Governor Doug Ducey had courted Uber’s cars in 2016, before the state had rules for them. Asked then whether the governor should be held personally responsible if someone was injured or killed, Ducey sidestepped the question and replied: “These cars are going to be insured.”[2] Eight days after the crash, Ducey suspended Uber’s testing.[2] A company and a governor had settled how the technology would meet the public. For the rest of 2018, employees, lawmakers and campaigners asked for a say."
+   ]
+  },
+  {
+   "heading": "Google’s staff object",
+   "paragraphs": [
+    "“We believe that Google should not be in the business of war,” began a staff letter to Google’s chief executive, Sundar Pichai, that became public on 4 April. Google was working on Project Maven, a Pentagon program that used AI to spot vehicles and other objects in drone video.[3] About 3,100 people had signed, roughly one in 28 of the staff.[4]",
+    "Google said its part was “non-offensive” and only flagged images for humans to review.[4] The signers feared that, once delivered, the tool “could easily be used” to help launch weapons or fly drones.[3] Signatures passed 4,000, and about a dozen engineers resigned.[5]",
+    "On 7 June Pichai published AI principles ruling out weapons, and surveillance that broke “internationally accepted norms,” while keeping other military work open.[6] The Maven contract would be finished and not followed by another.[7] In October Google also skipped a Pentagon cloud contract worth up to $10 billion, citing the principles and some missing certifications.[8] Amazon’s Jeff Bezos took the other side: if big tech firms turned their backs on the Defense Department, “this country is going to be in trouble.”[9]",
+    "Some staff already had doubts. In August about 1,400 signed a second letter, about a secret, censored search app for China. “Ethical Principles on paper are not enough,” it said.[5]"
+   ]
+  },
+  {
+   "heading": "Europe has a law ready",
+   "paragraphs": [
+    "The same 4 April, Facebook said that data on up to 87 million people might have been improperly shared with Cambridge Analytica, a political consultancy. The firm said 30 million.[10] Seven weeks later, the European Union’s General Data Protection Regulation began to apply.[11]",
+    "One clause spoke directly to AI. Article 22 restated, in a law that applied directly across the bloc, a right first set out in 1995: not to be subject to a decision made solely by a machine if it seriously affected them, such as an automatic refusal of credit. Exceptions existed, most with a right to have a human step in.[12]",
+    "On 8 May Google played recordings of Duplex, software that phoned real businesses to make bookings and dropped in “hmm” and “uh” to sound natural.[13] One critic called the demo “horrifying.” Two days later Google promised “disclosure built-in.”[14] In September California passed a law, effective from July 2019, against using an online bot that hides what it is in order to sell something or sway a vote.[15]"
+   ]
+  },
+  {
+   "heading": "One machine, one job",
+   "paragraphs": [
+    "Most of 2018’s AI could do one job, and had learned it from examples that people had labeled.[26] The recipe had proved itself on photographs. In 2012 a University of Toronto program, now known as AlexNet, studied 1.2 million labeled pictures and learned to name what was in them. The right answer was missing from its five best guesses 15.3% of the time, against 26.2% for the next best entry in the contest.[37] Its makers expected better results simply from faster chips and more pictures.[37]",
+    "Others gave the recipe new subjects. In 2014 Facebook trained a system on about four million labeled faces. Asked whether two photos showed the same person, it was right 97.35% of the time, close to the human score on the same test.[38] In April 2018 American regulators cleared the first device to give a screening decision without a doctor also reading the image. It looked at the back of the eye for damage caused by diabetes, and for nothing else.[40]",
+    "Such systems struggled with whatever their makers had left out. Uber’s test car kept changing its mind about Elaine Herzberg, from vehicle to unknown object to bicycle, and each change wiped its record of how she had been moving. Its design did not allow for people crossing away from a crosswalk.[1]"
+   ]
+  },
+  {
+   "heading": "Faces and chips",
+   "paragraphs": [
+    "A 2017 government plan aimed to make China the world’s main center of AI innovation by 2030.[16] In April 2018 SenseTime, a facial recognition company, raised $600 million in a round led by Alibaba. Sources told Reuters it was now valued at about $4.5 billion.[17]",
+    "The technology on the street was patchier than the money suggested. In Xiangyang, police showed jaywalkers’ faces on a big screen, but people still checked the matches and the display ran five or six days late.[18] Jaywalking fell anyway. “The whole point is that people don’t know if they’re being monitored,” one researcher said.[18] In the west, software seen by The New York Times tracked members of the Uighur minority and mapped their relationships.[18]",
+    "China’s weak point was chips. In April Washington banned American firms from supplying ZTE, a telecoms giant that had illegally shipped goods to Iran. By 9 May its main operations had stopped.[19] Later that month Xi Jinping told China’s top scientists to break the country’s technology bottlenecks “as soon as we can.”[20] The ban was lifted in July, after a $1 billion penalty.[21]",
+    "Faces exposed the same weakness. In February Joy Buolamwini and Timnit Gebru published a test of software from Microsoft, IBM and the Chinese service Face++ that guessed whether a face was a man’s or a woman’s. At worst it was wrong for 0.8% of lighter-skinned men and 34.7% of darker-skinned women.[41] Microsoft added more varied faces to its training pictures, and in June reported cutting its errors on darker skin by up to 20 times.[42]",
+    "In July the American Civil Liberties Union ran photos of Congress through Amazon’s recognition service, which wrongly matched 28 members to arrest photos. The test cost $12.33.[22] Amazon said the group had used the default setting, which was “far too low” for police work.[23] Microsoft, which sold similar software, asked to be regulated: better that, it wrote, than “to ask unelected companies to regulate such a government.”[24]"
+   ]
+  },
+  {
+   "heading": "The cars kept coming",
+   "paragraphs": [
+    "The driverless car had started as a race in the desert. In 2004 DARPA, the Pentagon’s research agency, offered $1 million to any team whose vehicle could drive itself across 142 miles of the Mojave. The best managed 7.5. In 2005 five vehicles finished a 132-mile course, Stanford’s first.[43] Google began its own project in 2009 and turned it into a company, Waymo, in 2016.[44]",
+    "By 2018 two approaches were on the road. Waymo wanted nobody at the wheel. Nine days after the Tempe crash it announced plans for up to 20,000 electric Jaguars,[45] and in October it won California’s first permit to test on public roads without a driver.[46] Tesla sold driver assistance to ordinary owners, who remained responsible for the car.[47] On 23 March, five days after Tempe, a Tesla on Autopilot steered out of its lane in Mountain View, California, and hit a barrier. Its driver died. Investigators later blamed the system’s limits and a driver who relied on it too much and was probably distracted by a phone game. They also called Tesla’s checks on drivers’ attention ineffective.[48]",
+    "Neither death stopped the money. In May SoftBank’s Vision Fund promised $2.25 billion to Cruise, General Motors’ driverless unit, with more than half due only when the cars were ready for commercial use.[49] In October Honda committed $2.75 billion, most of it spread over 12 years.[50] On 20 December Uber’s own cars returned to public roads, on a one-mile loop in Pittsburgh, at no more than 25 miles an hour and with two staff in each.[52]"
+   ]
+  },
+  {
+   "heading": "What the report could not see",
+   "paragraphs": [
+    "The first State of AI Report came out on 29 June, 156 slides by investors Nathan Benaich and Ian Hogarth. It called the reuse of learning from one task on another “a key step towards generalising AI”. Its example was Google’s Inception v3, a network that had learned everyday objects from about 1.28 million ImageNet photos and was then retrained to detect skin cancer.[25][39] Eighteen days earlier, OpenAI had done the same with words.[26] Our search of the slides found no mention of it.",
+    "OpenAI was building on Google’s work. In June 2017 a team at Google had posted a paper called “Attention Is All You Need.”[53] It introduced the transformer, a design that weighs every word in a sentence against all the others together, where the usual programs worked through them in order.[54] That suited chips that do many sums at once: 3.5 days on eight of them set a record for a single program translating English into French.[53] A year later the transformer sat inside both OpenAI’s program and Google’s next one, BERT.[26][27] Our search of the report’s slides found no mention of the transformer either, though a picture could have been missed.",
+    "OpenAI’s program first read a few thousand books, learning to predict the next word. Then it was tuned on small sets of examples for particular jobs, such as answering questions.[26] The first stage took eight graphics chips a month, and because no human had to label anything, it could grow with the supply of text.[26] One core model, lightly adjusted for each job, beat the previous best on 12 of the 15 results OpenAI listed.[26] In the autumn Google released BERT, which learned by filling in blanked-out words using the text on both sides. Google gave it away; adapting it to a new task took about 30 minutes on a rented cloud chip.[27]",
+    "The report did catch the appetite for computing power: the largest training runs had grown 300,000-fold since 2012, by OpenAI’s estimate.[28][29] NVIDIA sold chips for this work, and at least $289 million worth, in the three months to late April, to people mining cryptocurrency.[30] That trade collapsed and unsold cards piled up.[31] On 16 November NVIDIA’s shares fell 18.8%,[32] a day after it reported record data center sales of $792 million, up 58%.[31]",
+    "In December DeepMind won a contest to predict the shapes of proteins at its first attempt. On the 43 hardest it made the best prediction 25 times and the runner-up three, though many results were closer than that sounds.[33]",
+    "The contest had run every two years since 1994.[51] DeepMind’s entry, AlphaFold, was one more machine with one job. It learned to predict how far apart a protein’s building blocks would sit, then searched for a shape that fitted.[51]"
+   ]
+  },
+  {
+   "heading": "Google’s to change",
+   "paragraphs": [
+    "On 5 December Waymo opened a self-driving taxi service around Phoenix, Tempe included, to invited riders, with trained drivers aboard to supervise.[34] On 18 December 52 experts appointed by the European Commission published draft ethics guidelines for AI and asked for comments.[35]",
+    "Google’s principles remained Google’s to change. In February 2025 the company removed the pledge on weapons and surveillance.[36]"
+   ]
+  }
+ ],
+ "dates": [
+  {
+   "date": "2018-02-23",
+   "text": "Gender Shades study presented: face software errs most on darker-skinned women",
+   "ref": 41
+  },
+  {
+   "date": "2018-03-18",
+   "text": "Uber self-driving test car kills a pedestrian in Tempe, Arizona",
+   "ref": 1
+  },
+  {
+   "date": "2018-03-23",
+   "text": "Tesla on Autopilot hits a barrier in Mountain View; its driver dies",
+   "ref": 48
+  },
+  {
+   "date": "2018-03-27",
+   "text": "Waymo announces up to 20,000 self-driving Jaguars",
+   "ref": 45
+  },
+  {
+   "date": "2018-04-04",
+   "text": "Google staff letter against Project Maven becomes public",
+   "ref": 3
+  },
+  {
+   "date": "2018-04-09",
+   "text": "SenseTime announces $600 million round led by Alibaba",
+   "ref": 17
+  },
+  {
+   "date": "2018-04-11",
+   "text": "US clears first AI device to screen patients without a doctor’s reading",
+   "ref": 40
+  },
+  {
+   "date": "2018-05-08",
+   "text": "Google unveils Duplex, which phones businesses in a human-sounding voice",
+   "ref": 13
+  },
+  {
+   "date": "2018-05-09",
+   "text": "ZTE says main operations have ceased under US supply ban",
+   "ref": 19
+  },
+  {
+   "date": "2018-05-25",
+   "text": "Europe’s data protection law, the GDPR, begins to apply",
+   "ref": 11
+  },
+  {
+   "date": "2018-05-31",
+   "text": "SoftBank’s Vision Fund promises $2.25 billion to GM’s Cruise",
+   "ref": 49
+  },
+  {
+   "date": "2018-06-07",
+   "text": "Google publishes AI principles, ruling out weapons",
+   "ref": 6
+  },
+  {
+   "date": "2018-06-11",
+   "text": "OpenAI publishes its first generative pre-trained language model",
+   "ref": 26
+  },
+  {
+   "date": "2018-06-26",
+   "text": "Microsoft reports far fewer face software errors on darker skin",
+   "ref": 42
+  },
+  {
+   "date": "2018-06-29",
+   "text": "First State of AI Report published, 156 slides",
+   "ref": 25
+  },
+  {
+   "date": "2018-07-26",
+   "text": "ACLU says Amazon’s face software misidentified 28 members of Congress",
+   "ref": 22
+  },
+  {
+   "date": "2018-10-08",
+   "text": "Google drops out of $10 billion Pentagon cloud contest",
+   "ref": 8
+  },
+  {
+   "date": "2018-10-30",
+   "text": "Waymo wins California’s first permit to test without a driver",
+   "ref": 46
+  },
+  {
+   "date": "2018-11-02",
+   "text": "Google announces open-source release of BERT",
+   "ref": 27
+  },
+  {
+   "date": "2018-12-02",
+   "text": "DeepMind’s AlphaFold wins protein structure contest",
+   "ref": 33
+  },
+  {
+   "date": "2018-12-05",
+   "text": "Waymo One opens around Phoenix with trained drivers aboard",
+   "ref": 34
+  },
+  {
+   "date": "2018-12-20",
+   "text": "Uber’s self-driving cars return to public roads in Pittsburgh",
+   "ref": 52
+  }
+ ],
+ "numbers": [
+  {
+   "value": "5.6 seconds",
+   "what": "between the Uber car first detecting the pedestrian and impact: over 100 meters at 45 mph",
+   "ref": 1
+  },
+  {
+   "value": "3,100",
+   "what": "Google staff who had signed the Maven letter when it became public, of more than 88,000",
+   "ref": 4
+  },
+  {
+   "value": "$600 million",
+   "what": "raised by SenseTime in April, at a reported value of about $4.5 billion",
+   "ref": 17
+  },
+  {
+   "value": "8 chips, 1 month",
+   "what": "needed to pre-train OpenAI’s first GPT language model",
+   "ref": 26
+  },
+  {
+   "value": "18.8%",
+   "what": "fall in NVIDIA’s shares on 16 November, after the crypto slump",
+   "ref": 32
+  },
+  {
+   "value": "25 of 43",
+   "what": "hardest protein tests on which AlphaFold made the best prediction; the runner-up won three",
+   "ref": 33
+  },
+  {
+   "value": "34.7% against 0.8%",
+   "what": "worst error rates in telling a face’s gender: darker-skinned women and lighter-skinned men",
+   "ref": 41
+  },
+  {
+   "value": "12 of 15",
+   "what": "language results on which OpenAI’s one core model beat the previous best",
+   "ref": 26
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "title": "Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona, March 18, 2018 (HAR-19/03)",
+   "publisher": "US National Transportation Safety Board",
+   "date": "2019-11-19",
+   "locator": "Executive Summary (Crash Summary and Probable Cause); section 1.1 Crash Events",
+   "url": "https://www.ntsb.gov/investigations/accidentreports/reports/har1903.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 2,
+   "title": "Gov. Doug Ducey suspends Uber testing of driverless vehicles in Arizona after fatal crash",
+   "publisher": "Arizona Daily Star / Capitol Media Services",
+   "date": "2018-03-26",
+   "locator": "paragraphs 7-12 (2015-16 welcome and the insurance reply); paragraph 15 (victim named)",
+   "url": "https://tucson.com/news/local/article_e66b8f7a-7ec6-5669-ac21-20d9ce624a97.html",
+   "tier": "press"
+  },
+  {
+   "n": 3,
+   "title": "Letter to Google C.E.O. (staff letter to Sundar Pichai)",
+   "publisher": "Google employees, published by The New York Times",
+   "date": "2018-04-04",
+   "locator": "page 1, paragraphs 1-3 and the numbered requests",
+   "url": "https://static01.nyt.com/files/2018/technology/googleletter.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 4,
+   "title": "Google should not be in business of war, say employees",
+   "publisher": "BBC News",
+   "date": "2018-04-05",
+   "locator": "sections “No military projects” and “Non-offensive purposes”",
+   "url": "https://www.bbc.com/news/business-43656378",
+   "tier": "press"
+  },
+  {
+   "n": 5,
+   "title": "Google Employees Are Organizing To Protest The Company’s Secret, Censored Search Engine For China",
+   "publisher": "BuzzFeed News",
+   "date": "2018-08-16",
+   "locator": "paragraphs 5-7 (Maven petition, resignations, Dragonfly letter)",
+   "url": "https://www.buzzfeednews.com/article/carolineodonovan/google-dragonfly-maven-employee-protest-demands",
+   "tier": "press"
+  },
+  {
+   "n": 6,
+   "title": "AI at Google: our principles",
+   "publisher": "Google, Sundar Pichai",
+   "date": "2018-06-07",
+   "locator": "section “AI applications we will not pursue”, items 2-3 and closing paragraph",
+   "url": "https://blog.google/innovation-and-ai/products/ai-principles/",
+   "tier": "primary"
+  },
+  {
+   "n": 7,
+   "title": "Incorporating Google’s AI Principles into Google Cloud",
+   "publisher": "Google Cloud, Diane Greene",
+   "date": "2018-06-07",
+   "locator": "paragraph 5",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/incorporating-googles-ai-principles-google-cloud/",
+   "tier": "primary"
+  },
+  {
+   "n": 8,
+   "title": "Google will not bid for the Pentagon’s $10B cloud computing contract, citing its “AI Principles”",
+   "publisher": "TechCrunch",
+   "date": "2018-10-08",
+   "locator": "paragraphs 1-2 and full Google statement at end",
+   "url": "https://techcrunch.com/2018/10/08/google-will-not-bid-for-the-pentagons-10b-cloud-computing-contract-citing-its-ai-principles/",
+   "tier": "press"
+  },
+  {
+   "n": 9,
+   "title": "Jeff Bezos is just fine taking the Pentagon’s $10B JEDI cloud contract",
+   "publisher": "TechCrunch",
+   "date": "2018-10-15",
+   "locator": "paragraph 5 (quote at the Wired25 conference)",
+   "url": "https://techcrunch.com/2018/10/15/jeff-bezos-is-just-fine-taking-the-pentagons-10b-jedi-cloud-contract/",
+   "tier": "press"
+  },
+  {
+   "n": 10,
+   "title": "Facebook scandal affected more users than thought: up to 87M",
+   "publisher": "Associated Press",
+   "date": "2018-04-04",
+   "locator": "opening paragraphs and Cambridge Analytica statement",
+   "url": "https://apnews.com/article/e0e0df2083fe40c0b0ad10ff1946f041",
+   "tier": "press"
+  },
+  {
+   "n": 11,
+   "title": "GDPR, Article 99: Entry into force and application",
+   "publisher": "European Union (text at gdpr-info.eu)",
+   "date": "2016-04-27",
+   "locator": "Article 99(1)-(2)",
+   "url": "https://gdpr-info.eu/art-99-gdpr/",
+   "tier": "primary"
+  },
+  {
+   "n": 12,
+   "title": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+   "publisher": "Official Journal of the European Union, EUR-Lex",
+   "date": "2016-04-27",
+   "locator": "Article 22(1)-(3); recital 71 for the credit and recruitment examples",
+   "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+   "tier": "primary"
+  },
+  {
+   "n": 13,
+   "title": "Google Duplex: An AI System for Accomplishing Real-World Tasks Over the Phone",
+   "publisher": "Google AI Blog",
+   "date": "2018-05-08",
+   "locator": "introduction (after audio examples) and section “Sounding Natural”",
+   "url": "https://research.google/blog/google-duplex-an-ai-system-for-accomplishing-real-world-tasks-over-the-phone/",
+   "tier": "primary"
+  },
+  {
+   "n": 14,
+   "title": "Google now says controversial AI voice calling system will identify itself to humans",
+   "publisher": "The Verge",
+   "date": "2018-05-10",
+   "locator": "paragraphs 1-4",
+   "url": "https://www.theverge.com/2018/5/10/17342414/google-duplex-ai-assistant-voice-calling-identify-itself-update",
+   "tier": "press"
+  },
+  {
+   "n": 15,
+   "title": "Senate Bill No. 1001, Chapter 892: Bots: disclosure",
+   "publisher": "California Legislature",
+   "date": "2018-09-28",
+   "locator": "sections 17940(a), 17941(a) and 17943",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB1001",
+   "tier": "primary"
+  },
+  {
+   "n": 16,
+   "title": "Full Translation: China’s “New Generation Artificial Intelligence Development Plan” (2017)",
+   "publisher": "New America, DigiChina",
+   "date": "2017-08-01",
+   "locator": "Part II, (3) Strategic Objectives, third step (2030)",
+   "url": "https://www.newamerica.org/cybersecurity-initiative/digichina/blog/full-translation-chinas-new-generation-artificial-intelligence-development-plan-2017/",
+   "tier": "primary"
+  },
+  {
+   "n": 17,
+   "title": "China’s SenseTime valued at $4.5 billion after Alibaba-led funding: sources",
+   "publisher": "Reuters",
+   "date": "2018-04-09",
+   "locator": "paragraphs 1-4",
+   "url": "https://www.reuters.com/article/us-sensetime-funding/chinas-sensetime-valued-at-45-billion-after-alibaba-led-funding-sources-idUSKBN1HG0CI/",
+   "tier": "press"
+  },
+  {
+   "n": 18,
+   "title": "Inside China’s dystopian dreams: AI, shame and lots of cameras",
+   "publisher": "The New York Times, republished by The Seattle Times",
+   "date": "2018-07-11",
+   "locator": "passages on Xiangyang, the Uighur minority, and closing Chorzempa quotes",
+   "url": "https://www.seattletimes.com/business/inside-chinas-dystopian-dreams-ai-shame-and-lots-of-cameras/",
+   "tier": "press"
+  },
+  {
+   "n": 19,
+   "title": "China’s ZTE says main business operations cease due to U.S. ban",
+   "publisher": "Reuters",
+   "date": "2018-05-09",
+   "locator": "paragraphs 1-3",
+   "url": "https://www.reuters.com/article/technology/chinas-zte-says-main-business-operations-cease-due-to-us-ban-idUSKBN1IA1WF/",
+   "tier": "press"
+  },
+  {
+   "n": 20,
+   "title": "Xi Jinping urges China to go all in on scientific self-reliance after ZTE case exposes hi-tech gaps",
+   "publisher": "South China Morning Post",
+   "date": "2018-05-28",
+   "locator": "paragraphs 1-3 and 7-10",
+   "url": "https://www.scmp.com/news/china/economy/article/2148189/xi-jinping-urges-china-go-all-scientific-self-reliance-after-zte",
+   "tier": "press"
+  },
+  {
+   "n": 21,
+   "title": "U.S. lifts ban on suppliers selling to China’s ZTE",
+   "publisher": "Reuters",
+   "date": "2018-07-13",
+   "locator": "paragraphs 1-2",
+   "url": "https://www.reuters.com/article/technology/us-lifts-ban-on-suppliers-selling-to-chinas-zte-idUSKBN1K32CL/",
+   "tier": "press"
+  },
+  {
+   "n": 22,
+   "title": "Amazon’s Face Recognition Falsely Matched 28 Members of Congress With Mugshots",
+   "publisher": "American Civil Liberties Union",
+   "date": "2018-07-26",
+   "locator": "paragraphs 1-6",
+   "url": "https://www.aclu.org/news/privacy-technology/amazons-face-recognition-falsely-matched-28",
+   "tier": "primary"
+  },
+  {
+   "n": 23,
+   "title": "Thoughts On Machine Learning Accuracy",
+   "publisher": "Amazon Web Services, Matt Wood",
+   "date": "2018-07-27",
+   "locator": "numbered point 1",
+   "url": "https://aws.amazon.com/blogs/aws/thoughts-on-machine-learning-accuracy/",
+   "tier": "primary"
+  },
+  {
+   "n": 24,
+   "title": "Facial recognition technology: The need for public regulation and corporate responsibility",
+   "publisher": "Microsoft",
+   "date": "2018-07-13",
+   "locator": "section “The need for government regulation”, paragraph 2",
+   "url": "https://blogs.microsoft.com/on-the-issues/2018/07/13/facial-recognition-technology-the-need-for-public-regulation-and-corporate-responsibility/",
+   "tier": "primary"
+  },
+  {
+   "n": 25,
+   "title": "State of AI Report 2018, slide “Transfer Learning”",
+   "publisher": "Nathan Benaich and Ian Hogarth",
+   "date": "2018-06-29",
+   "locator": "PDF page 8",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2018.pdf#page=8",
+   "tier": "slide"
+  },
+  {
+   "n": 26,
+   "title": "Improving language understanding with unsupervised learning",
+   "publisher": "OpenAI",
+   "date": "2018-06-11",
+   "locator": "paragraph after the results table; sections “Drawbacks” and “Future”",
+   "url": "https://openai.com/index/language-unsupervised/",
+   "tier": "primary"
+  },
+  {
+   "n": 27,
+   "title": "Open Sourcing BERT: State-of-the-Art Pre-training for Natural Language Processing",
+   "publisher": "Google AI Blog",
+   "date": "2018-11-02",
+   "locator": "paragraphs 1-2 and section “The Strength of Bidirectionality”",
+   "url": "https://research.google/blog/open-sourcing-bert-state-of-the-art-pre-training-for-natural-language-processing/",
+   "tier": "primary"
+  },
+  {
+   "n": 28,
+   "title": "State of AI Report 2018, slide “AI hardware rate limits progress in today’s deep learning era”",
+   "publisher": "Nathan Benaich and Ian Hogarth",
+   "date": "2018-06-29",
+   "locator": "PDF page 14",
+   "url": "https://www.stateof.ai/State-of-AI-Report-2018.pdf#page=14",
+   "tier": "slide"
+  },
+  {
+   "n": 29,
+   "title": "AI and compute",
+   "publisher": "OpenAI",
+   "date": "2018-05-16",
+   "locator": "paragraph 1",
+   "url": "https://openai.com/index/ai-and-compute/",
+   "tier": "primary"
+  },
+  {
+   "n": 30,
+   "title": "NVIDIA Form 10-Q for the quarter ended April 29, 2018",
+   "publisher": "NVIDIA / US Securities and Exchange Commission",
+   "date": "2018-05-22",
+   "locator": "Management’s Discussion, “First Quarter of Fiscal Year 2019 Summary”",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 31,
+   "title": "NVIDIA CFO Commentary, third quarter fiscal 2019",
+   "publisher": "NVIDIA / US Securities and Exchange Commission",
+   "date": "2018-11-15",
+   "locator": "sections “Revenue” and “Gross Margin”",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000148/q3fy19cfocommentary.htm",
+   "tier": "primary"
+  },
+  {
+   "n": 32,
+   "title": "NVIDIA CEO and CFO Talk Gaming’s Cryptocurrency Hangover and More on Q3 Earnings Call",
+   "publisher": "The Motley Fool",
+   "date": "2018-11-18",
+   "locator": "paragraphs 2-3",
+   "url": "https://www.fool.com/investing/2018/11/18/nvidia-ceo-and-cfo-talk-gamings-cryptocurrency-han.aspx",
+   "tier": "press"
+  },
+  {
+   "n": 33,
+   "title": "Google’s DeepMind aces protein folding",
+   "publisher": "Science",
+   "date": "2018-12-06",
+   "locator": "paragraphs 1-4",
+   "url": "https://www.science.org/content/article/google-s-deepmind-aces-protein-folding",
+   "tier": "press"
+  },
+  {
+   "n": 34,
+   "title": "Riding with Waymo One today",
+   "publisher": "Waymo",
+   "date": "2018-12-05",
+   "locator": "paragraphs 1-4",
+   "url": "https://waymo.com/blog/2018/12/riding-with-waymo-one-today/",
+   "tier": "primary"
+  },
+  {
+   "n": 35,
+   "title": "Have your say: European expert group seeks feedback on draft ethics guidelines for trustworthy artificial intelligence",
+   "publisher": "European Commission",
+   "date": "2018-12-18",
+   "locator": "paragraph 2 and the update note",
+   "url": "https://digital-strategy.ec.europa.eu/pt/node/2244",
+   "tier": "primary"
+  },
+  {
+   "n": 36,
+   "title": "Google removes pledge to not use AI for weapons, surveillance",
+   "publisher": "CNBC",
+   "date": "2025-02-04",
+   "locator": "key points and paragraphs 1-3",
+   "url": "https://www.cnbc.com/2025/02/04/google-removes-pledge-to-not-use-ai-for-weapons-surveillance.html",
+   "tier": "press"
+  },
+  {
+   "n": 37,
+   "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+   "publisher": "Krizhevsky, Sutskever and Hinton, NeurIPS proceedings",
+   "date": "2012-12-03",
+   "locator": "Abstract; section 1, last paragraph; section 2; Table 2",
+   "url": "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 38,
+   "title": "DeepFace: Closing the Gap to Human-Level Performance in Face Verification",
+   "publisher": "Facebook AI Research and Tel Aviv University, CVPR 2014",
+   "date": "2014-06-24",
+   "locator": "Abstract; Table 3 (human score 97.53%)",
+   "url": "https://openaccess.thecvf.com/content_cvpr_2014/papers/Taigman_DeepFace_Closing_the_2014_CVPR_paper.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 39,
+   "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+   "publisher": "Esteva and colleagues, Nature (open copy at PubMed Central)",
+   "date": "2017-01-25",
+   "locator": "paragraph introducing Figure 1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8382232/",
+   "tier": "primary"
+  },
+  {
+   "n": 40,
+   "title": "FDA permits marketing of artificial intelligence-based device to detect certain diabetes-related eye problems",
+   "publisher": "US Food and Drug Administration, via PR Newswire",
+   "date": "2018-04-11",
+   "locator": "paragraphs 1 and 5; limits in paragraph 7",
+   "url": "https://www.prnewswire.com/news-releases/fda-permits-marketing-of-artificial-intelligence-based-device-to-detect-certain-diabetes-related-eye-problems-300628218.html",
+   "tier": "primary"
+  },
+  {
+   "n": 41,
+   "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+   "publisher": "Joy Buolamwini and Timnit Gebru, Proceedings of Machine Learning Research 81",
+   "date": "2018-02-23",
+   "locator": "Abstract; section 4.1; Table 4",
+   "url": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 42,
+   "title": "Microsoft improves facial recognition technology to perform well across all skin tones, genders",
+   "publisher": "Microsoft",
+   "date": "2018-06-26",
+   "locator": "paragraphs 3 and 6",
+   "url": "https://blogs.microsoft.com/ai/gender-skin-tone-facial-recognition-improvement/",
+   "tier": "primary"
+  },
+  {
+   "n": 43,
+   "title": "The DARPA Grand Challenge: 10 Years Later",
+   "publisher": "DARPA",
+   "date": "2014-03-13",
+   "locator": "paragraphs 1, 3 and 5",
+   "url": "https://www.darpa.mil/news/2014/grand-challenge-ten-years-later",
+   "tier": "primary"
+  },
+  {
+   "n": 44,
+   "title": "About Waymo: Waymo History",
+   "publisher": "Waymo",
+   "date": "",
+   "locator": "section “Waymo History”, entries for 2009 and 2016",
+   "url": "https://waymo.com/about/",
+   "tier": "primary"
+  },
+  {
+   "n": 45,
+   "title": "Meet our newest self-driving vehicle: the all-electric Jaguar I-PACE",
+   "publisher": "Waymo",
+   "date": "2018-03-27",
+   "locator": "paragraph 4",
+   "url": "https://waymo.com/blog/2018/03/meet-our-newest-self-driving-vehicle/",
+   "tier": "primary"
+  },
+  {
+   "n": 46,
+   "title": "A Green Light for Waymo’s Driverless Testing in California",
+   "publisher": "Waymo",
+   "date": "2018-10-30",
+   "locator": "paragraphs 1-2",
+   "url": "https://waymo.com/blog/2018/10/a-green-light-for-waymos-driverless-testing-in-ca/",
+   "tier": "primary"
+  },
+  {
+   "n": 47,
+   "title": "Tesla releases demo of Navigate on Autopilot with details on the rollout",
+   "publisher": "Electrek, reproducing Tesla’s post in full",
+   "date": "2018-10-27",
+   "locator": "Tesla’s post, paragraph 2",
+   "url": "https://electrek.co/2018/10/27/tesla-navigate-on-autopilot-demo-rollout/",
+   "tier": "press"
+  },
+  {
+   "n": 48,
+   "title": "Collision Between a Sport Utility Vehicle Operating With Partial Driving Automation and a Crash Attenuator, Mountain View, California, March 23, 2018 (HAR-20/01)",
+   "publisher": "US National Transportation Safety Board",
+   "date": "2020-02-25",
+   "locator": "Executive Summary (Crash Summary and Probable Cause)",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR2001.pdf",
+   "tier": "primary"
+  },
+  {
+   "n": 49,
+   "title": "SoftBank Vision Fund to Invest $2.25 Billion in GM Cruise",
+   "publisher": "General Motors",
+   "date": "2018-05-31",
+   "locator": "paragraph on the two tranches",
+   "url": "https://investor.gm.com/news-releases/news-release-details/softbank-vision-fund-invest-225-billion-gm-cruise-0/",
+   "tier": "primary"
+  },
+  {
+   "n": 50,
+   "title": "Honda Joins with Cruise and General Motors to Build New Autonomous Vehicle",
+   "publisher": "General Motors",
+   "date": "2018-10-03",
+   "locator": "paragraph 3",
+   "url": "https://investors.gm.com/news-releases/news-release-details/honda-joins-cruise-and-general-motors-build-new-autonomous/",
+   "tier": "primary"
+  },
+  {
+   "n": 51,
+   "title": "AlphaFold: Using AI for scientific discovery",
+   "publisher": "DeepMind (first posted December 2018; the page now shows a 2022 date)",
+   "date": "2018-12-02",
+   "locator": "paragraph on CASP; section “Using neural networks to predict physical properties”",
+   "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery/",
+   "tier": "primary"
+  },
+  {
+   "n": 52,
+   "title": "Uber’s self-driving cars are back for the first time since fatal crash",
+   "publisher": "The Verge",
+   "date": "2018-12-20",
+   "locator": "paragraphs 1-2",
+   "url": "https://www.theverge.com/2018/12/20/18148946/uber-self-driving-car-return-public-road-pittsburgh-crash",
+   "tier": "press"
+  },
+  {
+   "n": 53,
+   "title": "Attention Is All You Need",
+   "publisher": "Vaswani and colleagues, arXiv 1706.03762",
+   "date": "2017-06-12",
+   "locator": "Abstract",
+   "url": "https://arxiv.org/abs/1706.03762",
+   "tier": "primary"
+  },
+  {
+   "n": 54,
+   "title": "Transformer: A Novel Neural Network Architecture for Language Understanding",
+   "publisher": "Google AI Blog",
+   "date": "2017-08-31",
+   "locator": "section “The Transformer”",
+   "url": "https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/",
+   "tier": "primary"
+  }
+ ],
+ "segments": [
+  {
+   "name": "Research",
+   "count": 49,
+   "slides": [
+    {
+     "page": 7,
+     "to": 8,
+     "heading": "Transfer Learning"
+    },
+    {
+     "page": 9,
+     "to": 9,
+     "heading": "Transfer Learning: From predicting everyday objects on ImageNet to detecting skin cancer"
+    },
+    {
+     "page": 10,
+     "to": 11,
+     "heading": "AI hardware as the new frontier"
+    },
+    {
+     "page": 12,
+     "to": 13,
+     "heading": "AI hardware is especially helpful for deep learning"
+    },
+    {
+     "page": 14,
+     "to": 14,
+     "heading": "AI hardware rate limits progress in today’s deep learning era"
+    },
+    {
+     "page": 15,
+     "to": 29,
+     "heading": "AI hardware"
+    },
+    {
+     "page": 30,
+     "to": 30,
+     "heading": "Traditional computer vision describes visual scenes by learning to detect objects (‘nouns’)"
+    },
+    {
+     "page": 31,
+     "to": 31,
+     "heading": "However, detecting objects in images is not enough to produce real scene understanding"
+    },
+    {
+     "page": 32,
+     "to": 32,
+     "heading": "True scene understanding requires understanding actions (‘verbs’) and common sense"
+    },
+    {
+     "page": 33,
+     "to": 33,
+     "heading": "Building datasets for teaching machine learning models to understand video"
+    },
+    {
+     "page": 34,
+     "to": 34,
+     "heading": "Deep learning models can actually understand the verbs as well as the nouns in video"
+    },
+    {
+     "page": 35,
+     "to": 35,
+     "heading": "Machines can also understand visual scenes by learning to see from multiple viewpoints"
+    },
+    {
+     "page": 36,
+     "to": 36,
+     "heading": "RL systems can learn goal-oriented behavior within simulated environments, i.e. games"
+    },
+    {
+     "page": 37,
+     "to": 37,
+     "heading": "AlphaZero showed that a deep RL system can learn from scratch to beat Go champions"
+    },
+    {
+     "page": 38,
+     "to": 38,
+     "heading": "OpenAI’s multi-agent RL system learns to play complex real-time strategy game, Dota2"
+    },
+    {
+     "page": 39,
+     "to": 39,
+     "heading": "RL agents can also build their own world models and be trained within them"
+    },
+    {
+     "page": 40,
+     "to": 40,
+     "heading": "Fairness in machine learning: How do we ensure our models are not biased?"
+    },
+    {
+     "page": 41,
+     "to": 41,
+     "heading": "An example of biased machine learning systems: Stereotyping"
+    },
+    {
+     "page": 42,
+     "to": 42,
+     "heading": "Another example of biased machine learning systems: Racial bias"
+    },
+    {
+     "page": 43,
+     "to": 43,
+     "heading": "ML models have 5 types of allocation bias that stem from training data"
+    },
+    {
+     "page": 44,
+     "to": 44,
+     "heading": "Like all software, ML models need to be debugged, but understanding them is hard"
+    },
+    {
+     "page": 45,
+     "to": 45,
+     "heading": "Explainability helps validate that ML models perform well for the “right” reasons"
+    },
+    {
+     "page": 46,
+     "to": 46,
+     "heading": "Next step: Justifying decisions in plain language and pointing to the evidence"
+    },
+    {
+     "page": 47,
+     "to": 47,
+     "heading": "Understanding feature importance gives us high level insight into a model’s behavior"
+    },
+    {
+     "page": 48,
+     "to": 49,
+     "heading": "Imperceptible changes to data can alter a deep learning model’s prediction"
+    },
+    {
+     "page": 50,
+     "to": 50,
+     "heading": "Adversarial attacks present serious safety challenges in the real world"
+    },
+    {
+     "page": 51,
+     "to": 52,
+     "heading": "Improving deep learning model architecture requires iterative experimentation"
+    },
+    {
+     "page": 53,
+     "to": 53,
+     "heading": "AI to automate away AI engineers"
+    },
+    {
+     "page": 54,
+     "to": 54,
+     "heading": "Distributed “federated” learning to decentralise data acquisition and model training"
+    },
+    {
+     "page": 55,
+     "to": 55,
+     "heading": "Federated learning to decentralise data acquisition and model training"
+    }
+   ],
+   "summary": []
+  },
+  {
+   "name": "Talent",
+   "count": 13,
+   "slides": [
+    {
+     "page": 57,
+     "to": 57,
+     "heading": "Supply: Element AI estimates 22,000 PhD educated AI researchers and engineers"
+    },
+    {
+     "page": 58,
+     "to": 58,
+     "heading": "Supply: Element AI estimates 5,000 high-level researchers worldwide"
+    },
+    {
+     "page": 59,
+     "to": 59,
+     "heading": "Talent concentration: America remains the hub for talent exchange"
+    },
+    {
+     "page": 60,
+     "to": 60,
+     "heading": "Talent concentration: Google is widely acknowledged as the leading employer of AI talent"
+    },
+    {
+     "page": 61,
+     "to": 61,
+     "heading": "Talent concentration: 6.3% of 2017 ICML papers had a Google/DeepMind author"
+    },
+    {
+     "page": 62,
+     "to": 62,
+     "heading": "Talent concentration: Percentage of ICML papers with Google/DeepMind author doubles"
+    },
+    {
+     "page": 63,
+     "to": 63,
+     "heading": "Talent concentration: Google lead in contribution to 2017 NIPS papers"
+    },
+    {
+     "page": 64,
+     "to": 64,
+     "heading": "Talent Concentration: Google & DeepMind dominate NIPS authorship"
+    },
+    {
+     "page": 65,
+     "to": 65,
+     "heading": "Demand: Salaries for machine learning engineers continue to climb"
+    },
+    {
+     "page": 66,
+     "to": 66,
+     "heading": "Demand: Anecdotally salaries continue to grow"
+    },
+    {
+     "page": 67,
+     "to": 67,
+     "heading": "Demand: Compensation can be astronomical and relationships litigious"
+    },
+    {
+     "page": 68,
+     "to": 68,
+     "heading": "Diversity in machine learning"
+    },
+    {
+     "page": 69,
+     "to": 69,
+     "heading": "Diversity in machine learning: percentage of women attending the NIPS conference"
+    }
+   ],
+   "summary": []
+  },
+  {
+   "name": "Industry",
+   "count": 38,
+   "slides": [
+    {
+     "page": 71,
+     "to": 71,
+     "heading": "AI takes the world stage: GAFAMBAT* are in the ring together"
+    },
+    {
+     "page": 72,
+     "to": 72,
+     "heading": "Big cloud providers are building and exposing the building blocks of intelligence via API"
+    },
+    {
+     "page": 73,
+     "to": 73,
+     "heading": "Google’s TensorFlow is winning the ML framework war, but the grounds are shifting fast"
+    },
+    {
+     "page": 74,
+     "to": 75,
+     "heading": "Pharmaceutical industry"
+    },
+    {
+     "page": 76,
+     "to": 80,
+     "heading": "Healthcare"
+    },
+    {
+     "page": 81,
+     "to": 83,
+     "heading": "Government and defense"
+    },
+    {
+     "page": 84,
+     "to": 85,
+     "heading": "Privacy preservation and data anonymisation"
+    },
+    {
+     "page": 86,
+     "to": 87,
+     "heading": "Satellite data"
+    },
+    {
+     "page": 88,
+     "to": 88,
+     "heading": "Satellite data: Eyes in the sky"
+    },
+    {
+     "page": 89,
+     "to": 90,
+     "heading": "Cybersecurity"
+    },
+    {
+     "page": 91,
+     "to": 92,
+     "heading": "Warehouse automation"
+    },
+    {
+     "page": 93,
+     "to": 93,
+     "heading": "Warehouse automation: Products of all shapes and sizes"
+    },
+    {
+     "page": 94,
+     "to": 95,
+     "heading": "Blue collar manual work"
+    },
+    {
+     "page": 96,
+     "to": 96,
+     "heading": "Blue collar manual work: Examples of products in the market"
+    },
+    {
+     "page": 97,
+     "to": 100,
+     "heading": "Agriculture: Indoor and outdoor farming"
+    },
+    {
+     "page": 101,
+     "to": 102,
+     "heading": "Autonomy"
+    },
+    {
+     "page": 103,
+     "to": 103,
+     "heading": "Autonomy: Vehicles and software products in the wild"
+    },
+    {
+     "page": 104,
+     "to": 105,
+     "heading": "Finance"
+    },
+    {
+     "page": 106,
+     "to": 107,
+     "heading": "Enterprise automation"
+    },
+    {
+     "page": 108,
+     "to": 108,
+     "heading": "Material science"
+    }
+   ],
+   "summary": []
+  },
+  {
+   "name": "Politics",
+   "count": 41,
+   "slides": [
+    {
+     "page": 110,
+     "to": 110,
+     "heading": "Public Attitudes to Automation: Two Surveys"
+    },
+    {
+     "page": 111,
+     "to": 114,
+     "heading": "Public Attitudes to Automation: Pew Research Center"
+    },
+    {
+     "page": 115,
+     "to": 122,
+     "heading": "Public Attitudes to Automation: Brookings Institute"
+    },
+    {
+     "page": 123,
+     "to": 123,
+     "heading": "How is the US labour market actually changing?"
+    },
+    {
+     "page": 124,
+     "to": 124,
+     "heading": "More broadly, how is the US labour market actually changing?"
+    },
+    {
+     "page": 125,
+     "to": 129,
+     "heading": "How is the US labour market actually changing?"
+    },
+    {
+     "page": 130,
+     "to": 130,
+     "heading": "How much of this is due to automation?"
+    },
+    {
+     "page": 131,
+     "to": 131,
+     "heading": "For now, many new jobs are relatively low paid"
+    },
+    {
+     "page": 132,
+     "to": 132,
+     "heading": "It is also still early, there are only 2 million industrial robots in the world"
+    },
+    {
+     "page": 133,
+     "to": 133,
+     "heading": "There are fewer robots in U.S. factories compared to other advanced economies"
+    },
+    {
+     "page": 134,
+     "to": 134,
+     "heading": "Do huge productivity gains in the computer sector mask stagnation in U.S. manufacturing?"
+    },
+    {
+     "page": 135,
+     "to": 135,
+     "heading": "One recent piece of analysis found that while Amazon is rapidly hiring people and robots, taken as a whole retail is losing jobs"
+    },
+    {
+     "page": 136,
+     "to": 136,
+     "heading": "If automation does reduce net employment and/or wages what new policies will emerge?"
+    },
+    {
+     "page": 137,
+     "to": 137,
+     "heading": "Basic Income trials roll out"
+    },
+    {
+     "page": 138,
+     "to": 138,
+     "heading": "Universal Basic Services proposed by UCL researchers"
+    },
+    {
+     "page": 139,
+     "to": 143,
+     "heading": "AI Nationalism: flurry of National AI strategies announced"
+    },
+    {
+     "page": 144,
+     "to": 144,
+     "heading": "For now, US leads China on almost every measure other than data"
+    },
+    {
+     "page": 145,
+     "to": 145,
+     "heading": "America increasingly using the Committee on Foreign Investment in the United States (CFIUS) to scrutinise foreign acquisitions"
+    },
+    {
+     "page": 146,
+     "to": 146,
+     "heading": "CFIUS used to block two key semiconductor acquisitions in the last year"
+    },
+    {
+     "page": 147,
+     "to": 147,
+     "heading": "Why: China’s annual imports of semiconductors have risen to $260 billion"
+    },
+    {
+     "page": 148,
+     "to": 148,
+     "heading": "Why: China’s semiconductor industry is small compared to that of the U.S."
+    },
+    {
+     "page": 149,
+     "to": 149,
+     "heading": "Why: China has been actively acquiring foreign semiconductor companies"
+    },
+    {
+     "page": 150,
+     "to": 150,
+     "heading": "Fake views: Generating synthetic video is getting cheaper, easier and more realistic"
+    }
+   ],
+   "summary": []
+  }
+ ]
+}

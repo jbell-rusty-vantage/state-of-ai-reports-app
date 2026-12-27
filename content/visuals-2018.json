@@ -1,0 +1,410 @@
+[
+ {
+  "type": "scene",
+  "width": 2000,
+  "height": 1125,
+  "id": "eight-chips",
+  "story_section": "What the report could not see",
+  "title": "Eight chips, one month, a few thousand books",
+  "caption": "OpenAI’s first GPT language model learned by predicting the next word. The small blocks are the days of that month. The orange block is the word it predicts.",
+  "alt": "Stacks of books on the left, a dark tray holding eight computer chips beside a row of thirty small blocks, and a line of blocks on the right ending in a large orange one",
+  "sources": [
+   {
+    "label": "OpenAI, Improving language understanding with unsupervised learning, 11 June 2018",
+    "url": "https://openai.com/index/language-unsupervised/"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "eight-chips.webp"
+ },
+ {
+  "type": "scene",
+  "width": 1600,
+  "height": 1800,
+  "id": "transformer-all",
+  "story_section": "transformer",
+  "title": "The whole machine",
+  "caption": "The left tower, the encoder, reads the sentence. The right tower, the decoder, writes the translation one piece at a time. Each tower repeats its layer six times.",
+  "alt": "Two towers of labeled blocks joined by arrows, the transformer’s encoder and decoder",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, Figure 1 and section 3.1",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=3"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-all.webp"
+ },
+ {
+  "type": "scene",
+  "width": 1600,
+  "height": 1800,
+  "id": "transformer-embed",
+  "story_section": "transformer",
+  "title": "Words become numbers",
+  "caption": "Each word, or piece of a word, becomes a list of 512 numbers. The design has no built-in sense of order, so a wave pattern is added to mark each word’s place in the sentence.",
+  "alt": "The two towers with only the embedding and positional encoding blocks colored",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, sections 3.4 and 3.5",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=5"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-embed.webp"
+ },
+ {
+  "type": "scene",
+  "width": 1600,
+  "height": 1800,
+  "id": "transformer-encattn",
+  "story_section": "transformer",
+  "title": "Every word weighs every other word",
+  "caption": "Attention lets each word draw information from all the words in the sentence at once. “Add & norm” then adds the result to what the word already carried and evens out the scale.",
+  "alt": "The encoder’s multi-head attention block colored orange",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, sections 3.1 and 3.2.3",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=5"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-encattn.webp"
+ },
+ {
+  "type": "scene",
+  "width": 2000,
+  "height": 1125,
+  "id": "transformer-attention",
+  "story_section": "transformer",
+  "title": "How the weighing is done",
+  "caption": "Each word asks a question (Q), and every word offers a label (K) and some content (V). Matching questions with labels gives scores. Softmax turns the scores into shares, and the shares decide how much content to take. The paper runs eight of these side by side, called heads.",
+  "alt": "Left, the five steps of scaled dot-product attention stacked upward. Right, eight parallel copies feeding one concat block",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, Figure 2 and sections 3.2.1 and 3.2.2",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=4"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-attention.webp"
+ },
+ {
+  "type": "scene",
+  "width": 2000,
+  "height": 1125,
+  "id": "transformer-weights",
+  "story_section": "transformer",
+  "title": "One word, looking around",
+  "caption": "In “The cup broke because it was thin,” the word “it” might draw most heavily on “cup.” Each row shows how one word divides its attention. These numbers are made up for illustration, not taken from a trained model.",
+  "alt": "A grid of bars with one row per word. In the orange row for the word it, the tallest bar is cup",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, equation 1",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=4"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-weights.webp"
+ },
+ {
+  "type": "scene",
+  "width": 1600,
+  "height": 1800,
+  "id": "transformer-ff",
+  "story_section": "transformer",
+  "title": "Each word is worked on alone",
+  "caption": "The same small network then processes every word separately. It widens each list from 512 numbers to 2,048 and brings it back.",
+  "alt": "The feed forward blocks in both towers colored blue",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, section 3.3",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=5"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-ff.webp"
+ },
+ {
+  "type": "scene",
+  "width": 1600,
+  "height": 1800,
+  "id": "transformer-masked",
+  "story_section": "transformer",
+  "title": "The writer can’t peek ahead",
+  "caption": "The decoder also weighs words against each other, but only those it has written so far. A mask hides everything that comes later.",
+  "alt": "The decoder’s masked attention block colored orange",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, sections 3.1 and 3.2.3",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=5"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-masked.webp"
+ },
+ {
+  "type": "scene",
+  "width": 1600,
+  "height": 1800,
+  "id": "transformer-cross",
+  "story_section": "transformer",
+  "title": "The writer looks back at the source",
+  "caption": "Here the two towers meet. The questions come from the decoder. The labels and content come from the encoder, so each new word can draw on the whole original sentence.",
+  "alt": "An orange line running from the top of the encoder into the decoder’s middle attention block",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, section 3.2.3",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=5"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-cross.webp"
+ },
+ {
+  "type": "scene",
+  "width": 1600,
+  "height": 1800,
+  "id": "transformer-out",
+  "story_section": "transformer",
+  "title": "The next word",
+  "caption": "A final step scores every candidate and turns the scores into probabilities. The chosen word goes back into the bottom of the decoder, and the process repeats.",
+  "alt": "The linear and softmax blocks at the top of the decoder, with one tall orange bar among small ones",
+  "sources": [
+   {
+    "label": "Vaswani and others, Attention Is All You Need, Figure 1 and section 3.4",
+    "url": "https://arxiv.org/pdf/1706.03762v7#page=5"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "transformer-out.webp"
+ },
+ {
+  "id": "uber-volvo-2017",
+  "type": "photo",
+  "width": 1400,
+  "height": 788,
+  "story_section": "5.6 seconds in Tempe",
+  "title": "Uber’s self-driving Volvo",
+  "caption": "Uber’s self-driving Volvo, 2017.",
+  "alt": "Uber’s self-driving Volvo",
+  "label": "Photo",
+  "credit": "Dllu",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Uber_Self_Driving_Volvo_at_Harrison_at_4th.jpg"
+   }
+  ],
+  "file": "uber-volvo-2017.webp"
+ },
+ {
+  "id": "waymo-pacifica-2017",
+  "type": "photo",
+  "width": 1400,
+  "height": 757,
+  "story_section": "The cars kept coming",
+  "title": "Waymo’s self-driving minivan",
+  "caption": "Waymo’s self-driving minivan, 2017.",
+  "alt": "Waymo’s self-driving minivan",
+  "label": "Photo",
+  "credit": "Dllu",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Waymo_Chrysler_Pacifica_in_Los_Altos,_2017.jpg"
+   }
+  ],
+  "file": "waymo-pacifica-2017.webp"
+ },
+ {
+  "id": "stanley-2005",
+  "type": "photo",
+  "width": 1400,
+  "height": 1050,
+  "story_section": "The cars kept coming",
+  "title": "Stanley, winner of the 2005 desert race",
+  "caption": "Stanley, winner of the 2005 desert race, 2005.",
+  "alt": "Stanley, winner of the 2005 desert race",
+  "label": "Photo",
+  "credit": "Steve Jurvetson",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:R2D2_goes_4WD_(12397250).jpg"
+   }
+  ],
+  "file": "stanley-2005.webp"
+ },
+ {
+  "id": "joy-buolamwini-2018",
+  "type": "photo",
+  "width": 999,
+  "height": 1400,
+  "story_section": "Faces and chips",
+  "title": "Joy Buolamwini, first author of Gender Shades",
+  "caption": "Joy Buolamwini, first author of Gender Shades, 2018.",
+  "alt": "Joy Buolamwini, first author of Gender Shades",
+  "label": "Photo",
+  "credit": "Niccolò Caranti",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Joy_Buolamwini_-_Wikimania_2018_01.jpg"
+   }
+  ],
+  "file": "joy-buolamwini-2018.webp"
+ },
+ {
+  "id": "google-tpu-v3",
+  "type": "photo",
+  "width": 1400,
+  "height": 998,
+  "story_section": "What the report could not see",
+  "title": "Google’s third Tensor Processing Unit",
+  "caption": "Google’s third Tensor Processing Unit, 2019.",
+  "alt": "Google’s third Tensor Processing Unit",
+  "label": "Photo",
+  "credit": "Zinskauf",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Tensor_Processing_Unit_3.0.jpg"
+   }
+  ],
+  "file": "google-tpu-v3.webp"
+ },
+ {
+  "id": "zte-shenzhen",
+  "type": "photo",
+  "width": 1400,
+  "height": 933,
+  "story_section": "Faces and chips",
+  "title": "ZTE’s offices in Shenzhen",
+  "caption": "ZTE’s offices in Shenzhen, 2018.",
+  "alt": "ZTE’s offices in Shenzhen",
+  "label": "Photo",
+  "credit": "Sparktour",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ZTE_Office_Building_SZ1.jpg"
+   }
+  ],
+  "file": "zte-shenzhen.webp"
+ },
+ {
+  "id": "sensetime-hong-kong",
+  "type": "photo",
+  "width": 1400,
+  "height": 1050,
+  "story_section": "Faces and chips",
+  "title": "SenseTime’s Hong Kong headquarters",
+  "caption": "SenseTime’s Hong Kong headquarters, 2019.",
+  "alt": "SenseTime’s Hong Kong headquarters",
+  "label": "Photo",
+  "credit": "SenseTime",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:SenseTime_Hong_Kong_HQ.jpg"
+   }
+  ],
+  "file": "sensetime-hong-kong.webp"
+ },
+ {
+  "id": "mq9-reaper",
+  "type": "photo",
+  "width": 1400,
+  "height": 930,
+  "story_section": "Google’s staff object",
+  "title": "A US Air Force MQ-9 Reaper drone",
+  "caption": "A US Air Force MQ-9 Reaper drone, 2008.",
+  "alt": "A US Air Force MQ-9 Reaper drone",
+  "label": "Photo",
+  "credit": "US Air Force, Lt. Col. Leslie Pratt",
+  "license": "Public domain",
+  "license_url": null,
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV.jpg"
+   }
+  ],
+  "file": "mq9-reaper.webp"
+ },
+ {
+  "id": "scaneagle-2005",
+  "type": "photo",
+  "width": 1400,
+  "height": 912,
+  "story_section": "Google’s staff object",
+  "title": "A ScanEagle drone on its launcher",
+  "caption": "A ScanEagle drone on its launcher, 2005.",
+  "alt": "A ScanEagle drone on its launcher",
+  "label": "Photo",
+  "credit": "US Marine Corps, Gunnery Sgt. Shannon Arledge",
+  "license": "Public domain",
+  "license_url": null,
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ScanEagle_UAV_catapult_launcher_2005-04-16.jpg"
+   }
+  ],
+  "file": "scaneagle-2005.webp"
+ }
+]

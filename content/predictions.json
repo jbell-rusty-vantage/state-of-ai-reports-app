@@ -1,0 +1,1979 @@
+[
+ {
+  "id": "2018-f01",
+  "year": 2018,
+  "n": 1,
+  "quote": "A lab located in China makes a significant research breakthrough.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Research",
+  "short": "A Chinese lab breaks through",
+  "finding": "Tencent and Hong Kong Baptist University trained AlexNet on ImageNet in four minutes. The record had been eleven.",
+  "page": 152,
+  "gradePage": 8,
+  "due": "2019-06-29",
+  "sources": [
+   {
+    "title": "Highly Scalable Deep Learning Training System with Mixed-Precision: Training ImageNet in Four Minutes",
+    "publisher": "arXiv",
+    "locator": "Abstract, final sentence",
+    "url": "https://arxiv.org/abs/1807.11205"
+   },
+   {
+    "title": "HKBU and Tencent break world record for fast and accurate AI training",
+    "publisher": "Hong Kong Baptist University",
+    "locator": "Campus Digest, paragraph comparing previous training records",
+    "url": "https://cmc.hkbu.edu.hk/content/hongkongbaptistuniversity/en/whats-new/campus-digest/2018/1106-hkbu-and-tencent-break-world-record-for-fast-and-accurate-ai-training/_jcr_content.html"
+   }
+  ]
+ },
+ {
+  "id": "2018-f02",
+  "year": 2018,
+  "n": 2,
+  "quote": "DeepMind has a breakthrough result successfully applying RL to learn how to play Starcraft.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Research",
+  "short": "DeepMind cracks StarCraft",
+  "finding": "AlphaStar beat the professional player MaNa 5–0. It learned partly by reinforcement, partly from human games.",
+  "page": 152,
+  "gradePage": 8,
+  "due": "2019-06-29",
+  "sources": [
+   {
+    "title": "AlphaStar: Mastering the real-time strategy game StarCraft II",
+    "publisher": "Google DeepMind",
+    "locator": "Opening match announcement and description of AlphaStar training",
+    "url": "https://deepmind.google/blog/alphastar-mastering-the-real-time-strategy-game-starcraft-ii/"
+   }
+  ]
+ },
+ {
+  "id": "2018-f03",
+  "year": 2018,
+  "n": 3,
+  "quote": "Deep learning continues to dominate the discussion without major alternatives appearing.",
+  "authors": "Partial",
+  "check": "Too vague",
+  "topic": "Research",
+  "short": "Deep learning keeps the stage",
+  "finding": "Deep learning papers kept growing. The bet never said what would count as a major alternative.",
+  "page": 152,
+  "gradePage": 8,
+  "due": "2019-06-29",
+  "sources": [
+   {
+    "title": "Artificial Intelligence Index Report 2019",
+    "publisher": "Stanford University",
+    "locator": "Chapter 1, Research & Development, Papers on arXiv, Figure 1.7a",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_2019_report.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2018-f04",
+  "year": 2018,
+  "n": 4,
+  "quote": "The first therapeutic drug discovered using machine learning produces positive results in trials.",
+  "authors": "Miss",
+  "check": "Partly",
+  "topic": "Science",
+  "short": "An AI-found drug works in trials",
+  "finding": "A drug credited partly to machine learning had positive Phase 2 results in December 2018. Whether it was the first is unproven.",
+  "page": 152,
+  "gradePage": 8,
+  "due": "2019-06-29",
+  "sources": [
+   {
+    "title": "Sunovion and PsychoGenics Announce Positive Results from Pivotal Phase 2 Study of Novel Investigational Agent SEP-363856 for the Treatment of Schizophrenia",
+    "publisher": "Sunovion Pharmaceuticals and PsychoGenics",
+    "locator": "Opening announcement and About SEP-363856 section",
+    "url": "https://www.psychogenics.com/wp-content/uploads/2020/06/Novel_Investigational_Agent_SEP-363856_for_the_Treatment_of_Schizophrenia.pdf"
+   },
+   {
+    "title": "The CNS Drug Development Drum Beat is Getting Louder",
+    "publisher": "PsychoGenics",
+    "locator": "Brian Buntz article, discussion of machine learning and the discovery of ulotaront",
+    "url": "https://psychogenics.com/about/news/the-cns-drug-development-drum-beat-is-getting-louder-2/"
+   }
+  ]
+ },
+ {
+  "id": "2018-f05",
+  "year": 2018,
+  "n": 5,
+  "quote": "Chinese and American headquartered technology companies make acquisitions of machine learning companies based in Europe totalling over $5b.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Money",
+  "short": "$5B of European AI companies bought",
+  "finding": "Twitter bought Fabula AI in London and gave no price. No complete public total exists for the year.",
+  "page": 152,
+  "gradePage": 8,
+  "due": "2019-06-29",
+  "sources": [
+   {
+    "title": "Twitter acquires Fabula AI to strengthen its machine learning expertise",
+    "publisher": "Twitter",
+    "locator": "Opening paragraphs announcing the acquisition",
+    "url": "https://blog.x.com/en/company/twitter-acquires-fabula-ai"
+   }
+  ]
+ },
+ {
+  "id": "2018-f06",
+  "year": 2018,
+  "n": 6,
+  "quote": "The government of an OECD country blocks the acquisition of a leading machine learning company (defined as valuation >$100m) by a US or Chinese headquartered technology company.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Rules",
+  "short": "A government blocks an AI takeover",
+  "finding": "No qualifying block was found in the window. The authors changed this to a hit in 2022, citing NVIDIA and Arm, which ended years later.",
+  "page": 152,
+  "gradePage": 8,
+  "due": "2019-06-29",
+  "sources": [
+   {
+    "title": "Information Regarding Notices and Presidential Decisions for Covered Transactions",
+    "publisher": "U.S. Department of the Treasury",
+    "locator": "Pages 2–3, notices and withdrawn transactions tables, 2018 and 2019 rows",
+    "url": "https://home.treasury.gov/system/files/206/Covered-Transactions-Withdrawals-and-Presidential-Decisions-2008-2021.pdf"
+   },
+   {
+    "title": "NVIDIA abandons takeover of Arm during CMA investigation",
+    "publisher": "Competition and Markets Authority",
+    "locator": "Opening announcement and investigation summary",
+    "url": "https://www.gov.uk/government/news/nvidia-abandons-takeover-of-arm-during-cma-investigation"
+   }
+  ]
+ },
+ {
+  "id": "2018-f07",
+  "year": 2018,
+  "n": 7,
+  "quote": "Access to Taiwanese and South Korean semiconductor companies becomes an explicit part of the trade war between America and China.",
+  "authors": "Miss",
+  "check": "Partly",
+  "topic": "Chips",
+  "short": "Chips enter the trade war",
+  "finding": "China summoned Samsung and SK Hynix in June 2019. No matching move on Taiwan was found before the deadline.",
+  "page": 152,
+  "gradePage": 8,
+  "due": "2019-06-29",
+  "sources": [
+   {
+    "title": "China calls in foreign tech firms after Huawei sales ban",
+    "publisher": "The Daily Star (Reuters)",
+    "locator": "Paragraphs identifying companies summoned to meetings and their responses",
+    "url": "https://www.thedailystar.net/business/news/china-calls-foreign-tech-firms-after-huawei-sales-ban-1754641"
+   },
+   {
+    "title": "Taiwan’s TSMC says chip shipments to Huawei not affected by U.S. ban",
+    "publisher": "Reuters via Investing.com",
+    "locator": "Opening two paragraphs quoting TSMC spokeswoman Elizabeth Sun",
+    "url": "https://www.investing.com/news/stock-market-news/taiwans-tsmc-says-chip-shipments-to-huawei-not-affected-by-us-ban-1876566"
+   }
+  ]
+ },
+ {
+  "id": "2018-f08",
+  "year": 2018,
+  "n": 8,
+  "quote": "A major research institution “goes dark” by refraining from publishing key work in the open due to geopolitical concerns.",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Safety",
+  "short": "A major lab goes dark",
+  "finding": "OpenAI held back GPT-2 and MIRI stopped publishing by default. Both gave safety as the reason, not geopolitics.",
+  "page": 152,
+  "gradePage": 8,
+  "due": "2019-06-29",
+  "sources": [
+   {
+    "title": "2018 Update: Our New Research Directions",
+    "publisher": "Machine Intelligence Research Institute",
+    "locator": "Discussion of nondisclosed-by-default research and reasons for adopting the policy",
+    "url": "https://intelligence.org/2018/11/22/2018-update-our-new-research-directions/"
+   },
+   {
+    "title": "Better language models and their implications",
+    "publisher": "OpenAI",
+    "locator": "Opening release announcement and discussion of release strategy",
+    "url": "https://openai.com/index/better-language-models/"
+   }
+  ]
+ },
+ {
+  "id": "2019-f01",
+  "year": 2019,
+  "n": 1,
+  "quote": "There is a wave of new start-ups applying the recent breakthroughs from NLP research. Collectively they raise over $100M in the next 12 months.",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Money",
+  "short": "New language start-ups raise $100M",
+  "finding": "ASAPP and Rasa raised $211M between them. ASAPP was already in business in 2015, so it was hardly new.",
+  "page": 131,
+  "gradePage": 9,
+  "due": "2020-06-28",
+  "sources": [
+   {
+    "title": "Artificial Intelligence Firm ASAPP Announces $260M Total Investment",
+    "publisher": "ASAPP",
+    "locator": "Opening announcement and paragraph beginning “In 2015 ASAPP”",
+    "url": "https://www.asapp.com/press/artificial-intelligence-firm-asapp-announces-260m-total-investment"
+   },
+   {
+    "title": "Rasa raises $26m in Series B Funding, led by Andreessen Horowitz",
+    "publisher": "Rasa Technologies, Inc. via PR Newswire",
+    "locator": "Opening three paragraphs covering financing and NLP research",
+    "url": "https://www.prnewswire.com/news-releases/rasa-raises-26m-in-series-b-funding-led-by-andreessen-horowitz-301081571.html"
+   }
+  ]
+ },
+ {
+  "id": "2019-f02",
+  "year": 2019,
+  "n": 2,
+  "quote": "Self-driving technology remains largely at the R&D stage. No self-driving car company drives more than 15M miles in 2019, the equivalent of just one year’s worth of 1,000 drivers in California.",
+  "authors": "Hit",
+  "check": "Can’t tell",
+  "topic": "Products",
+  "short": "No self-driving firm passes 15M miles",
+  "finding": "Waymo logged 1.45M test miles in California. Nobody published a worldwide figure for 2019.",
+  "page": 131,
+  "gradePage": 9,
+  "due": "2020-06-28",
+  "sources": [
+   {
+    "title": "Testing of Autonomous Vehicles",
+    "publisher": "California Department of Motor Vehicles",
+    "locator": "Reporting Disengagement of Autonomous Mode, annual reporting period and monthly mileage requirements",
+    "url": "https://www.dmv.ca.gov/portal/uploads/2020/06/Adopted-Regulatory-Text-2019.pdf"
+   },
+   {
+    "title": "Divergence in Capabilities, Distracted Driving, and Derelict Governance",
+    "publisher": "Journal of Law and Mobility, University of Michigan",
+    "locator": "Opening discussion of California DMV reports and table of 2019 mileage, Waymo and GM Cruise rows",
+    "url": "https://lawandmobilityjournal.org/essays/divergence-in-capabilities-distracted-driving-and-derelict-governance/"
+   }
+  ]
+ },
+ {
+  "id": "2019-f03",
+  "year": 2019,
+  "n": 3,
+  "quote": "Privacy-preserving ML techniques are adopted by a non-GAFAM Fortune 2000 company to beef up their data security and user privacy policy.",
+  "authors": "Hit",
+  "check": "Can’t tell",
+  "topic": "Products",
+  "short": "A big company adopts private AI",
+  "finding": "The drug consortium the authors cited made its first joint run a month after the deadline.",
+  "page": 131,
+  "gradePage": 9,
+  "due": "2020-06-28",
+  "sources": [
+   {
+    "title": "MELLODDY, a bold idea implemented",
+    "publisher": "MELLODDY",
+    "locator": "Opening milestone announcement and closing paragraphs on project commencement and first-year work",
+    "url": "https://www.melloddy.eu/blog/idea"
+   }
+  ]
+ },
+ {
+  "id": "2019-f04",
+  "year": 2019,
+  "n": 4,
+  "quote": "Institutions of higher education establish purpose-built AI undergraduate degrees to fill talent void.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Education",
+  "short": "Universities open AI degrees",
+  "finding": "Singapore and Zhejiang both set up undergraduate AI degrees in early 2020.",
+  "page": 131,
+  "gradePage": 9,
+  "due": "2020-06-28",
+  "sources": [
+   {
+    "title": "First of its Kind Degree in Design and Artificial Intelligence at SUTD",
+    "publisher": "Singapore University of Technology and Design",
+    "locator": "Opening two paragraphs and undergraduate programme description",
+    "url": "https://www.sutd.edu.sg/media-releases-listing/first-of-its-kind-degree-in-design-and-artificial-intelligence-at-sutd/"
+   },
+   {
+    "title": "Artificial Intelligence Added to ZUFE List of Undergraduate Majors",
+    "publisher": "Zhejiang University of Finance and Economics",
+    "locator": "Opening paragraph and description of training objectives",
+    "url": "https://english.zufe.edu.cn/info/1051/1071.htm"
+   }
+  ]
+ },
+ {
+  "id": "2019-f05",
+  "year": 2019,
+  "n": 5,
+  "quote": "Google has a major breakthrough in quantum computing hardware, triggering the formation of at least 5 new startups trying to do quantum machine learning.",
+  "authors": "Partial",
+  "check": "Partly",
+  "topic": "Research",
+  "short": "Google’s quantum leap starts a rush",
+  "finding": "Google’s Sycamore result arrived in October 2019. Five new start-ups caused by it did not turn up.",
+  "page": 131,
+  "gradePage": 9,
+  "due": "2020-06-28",
+  "sources": [
+   {
+    "title": "Computing takes a quantum leap forward",
+    "publisher": "Google",
+    "locator": "Paragraph announcing the Nature publication and Sycamore result",
+    "url": "https://blog.google/innovation-and-ai/products/computing-takes-quantum-leap-forward/"
+   },
+   {
+    "title": "Quantum machine learning in feature Hilbert spaces",
+    "publisher": "arXiv",
+    "locator": "Page 1, author affiliation and first-version submission date",
+    "url": "https://arxiv.org/pdf/1803.07128"
+   }
+  ]
+ },
+ {
+  "id": "2019-f06",
+  "year": 2019,
+  "n": 6,
+  "quote": "As AI systems become more powerful, governance of AI becomes a bigger topic and at least one major AI company makes a substantial change to their governance model.",
+  "authors": "Miss",
+  "check": "Partly",
+  "topic": "Safety",
+  "short": "An AI giant changes how it governs",
+  "finding": "Microsoft wrote its first internal responsible AI standard in 2019. Whether that was a “substantial” change is open.",
+  "page": 131,
+  "gradePage": 9,
+  "due": "2020-06-28",
+  "sources": [
+   {
+    "title": "White Paper on Artificial Intelligence – a European approach to excellence and trust",
+    "publisher": "European Commission",
+    "locator": "Consultation dates and policy options for a regulatory framework",
+    "url": "https://digital-strategy.ec.europa.eu/en/consultations/white-paper-artificial-intelligence-european-approach-excellence-and-trust"
+   },
+   {
+    "title": "The building blocks of Microsoft’s responsible AI program",
+    "publisher": "Microsoft",
+    "locator": "Description of the autumn 2019 Responsible AI Standard, phased pilot and subsequent revision",
+    "url": "https://blogs.microsoft.com/on-the-issues/2021/01/19/microsoft-responsible-ai-program/"
+   }
+  ]
+ },
+ {
+  "id": "2020-f01",
+  "year": 2020,
+  "n": 1,
+  "quote": "The race to build larger language models continues and we see the first 10 trillion parameter model.",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Research",
+  "short": "The first 10-trillion-parameter model",
+  "finding": "Microsoft ran models at that size in 2021. Nothing shows one was trained to completion.",
+  "page": 172,
+  "gradePage": 9,
+  "due": "2021-10-01",
+  "sources": [
+   {
+    "title": "ZeRO-Infinity and DeepSpeed: Unlocking unprecedented model scale for deep learning training",
+    "publisher": "Microsoft Research",
+    "locator": "Figure 1 caption",
+    "url": "https://www.microsoft.com/en-us/research/blog/zero-infinity-and-deepspeed-unlocking-unprecedented-model-scale-for-deep-learning-training/"
+   },
+   {
+    "title": "ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning",
+    "publisher": "arXiv",
+    "locator": "Sections 8.1 and 8.2, Table 1 and Figure 5",
+    "url": "https://arxiv.org/pdf/2104.07857"
+   }
+  ]
+ },
+ {
+  "id": "2020-f02",
+  "year": 2020,
+  "n": 2,
+  "quote": "Attention-based neural networks move from NLP to computer vision in achieving state of the art results.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Research",
+  "short": "Transformers take over vision",
+  "finding": "A Vision Transformer set an ImageNet record of 90.45% in June 2021.",
+  "page": 172,
+  "gradePage": 9,
+  "due": "2021-10-01",
+  "sources": [
+   {
+    "title": "Scaling Vision Transformers",
+    "publisher": "arXiv",
+    "locator": "Abstract and Section 2, Table 1",
+    "url": "https://arxiv.org/abs/2106.04560"
+   }
+  ]
+ },
+ {
+  "id": "2020-f03",
+  "year": 2020,
+  "n": 3,
+  "quote": "A major corporate AI lab shuts down as its parent company changes strategy.",
+  "authors": "Partial",
+  "check": "Can’t tell",
+  "topic": "Money",
+  "short": "A corporate AI lab shuts down",
+  "finding": "Alibaba folded its AI Labs into its cloud division. The move was announced before the prediction was made.",
+  "page": 172,
+  "gradePage": 9,
+  "due": "2021-10-01",
+  "sources": [
+   {
+    "title": "Ali AI Lab closed? Response: it has been incorporated into cloud intelligence, and the new official website will be launched independently",
+    "publisher": "EqualOcean",
+    "locator": "Opening paragraph reporting Alibaba’s response",
+    "url": "https://equalocean.com/briefing/20210108230017639"
+   },
+   {
+    "title": "阿里巴巴回应人工智能实验室关闭：已整体并入阿里云",
+    "publisher": "亿欧 via Sina Finance",
+    "locator": "Alibaba’s January 8 response and paragraph describing the January 2020 reorganization",
+    "url": "https://finance.sina.cn/tech/2021-01-08/detail-iiznezxt1268967.d.html"
+   }
+  ]
+ },
+ {
+  "id": "2020-f04",
+  "year": 2020,
+  "n": 4,
+  "quote": "In response to US DoD activity and investment in US based military AI startups, a wave of Chinese and European defense-focused AI startups collectively raise over $100M in the next 12 months.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Money",
+  "short": "Defense AI start-ups raise $100M",
+  "finding": "Helsing raised €102.5M, announced six weeks after the window closed.",
+  "page": 172,
+  "gradePage": 9,
+  "due": "2021-10-01",
+  "sources": [
+   {
+    "title": "YPOG advised AI company Helsing on €100+ million Series A financing round",
+    "publisher": "YPOG",
+    "locator": "Opening paragraph",
+    "url": "https://www.ypog.law/en/press/ypog-advised-ai-company-helsing-on-100-million-series-a-financing-round"
+   },
+   {
+    "title": "Helsing raises €209m Series B to bolster Defence AI Capabilities for Democracies",
+    "publisher": "Helsing",
+    "locator": "Paragraph identifying the previous Series A financing",
+    "url": "https://helsing.ai/newsroom/helsing-raises-euro209m-series-b-to-bolster-defence-ai-capabilities-for-democracies"
+   }
+  ]
+ },
+ {
+  "id": "2020-f05",
+  "year": 2020,
+  "n": 5,
+  "quote": "One of the leading AI-first drug discovery startups (e.g. Recursion, Exscientia) either IPOs or is acquired for over $1B.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Science",
+  "short": "An AI drug company goes public",
+  "finding": "Recursion, named in the prediction, listed on Nasdaq in April 2021.",
+  "page": 172,
+  "gradePage": 9,
+  "due": "2021-10-01",
+  "sources": [
+   {
+    "title": "Recursion Pharmaceuticals Announces Closing of Initial Public Offering",
+    "publisher": "Recursion Pharmaceuticals",
+    "locator": "Opening paragraphs reporting the offering closing, gross proceeds and Nasdaq trading date",
+    "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-pharmaceuticals-announces-closing-initial-public"
+   }
+  ]
+ },
+ {
+  "id": "2020-f06",
+  "year": 2020,
+  "n": 6,
+  "quote": "DeepMind makes a major breakthrough in structural biology and drug discovery beyond AlphaFold.",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Science",
+  "short": "DeepMind goes beyond AlphaFold",
+  "finding": "The breakthrough was AlphaFold 2. The bet asked for one beyond AlphaFold.",
+  "page": 172,
+  "gradePage": 9,
+  "due": "2021-10-01",
+  "sources": [
+   {
+    "title": "AlphaFold: a solution to a 50-year-old grand challenge in biology",
+    "publisher": "DeepMind",
+    "locator": "Opening announcement and concluding discussion of potential drug development applications",
+    "url": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/"
+   }
+  ]
+ },
+ {
+  "id": "2020-f07",
+  "year": 2020,
+  "n": 7,
+  "quote": "Facebook makes a major breakthrough in augmented and virtual reality with 3D computer vision.",
+  "authors": "Miss",
+  "check": "Too vague",
+  "topic": "Products",
+  "short": "Facebook’s 3D vision breakthrough",
+  "finding": "Horizon Workrooms launched in August 2021. The bet gave no test for “major”.",
+  "page": 172,
+  "gradePage": 9,
+  "due": "2021-10-01",
+  "sources": [
+   {
+    "title": "Introducing Horizon Workrooms: Remote Collaboration Reimagined",
+    "publisher": "Facebook",
+    "locator": "Opening description of the Quest 2 open beta and mixed-reality features",
+    "url": "https://about.fb.com/news/2021/08/introducing-horizon-workrooms-remote-collaboration-reimagined/"
+   },
+   {
+    "title": "Implicitron: A new modular, extensible framework for neural implicit representations in PyTorch3D",
+    "publisher": "Meta AI",
+    "locator": "Opening release announcement describing the framework’s research purpose",
+    "url": "https://ai.meta.com/blog/implicitron-a-new-modular-extensible-framework-for-neural-implicit-representations-in-pytorch3d/"
+   }
+  ]
+ },
+ {
+  "id": "2020-f08",
+  "year": 2020,
+  "n": 8,
+  "quote": "NVIDIA does not end up completing its acquisition of Arm.",
+  "authors": "Hit",
+  "check": "Can’t tell",
+  "topic": "Chips",
+  "short": "NVIDIA never completes the Arm deal",
+  "finding": "The deal was still pending after twelve months. It was called off in February 2022.",
+  "page": 172,
+  "gradePage": 9,
+  "due": "2021-10-01",
+  "sources": [
+   {
+    "title": "NVIDIA Corporation Form 10-Q for the quarterly period ended August 1, 2021",
+    "publisher": "NVIDIA Corporation",
+    "locator": "Item 2, Pending Acquisition of Arm Limited, pages 24–25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000131/nvda-20210801.htm"
+   },
+   {
+    "title": "NVIDIA Corporation Form 8-K, February 8, 2022",
+    "publisher": "NVIDIA Corporation",
+    "locator": "Item 1.02, Termination of a Material Definitive Agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000005/nvda-20220208.htm"
+   }
+  ]
+ },
+ {
+  "id": "2021-f01",
+  "year": 2021,
+  "n": 1,
+  "quote": "Transformers replace recurrent networks to learn world models with which RL agents surpass human performance in large and rich game environments.",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Research",
+  "short": "Transformers learn to imagine games",
+  "finding": "A transformer world model beat human scores in 10 of 26 Atari games. The bet asked for large, rich worlds.",
+  "page": 183,
+  "gradePage": 9,
+  "due": "2022-10-12",
+  "sources": [
+   {
+    "title": "Transformers are Sample Efficient World Models",
+    "publisher": "arXiv",
+    "locator": "Original submission, abstract, second paragraph",
+    "url": "https://arxiv.org/abs/2209.00588v1"
+   },
+   {
+    "title": "A Generalist Agent",
+    "publisher": "Transactions on Machine Learning Research",
+    "locator": "Section 1, final paragraph on page 2, describing Gato’s training",
+    "url": "https://arxiv.org/pdf/2205.06175"
+   }
+  ]
+ },
+ {
+  "id": "2021-f02",
+  "year": 2021,
+  "n": 2,
+  "quote": "ASML’s market cap reaches $500B.",
+  "authors": "Miss",
+  "check": "Missed",
+  "topic": "Chips",
+  "short": "ASML is worth $500B",
+  "finding": "It was worth about $165B in October 2022. It first crossed $500B in January 2026.",
+  "page": 183,
+  "gradePage": 9,
+  "due": "2022-10-12",
+  "sources": [
+   {
+    "title": "ASML tops $500 billion market cap as TSMC plans to spend more",
+    "publisher": "Reuters",
+    "locator": "Opening paragraph, Amsterdam dateline",
+    "url": "https://au.marketscreener.com/news/asml-tops-500-billion-market-cap-as-tsmc-results-ignite-semis-rally-ce7e58d9dc8df126"
+   }
+  ]
+ },
+ {
+  "id": "2021-f03",
+  "year": 2021,
+  "n": 3,
+  "quote": "Anthropic publishes on the level of GPT, Dota, AlphaGo to establish itself as a third pole of AGI research.",
+  "authors": "Miss",
+  "check": "Too vague",
+  "topic": "Research",
+  "short": "Anthropic becomes a third pole",
+  "finding": "Anthropic published strong early work. The bet set no measure for matching GPT or AlphaGo.",
+  "page": 183,
+  "gradePage": 9,
+  "due": "2022-10-12",
+  "sources": [
+   {
+    "title": "A General Language Assistant as a Laboratory for Alignment",
+    "publisher": "Anthropic",
+    "locator": "Abstract, first paragraph",
+    "url": "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment"
+   },
+   {
+    "title": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+    "publisher": "Anthropic",
+    "locator": "Abstract, first paragraph",
+    "url": "https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback"
+   }
+  ]
+ },
+ {
+  "id": "2021-f04",
+  "year": 2021,
+  "n": 4,
+  "quote": "A wave of consolidation in AI semiconductors with at least one of Graphcore, Cerebras, SambaNova, Groq, or Mythic being acquired by a large technology company or major semiconductor incumbent.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Chips",
+  "short": "A giant buys an AI chip start-up",
+  "finding": "No qualifying sale was found. SoftBank bought Graphcore in July 2024, well outside the window.",
+  "page": 183,
+  "gradePage": 9,
+  "due": "2022-10-12",
+  "sources": [
+   {
+    "title": "Private AI Semiconductors Are Booming",
+    "publisher": "Brownstone Research",
+    "locator": "Opening commentary, paragraph listing private AI semiconductor companies",
+    "url": "https://www.brownstoneresearch.com/bleeding-edge/private-ai-semiconductors-are-booming/"
+   },
+   {
+    "title": "Graphcore joins SoftBank Group to build next generation of AI compute",
+    "publisher": "Graphcore",
+    "locator": "Opening paragraph of acquisition announcement",
+    "url": "https://www.graphcore.ai/posts/graphcore-joins-softbank-group-to-build-next-generation-of-ai-compute"
+   }
+  ]
+ },
+ {
+  "id": "2021-f05",
+  "year": 2021,
+  "n": 5,
+  "quote": "Small transformers + CNN hybrid models match current SOTA on ImageNet top-1 accuracy (CoAtNet-7, 90.88%, 2.44B params) with 10x fewer parameters.",
+  "authors": "Hit",
+  "check": "Missed",
+  "topic": "Research",
+  "short": "A small model matches the record",
+  "finding": "The authors’ example scored 89.53% with 475M parameters. The bet needed 90.88% with at most 244M.",
+  "page": 183,
+  "gradePage": 9,
+  "due": "2022-10-12",
+  "sources": [
+   {
+    "title": "MaxViT: Multi-Axis Vision Transformer",
+    "publisher": "arXiv",
+    "locator": "Page 9, Table 3, MaxViT-L and MaxViT-XL rows and JFT-300M discussion",
+    "url": "https://arxiv.org/pdf/2204.01697"
+   }
+  ]
+ },
+ {
+  "id": "2021-f06",
+  "year": 2021,
+  "n": 6,
+  "quote": "DeepMind releases a major research breakthrough in the physical sciences.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Science",
+  "short": "DeepMind breaks through in physics",
+  "finding": "DeepMind’s DM21 work, published in Science, fixed a long-standing problem in computational chemistry.",
+  "page": 183,
+  "gradePage": 9,
+  "due": "2022-10-12",
+  "sources": [
+   {
+    "title": "Simulating matter on the quantum scale with AI",
+    "publisher": "DeepMind",
+    "locator": "Opening discussion of DM21 and its publication in Science",
+    "url": "https://deepmind.google/blog/simulating-matter-on-the-quantum-scale-with-ai/"
+   },
+   {
+    "title": "Pushing the frontiers of density functionals by solving the fractional electron problem",
+    "publisher": "Science",
+    "locator": "Abstract and author affiliations, volume 374, issue 6573, pages 1385–1389",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34882476/"
+   }
+  ]
+ },
+ {
+  "id": "2021-f07",
+  "year": 2021,
+  "n": 7,
+  "quote": "The JAX framework grows from 1% to 5% of monthly repos created as measured by PapersWithCode.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Research",
+  "short": "JAX reaches 5% of new code",
+  "finding": "The authors reported under 1%. The public chart is too coarse to check month by month.",
+  "page": 183,
+  "gradePage": 9,
+  "due": "2022-10-12",
+  "sources": [
+   {
+    "title": "JAX: Compiles the Future of Deep Learning to Present",
+    "publisher": "Yu Yin",
+    "locator": "Slide 5, DL framework trends, reproduced Papers With Code chart by repository creation date through September 2022",
+    "url": "https://yxonic.github.io/talks/2022-12-02-JAX.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2021-f08",
+  "year": 2021,
+  "n": 8,
+  "quote": "A new AGI-focused research company is formed with significant backing and a roadmap that’s focused on a sector vertical (e.g. developer tools, life science).",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Money",
+  "short": "An AGI lab picks one industry",
+  "finding": "Adept launched with $65M. Its plan covered every software tool, not one sector.",
+  "page": 183,
+  "gradePage": 9,
+  "due": "2022-10-12",
+  "sources": [
+   {
+    "title": "Introducing Adept",
+    "publisher": "Adept",
+    "locator": "Opening mission statement, product roadmap and closing funding announcement",
+    "url": "https://www.adept.ai/blog/introducing-adept/"
+   },
+   {
+    "title": "ACT-1: Transformer for Actions",
+    "publisher": "Adept",
+    "locator": "Opening description of ACT-1 and the company’s definition of general intelligence",
+    "url": "https://adept.ai/blog/act-1/"
+   }
+  ]
+ },
+ {
+  "id": "2022-f01",
+  "year": 2022,
+  "n": 1,
+  "quote": "A 10B parameter multimodal RL model is trained by DeepMind, an order of magnitude larger than Gato.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Research",
+  "short": "DeepMind trains a 10B multimodal agent",
+  "finding": "No such model was disclosed. That does not prove none was trained.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "A Generalist Agent",
+    "publisher": "DeepMind",
+    "locator": "Page 4, model architecture description",
+    "url": "https://arxiv.org/pdf/2205.06175"
+   },
+   {
+    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+    "publisher": "Google DeepMind",
+    "locator": "Abstract and model architecture discussion in the linked paper",
+    "url": "https://arxiv.org/abs/2307.15818"
+   }
+  ]
+ },
+ {
+  "id": "2022-f02",
+  "year": 2022,
+  "n": 2,
+  "quote": "NVIDIA announces a strategic relationship with an AGI focused organisation.",
+  "authors": "Partial",
+  "check": "Partly",
+  "topic": "Money",
+  "short": "NVIDIA pairs up with an AGI lab",
+  "finding": "NVIDIA backed Inflection in a $1.3B round. Inflection called its goal personal AI, not AGI.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "NVIDIA H100 GPUs Set Standard for Generative AI in Debut MLPerf Benchmark",
+    "publisher": "NVIDIA",
+    "locator": "Top Performance Available Today, paragraphs describing Inflection AI and Pi",
+    "url": "https://blogs.nvidia.com/blog/generative-ai-debut-mlperf/"
+   },
+   {
+    "title": "Inflection AI Announces $1.3 Billion of Funding Led by Current Investors, Microsoft, and NVIDIA",
+    "publisher": "Inflection AI via Business Wire",
+    "locator": "Opening funding announcement and statement from NVIDIA CEO Jensen Huang",
+    "url": "https://www.businesswire.com/news/home/20230629810313/en/"
+   }
+  ]
+ },
+ {
+  "id": "2022-f03",
+  "year": 2022,
+  "n": 3,
+  "quote": "A SOTA LM is trained on 10x more data points than Chinchilla, proving data-set scaling vs. parameter scaling",
+  "authors": "Hit",
+  "check": "Can’t tell",
+  "topic": "Research",
+  "short": "Ten times Chinchilla’s data",
+  "finding": "The authors used an estimate of 13T tokens for GPT-4. Ten times Chinchilla is 14T.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "Training Compute-Optimal Large Language Models",
+    "publisher": "DeepMind",
+    "locator": "Introduction, page 2, and Table 1, page 3",
+    "url": "https://arxiv.org/pdf/2203.15556"
+   },
+   {
+    "title": "GPT-4 Technical Report",
+    "publisher": "OpenAI",
+    "locator": "Section 2, Scope and Limitations of this Technical Report, page 2",
+    "url": "https://arxiv.org/pdf/2303.08774"
+   }
+  ]
+ },
+ {
+  "id": "2022-f04",
+  "year": 2022,
+  "n": 4,
+  "quote": "Generative audio tools emerge that attract over 100,000 developers by September 2023.",
+  "authors": "Hit",
+  "check": "Can’t tell",
+  "topic": "Products",
+  "short": "AI audio attracts 100,000 developers",
+  "finding": "ElevenLabs counted a million users. The bet said developers, and nobody published that number.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "ElevenLabs Launches New Generative Voice AI Products and Announces $19m Series A Round Led by Nat Friedman, Daniel Gross, and Andreessen Horowitz",
+    "publisher": "ElevenLabs",
+    "locator": "Opening summary and second body paragraph",
+    "url": "https://elevenlabs.io/blog/elevenlabs-launches-new-generative-voice-ai-products-and-announces-19m-series-a-round-led-by-nat-friedman-daniel-gross-and-andreessen-horowitz"
+   }
+  ]
+ },
+ {
+  "id": "2022-f05",
+  "year": 2022,
+  "n": 5,
+  "quote": "GAFAM invests >$1B into an AGI or open source AI company (e.g. OpenAI).",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Money",
+  "short": "Big Tech puts $1B into an AI lab",
+  "finding": "Microsoft announced a multibillion-dollar investment in OpenAI in January 2023.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "Microsoft and OpenAI extend partnership",
+    "publisher": "Microsoft",
+    "locator": "Opening two paragraphs",
+    "url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/"
+   },
+   {
+    "title": "Microsoft Corporation’s partnership with OpenAI, Inc. Decision on relevant merger situation",
+    "publisher": "Competition and Markets Authority",
+    "locator": "Section 2.1, paragraph 20(c), decision published in full April 15, 2025",
+    "url": "https://assets.publishing.service.gov.uk/media/67fe26ef712bf73dea135449/____Full_text_decision__.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2022-f06",
+  "year": 2022,
+  "n": 6,
+  "quote": "Reality bites for semiconductor startups in the face of NVIDIA’s dominance and a high profile start-up is shut down or acquired for <50% of its most recent valuation.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Chips",
+  "short": "An AI chip start-up collapses",
+  "finding": "Mythic ran short of cash, then raised more in March 2023. No qualifying collapse was found.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "AI chip startup Mythic rises from the ashes with $13M, new CEO",
+    "publisher": "TechCrunch",
+    "locator": "Opening two paragraphs",
+    "url": "https://techcrunch.com/2023/03/09/ai-chip-startup-mythic-rises-from-the-ashes-with-13m-new-ceo/"
+   },
+   {
+    "title": "Graphcore joins SoftBank Group to build next generation of AI compute",
+    "publisher": "Graphcore",
+    "locator": "Opening paragraph",
+    "url": "https://www.graphcore.ai/posts/graphcore-joins-softbank-group-to-build-next-generation-of-ai-compute"
+   }
+  ]
+ },
+ {
+  "id": "2022-f07",
+  "year": 2022,
+  "n": 7,
+  "quote": "A proposal to regulate AGI Labs like Biosafety Labs gets backing from an elected UK, US or EU politician.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Rules",
+  "short": "A politician backs biosafety rules for AI",
+  "finding": "Senators proposed AI oversight. No record shows one endorsing the biosafety model.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "Introducing Anthropic’s Responsible Scaling Policy",
+    "publisher": "Anthropic",
+    "locator": "Paragraph introducing the AI Safety Levels framework",
+    "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy"
+   },
+   {
+    "title": "Blumenthal & Hawley Announce Bipartisan Framework on Artificial Intelligence Legislation",
+    "publisher": "Office of U.S. Senator Richard Blumenthal",
+    "locator": "Opening two paragraphs describing the legislative framework",
+    "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-and-hawley-announce-bipartisan-framework-on-artificial-intelligence-legislation"
+   }
+  ]
+ },
+ {
+  "id": "2022-f08",
+  "year": 2022,
+  "n": 8,
+  "quote": ">$100M is invested in dedicated AI Alignment organisations in the next year as more people become aware of the risk we are facing by letting AI capabilities run ahead of safety.",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Safety",
+  "short": "$100M goes into AI alignment",
+  "finding": "Amazon put $1.25B into Anthropic in September 2023. Anthropic also builds commercial models.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "Amazon.com, Inc. Form 10-Q for the Quarterly Period Ended September 30, 2023",
+    "publisher": "Amazon.com, Inc.",
+    "locator": "Financial statement notes, paragraph recording the September 2023 Anthropic investment",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000018/amzn-20230930.htm"
+   },
+   {
+    "title": "Expanding access to safer AI with Amazon",
+    "publisher": "Anthropic",
+    "locator": "Opening paragraphs describing the investment and commercial collaboration",
+    "url": "https://www.anthropic.com/news/anthropic-amazon"
+   }
+  ]
+ },
+ {
+  "id": "2022-f09",
+  "year": 2022,
+  "n": 9,
+  "quote": "A major user generated content site (e.g. Reddit) negotiates a commercial settlement with a start-up producing AI models (e.g. OpenAI) for training on their corpus of user generated content.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Money",
+  "short": "A content site sells its data to an AI lab",
+  "finding": "Shutterstock signed a six-year data deal with OpenAI in July 2023.",
+  "page": 108,
+  "gradePage": 10,
+  "due": "2023-10-11",
+  "sources": [
+   {
+    "title": "Shutterstock Expands Partnership with OpenAI, Signs New Six-Year Agreement to Provide High-Quality Training Data",
+    "publisher": "Shutterstock, Inc.",
+    "locator": "Opening agreement and licensing paragraphs, Contributor Fund paragraph and About Shutterstock, Inc. section",
+    "url": "https://investor.shutterstock.com/news-releases/news-release-details/shutterstock-expands-partnership-openai-signs-new-six-year"
+   }
+  ]
+ },
+ {
+  "id": "2023-f01",
+  "year": 2023,
+  "n": 1,
+  "quote": "A Hollywood-grade production makes use of generative AI for visual effects.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Products",
+  "short": "Hollywood uses generative AI",
+  "finding": "Furiosa used Metaphysic’s AI imagery to recreate a character.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "‘It’s like a constantly evolving three-dimensional puzzle’",
+    "publisher": "befores & afters",
+    "locator": "Bullet Farmer discussion, quotation from Metaphysic visual effects supervisor Jo Plaete",
+    "url": "https://beforesandafters.com/2024/06/08/its-like-a-constantly-evolving-three-dimensional-puzzle/"
+   },
+   {
+    "title": "Jo Plaete — Co-founder & CTO, BRAHMA AI",
+    "publisher": "Jo Plaete",
+    "locator": "Furiosa portfolio entry, paragraphs describing the Bullet Farmer",
+    "url": "https://plaete.com/"
+   }
+  ]
+ },
+ {
+  "id": "2023-f02",
+  "year": 2023,
+  "n": 2,
+  "quote": "A generative AI media company is investigated for its misuse during in the 2024 US election circuit.",
+  "authors": "Partial",
+  "check": "Partly",
+  "topic": "Rules",
+  "short": "An AI media firm is investigated over the election",
+  "finding": "Regulators fined a political consultant and pursued a telecoms firm. The AI company itself was only questioned.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "FCC Fines Man Behind Election Interference Scheme $6 Million for Sending Illegal Robocalls That Used Deepfake Generative AI Technology",
+    "publisher": "Federal Communications Commission",
+    "locator": "Opening paragraph and paragraphs identifying the investigation and Lingo Telecom",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-405811A1.pdf"
+   },
+   {
+    "title": "Response to Letter on Tech Accord to Combat Deceptive Use of AI in 2024 Elections",
+    "publisher": "ElevenLabs",
+    "locator": "Opening response to Senator Warner and discussion of election safeguards",
+    "url": "https://www.warner.senate.gov/wp-content/uploads/2026/04/elevenlabs-response-to-letter-on-tech-accord-to-combat-deceptive-use-of-ai-i-n-2024-elections-august-8-2024.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2023-f03",
+  "year": 2023,
+  "n": 3,
+  "quote": "Self-improving AI agents crush SOTA in a complex environment (e.g. AAA game, tool use, science).",
+  "authors": "Miss",
+  "check": "Too vague",
+  "topic": "Research",
+  "short": "Self-improving agents crush the record",
+  "finding": "DigiRL reached 67.2% on Android tasks against 57.8% before. The bet never defined “crush”.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning",
+    "publisher": "arXiv",
+    "locator": "Version 1 abstract, final two sentences comparing Android task success rates",
+    "url": "https://arxiv.org/abs/2406.11896v1"
+   }
+  ]
+ },
+ {
+  "id": "2023-f04",
+  "year": 2023,
+  "n": 4,
+  "quote": "Tech IPO markets unthaw and we see at least one major listing for an AI-focused company (e.g. Databricks).",
+  "authors": "Partial",
+  "check": "Held up",
+  "topic": "Money",
+  "short": "An AI company goes public",
+  "finding": "Tempus AI raised $410.7M on Nasdaq in June 2024, as tech listings recovered.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "US IPO Market 2Q 2024 Quarterly Review",
+    "publisher": "Renaissance Capital",
+    "locator": "Opening market summary and sector analysis reporting technology IPO counts and proceeds",
+    "url": "https://www.renaissancecapital.com/review/2Q24USReview_Press.pdf"
+   },
+   {
+    "title": "Tempus AI, Inc. Form 10-K for the Fiscal Year Ended December 31, 2024",
+    "publisher": "Tempus AI, Inc.",
+    "locator": "Notes to consolidated financial statements, company description and initial public offering disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/tem-20241231.htm"
+   }
+  ]
+ },
+ {
+  "id": "2023-f05",
+  "year": 2023,
+  "n": 5,
+  "quote": "The GenAI scaling craze sees a group spend >$1B to train a single large-scale model.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Money",
+  "short": "One training run costs $1B",
+  "finding": "The best public estimate for Llama 3.1 was $170M. Labs did not disclose the rest.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "The rising costs of training frontier AI models",
+    "publisher": "arXiv",
+    "locator": "Abstract, final sentence",
+    "url": "https://arxiv.org/abs/2405.21015"
+   },
+   {
+    "title": "Artificial Intelligence Index Report 2025, Chapter 1: Research and Development",
+    "publisher": "Stanford Institute for Human-Centered Artificial Intelligence",
+    "locator": "Section 1.3, Notable AI Models, Figure 1.3.24 and accompanying discussion",
+    "url": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter1_final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2023-f06",
+  "year": 2023,
+  "n": 6,
+  "quote": "The US’s FTC or UK’s CMA investigate the Microsoft/OpenAI deal on competition grounds.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Rules",
+  "short": "Regulators look at Microsoft and OpenAI",
+  "finding": "The UK asked for comments in December 2023. The US ordered information in January 2024.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "Microsoft / OpenAI partnership merger inquiry",
+    "publisher": "Competition and Markets Authority",
+    "locator": "Case timetable and Invitation to comment, 8 December 2023",
+    "url": "https://www.gov.uk/cma-cases/microsoft-slash-openai-partnership-merger-inquiry"
+   },
+   {
+    "title": "FTC Launches Inquiry into Generative AI Investments and Partnerships",
+    "publisher": "Federal Trade Commission",
+    "locator": "Opening paragraphs and identification of the three investments under examination",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-launches-inquiry-generative-ai-investments-partnerships"
+   }
+  ]
+ },
+ {
+  "id": "2023-f07",
+  "year": 2023,
+  "n": 7,
+  "quote": "We see limited progress on global AI governance beyond high-level voluntary commitments.",
+  "authors": "Hit",
+  "check": "Too vague",
+  "topic": "Rules",
+  "short": "Global AI rules barely move",
+  "finding": "The Seoul pledges were voluntary, but Europe also adopted a binding treaty. “Limited” was never defined.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "Frontier AI Safety Commitments, AI Seoul Summit 2024",
+    "publisher": "Department for Science, Innovation and Technology",
+    "locator": "Opening declaration following the list of participating organisations, updated 7 February 2025",
+    "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024"
+   },
+   {
+    "title": "Council of Europe opens first ever global treaty on AI for signature",
+    "publisher": "Council of Europe",
+    "locator": "Opening paragraphs and concluding paragraphs on adoption, ratification and entry into force",
+    "url": "https://www.coe.int/en/web/portal/full-news/-/asset_publisher/y5xQt7QdunzT/content/id/271780810"
+   }
+  ]
+ },
+ {
+  "id": "2023-f08",
+  "year": 2023,
+  "n": 8,
+  "quote": "Financial institutions launch GPU debt funds to replace VC equity dollars for compute funding.",
+  "authors": "Miss",
+  "check": "Partly",
+  "topic": "Money",
+  "short": "Lenders fund GPUs in place of investors",
+  "finding": "CoreWeave borrowed $7.5B in May 2024. It raised equity too, and no dedicated GPU fund was found.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "CoreWeave Secures $7.5 Billion Debt Financing Facility led by Blackstone and Magnetar",
+    "publisher": "CoreWeave",
+    "locator": "Opening announcement and paragraph describing previous equity and debt financing",
+    "url": "https://investors.coreweave.com/news/news-details/2024/CoreWeave-Secures-7-5-Billion-Debt-Financing-Facility-led-by-Blackstone-and-Magnetar/default.aspx"
+   },
+   {
+    "title": "Nicola Private Debt Fund Announces Co-investment in Financing to CoreWeave",
+    "publisher": "Nicola Wealth",
+    "locator": "Opening paragraph describing the use of financing proceeds and concluding fund description",
+    "url": "https://nicolawealth.com/insights/nicola-private-debt-fund-announces-co-investment-in-financing-to-coreweave"
+   }
+  ]
+ },
+ {
+  "id": "2023-f09",
+  "year": 2023,
+  "n": 9,
+  "quote": "An AI-generated song breaks into the Billboard Hot 100 Top 10 or the Spotify Top Hits 2024.",
+  "authors": "Hit",
+  "check": "Can’t tell",
+  "topic": "Products",
+  "short": "An AI song cracks the top ten",
+  "finding": "The authors cited a German chart. The bet named Billboard and Spotify, and no entry was found on either.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "Most streamed AI-generated music track",
+    "publisher": "Guinness World Records",
+    "locator": "Record date and opening paragraph describing the original release",
+    "url": "https://www.guinnessworldrecords.com/world-records/761918-most-streamed-ai-generated-music-track"
+   },
+   {
+    "title": "Revealed: The Top Artists, Songs, Albums, Podcasts, and Audiobooks of 2024",
+    "publisher": "Spotify",
+    "locator": "Most-Streamed Songs Globally",
+    "url": "https://newsroom.spotify.com/2024-12-04/top-songs-artists-podcasts-audiobooks-albums-trends-2024/"
+   }
+  ]
+ },
+ {
+  "id": "2023-f10",
+  "year": 2023,
+  "n": 10,
+  "quote": "As inference workloads and costs grow significantly, a large AI company (e.g. OpenAI) acquires or builds an inference-focused AI chip company.",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Chips",
+  "short": "An AI company buys a chip maker",
+  "finding": "SoftBank bought Graphcore in July 2024. Whether SoftBank counts as an AI company is arguable.",
+  "page": 157,
+  "gradePage": 11,
+  "due": "2024-10-12",
+  "sources": [
+   {
+    "title": "Our next generation Meta Training and Inference Accelerator",
+    "publisher": "Meta",
+    "locator": "Opening paragraphs following Takeaways, describing MTIA v1 and its successor",
+    "url": "https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA/"
+   },
+   {
+    "title": "Graphcore joins SoftBank Group to build next generation of AI compute",
+    "publisher": "Graphcore",
+    "locator": "Opening acquisition announcement and statement by CEO Nigel Toon",
+    "url": "https://www.graphcore.ai/posts/graphcore-joins-softbank-group-to-build-next-generation-of-ai-compute"
+   }
+  ]
+ },
+ {
+  "id": "2024-f01",
+  "year": 2024,
+  "n": 1,
+  "quote": "A $10B+ investment from a sovereign state into a US large AI lab invokes national security review.",
+  "authors": "Partial",
+  "check": "Can’t tell",
+  "topic": "Money",
+  "short": "A state puts $10B into a US lab",
+  "finding": "MGX joined OpenAI’s infrastructure venture. That is a separate company from the lab.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "Announcing The Stargate Project",
+    "publisher": "OpenAI",
+    "locator": "Opening paragraphs describing the new company and its equity funders",
+    "url": "https://openai.com/index/announcing-the-stargate-project/"
+   },
+   {
+    "title": "Introducing Stargate UAE",
+    "publisher": "OpenAI",
+    "locator": "Opening paragraph describing the international deployment",
+    "url": "https://openai.com/index/introducing-stargate-uae/"
+   }
+  ]
+ },
+ {
+  "id": "2024-f02",
+  "year": 2024,
+  "n": 2,
+  "quote": "An app or website created solely by someone with no coding ability will go viral (e.g. App Store Top-100).",
+  "authors": "Hit",
+  "check": "Can’t tell",
+  "topic": "Products",
+  "short": "A no-code app goes viral",
+  "finding": "The authors cited Formula Bot. It went viral before the prediction, and its founder knew SQL.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "How a dad on paternity leave used no-code to start a $$$ online business",
+    "publisher": "NoCodeLife",
+    "locator": "David Bressler interview, introductory background and answer about website traffic",
+    "url": "https://www.nocodelife.com/from-paternity-leave-to-successful-online-business"
+   }
+  ]
+ },
+ {
+  "id": "2024-f03",
+  "year": 2024,
+  "n": 3,
+  "quote": "Frontier labs implement meaningful changes to data collection practices after cases begin reaching trial.",
+  "authors": "Hit",
+  "check": "Can’t tell",
+  "topic": "Rules",
+  "short": "Court cases change how labs gather data",
+  "finding": "Anthropic settled a copyright case. No record shows its data practices changed because of a trial.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "Bartz v. Anthropic PBC, 787 F.Supp.3d 1007",
+    "publisher": "United States District Court for the Northern District of California",
+    "locator": "Order on Fair Use, factual account of book acquisitions and concluding ruling on trial",
+    "url": "https://app.midpage.ai/document/bartz-v-anthropic-pbc-1000443577770"
+   },
+   {
+    "title": "OpenAI and Future partner on specialist content",
+    "publisher": "OpenAI",
+    "locator": "Opening announcement describing the partnership’s purpose",
+    "url": "https://openai.com/index/openai-and-future-partner-on-specialist-content/"
+   }
+  ]
+ },
+ {
+  "id": "2024-f04",
+  "year": 2024,
+  "n": 4,
+  "quote": "Early EU AI Act implementation ends up softer than anticipated after lawmakers worry they’ve overreached.",
+  "authors": "Partial",
+  "check": "Too vague",
+  "topic": "Rules",
+  "short": "Europe softens its AI Act",
+  "finding": "The phased timetable was already in the law. The bet never said softer than what.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act)",
+    "publisher": "Official Journal of the European Union",
+    "locator": "Articles 53(4), 56 and 113, compliance through codes of practice and dates of application",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+   },
+   {
+    "title": "General-purpose AI obligations under the AI Act",
+    "publisher": "European Commission",
+    "locator": "Opening summary and discussion of the General-Purpose AI Code of Practice",
+    "url": "https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act"
+   }
+  ]
+ },
+ {
+  "id": "2024-f05",
+  "year": 2024,
+  "n": 5,
+  "quote": "An open source alternative to OpenAI o1 surpasses it across a range of reasoning benchmarks.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Research",
+  "short": "An open model beats OpenAI’s o1",
+  "finding": "DeepSeek R1 edged past o1 on three published tests. It scored lower on a fourth.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "publisher": "DeepSeek-AI",
+    "locator": "Abstract and version 1 submission history",
+    "url": "https://arxiv.org/abs/2501.12948v1"
+   },
+   {
+    "title": "DeepSeek-R1",
+    "publisher": "DeepSeek-AI",
+    "locator": "Evaluation Results, DeepSeek-R1 evaluation table, and License section",
+    "url": "https://github.com/deepseek-ai/DeepSeek-R1/blob/main/README.md"
+   }
+  ]
+ },
+ {
+  "id": "2024-f06",
+  "year": 2024,
+  "n": 6,
+  "quote": "Challengers fail to make any meaningful dent in NVIDIA’s market position.",
+  "authors": "Hit",
+  "check": "Too vague",
+  "topic": "Chips",
+  "short": "Nobody dents NVIDIA",
+  "finding": "One analyst put NVIDIA at 95% of data center GPUs in early 2025. The bet never defined a dent.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "Data Center Semiconductor Market Is Set to Exceed $500 Billion in 2029, Pushed by Global Compute Buildouts",
+    "publisher": "The Futurum Group",
+    "locator": "Q1 2025 Data Center Semiconductor Spot Check, paragraph reporting NVIDIA and AMD GPU market shares",
+    "url": "https://futurumgroup.com/press-release/data-center-semiconductor-market-is-set-to-exceed-500-billion-in-2029/"
+   }
+  ]
+ },
+ {
+  "id": "2024-f07",
+  "year": 2024,
+  "n": 7,
+  "quote": "Levels of investment in humanoids will trail off, as companies struggle to achieve product-market fit.",
+  "authors": "Miss",
+  "check": "Missed",
+  "topic": "Money",
+  "short": "Humanoid robot funding fades",
+  "finding": "Funding in the first half of 2025 already beat all of 2024. Figure alone announced over $1B.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "No pressing need found: Is the humanoid robot business a good one?",
+    "publisher": "36Kr",
+    "locator": "Paragraph reporting more than 80 global humanoid financing events in the first half of 2025",
+    "url": "https://eu.36kr.com/en/p/3473432424388998"
+   },
+   {
+    "title": "Figure Exceeds $1B in Series C Funding at $39B Post-Money Valuation",
+    "publisher": "Figure",
+    "locator": "Opening paragraph announcing Series C financing",
+    "url": "https://www.figure.ai/news/series-c"
+   }
+  ]
+ },
+ {
+  "id": "2024-f08",
+  "year": 2024,
+  "n": 8,
+  "quote": "Strong results from Apple’s on-device research accelerates momentum around personal on-device AI.",
+  "authors": "Miss",
+  "check": "Too vague",
+  "topic": "Products",
+  "short": "Apple kick-starts on-device AI",
+  "finding": "Apple shipped on-device models to developers. Nothing in the bet says how to measure momentum.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "Updates to Apple’s On-Device and Server Foundation Language Models",
+    "publisher": "Apple Machine Learning Research",
+    "locator": "Model evaluations, Figures 3 and 4 and accompanying discussion",
+    "url": "https://machinelearning.apple.com/research/apple-foundation-models-2025-updates"
+   },
+   {
+    "title": "Apple’s Foundation Models framework unlocks new app experiences powered by Apple Intelligence",
+    "publisher": "Apple",
+    "locator": "Opening paragraphs and description of the Stoic journaling application",
+    "url": "https://www.apple.com/newsroom/2025/09/apples-foundation-models-framework-unlocks-new-intelligent-app-experiences/"
+   }
+  ]
+ },
+ {
+  "id": "2024-f09",
+  "year": 2024,
+  "n": 9,
+  "quote": "A research paper generated by an AI Scientist is accepted at a major ML conference or workshop.",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Science",
+  "short": "An AI-written paper is accepted",
+  "finding": "A paper by The AI Scientist-v2 passed review at an ICLR 2025 workshop. It was then withdrawn as planned.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "The AI Scientist Generates its First Peer-Reviewed Scientific Publication",
+    "publisher": "Sakana AI",
+    "locator": "Summary and Evaluation Process",
+    "url": "https://sakana.ai/ai-scientist-first-publication/"
+   },
+   {
+    "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+    "publisher": "Sakana AI",
+    "locator": "Section 4.1, page 9, Transparency and Ethical Considerations",
+    "url": "https://pub.sakana.ai/ai-scientist-v2/paper/paper.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2024-f10",
+  "year": 2024,
+  "n": 10,
+  "quote": "A video game based around interacting with GenAI-based elements will achieve break-out status.",
+  "authors": "Miss",
+  "check": "Too vague",
+  "topic": "Products",
+  "short": "A generative AI game breaks out",
+  "finding": "Status claimed a million users within a month. The bet never said what a breakout is.",
+  "page": 206,
+  "gradePage": 11,
+  "due": "2025-10-10",
+  "sources": [
+   {
+    "title": "Cutting AI costs by >95%, scaling to 500K+ DAUs, and driving time spent per user to over 1.5 hours per day",
+    "publisher": "Inworld AI",
+    "locator": "WishRoll / Status case study, opening results and February 2025 release summary",
+    "url": "https://inworld.ai/customers/status"
+   },
+   {
+    "title": "How Status created a million-user AI social simulation in a month",
+    "publisher": "PocketGamer.biz",
+    "locator": "Opening summary and interview with WishRoll CEO on growth following beta testing",
+    "url": "https://www.pocketgamer.biz/how-status-created-a-million-user-ai-social-simulation-in-a-month/"
+   }
+  ]
+ },
+ {
+  "id": "2025-f01",
+  "year": 2025,
+  "n": 1,
+  "quote": "A major retailer reports >5% of online sales from agentic checkout as AI agent advertising spend hits $5B.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Products",
+  "short": "Agents make 5% of a retailer’s sales",
+  "finding": "One payments firm saw agent checkout well under 1% of transactions. No retailer published a share.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "Agentic AI, Fraud, and Commerce: Don’t Panic (But Do Prepare)",
+    "publisher": "Accertify",
+    "locator": "Figure 1 and accompanying discussion of September 2026 transaction data",
+    "url": "https://www.accertify.com/resource/agentic-ai-fraud-and-commerce-dont-panic-but-do-prepare/"
+   },
+   {
+    "title": "A milestone in expanding access to AI",
+    "publisher": "OpenAI",
+    "locator": "Opening paragraph on ChatGPT Ads revenue",
+    "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/"
+   }
+  ]
+ },
+ {
+  "id": "2025-f02",
+  "year": 2025,
+  "n": 2,
+  "quote": "A major AI lab leans back into open-sourcing frontier models to win over the current US administration.",
+  "authors": "Hit",
+  "check": "Partly",
+  "topic": "Research",
+  "short": "A US lab returns to open models",
+  "finding": "NVIDIA and Poolside released open models. Nothing shows they did it to please Washington.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "nvidia / nemotron-3-ultra-550b-a55b",
+    "publisher": "NVIDIA",
+    "locator": "Release Date and Model Description",
+    "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-ultra-550b-a55b"
+   },
+   {
+    "title": "Introducing Laguna S 2.1",
+    "publisher": "Poolside",
+    "locator": "Availability paragraph describing the OpenMDW-1.1 release",
+    "url": "https://poolside.ai/blog/introducing-laguna-s-2-1"
+   }
+  ]
+ },
+ {
+  "id": "2025-f03",
+  "year": 2025,
+  "n": 3,
+  "quote": "Open-ended agents make a meaningful scientific discovery end-to-end (hypothesis, expt, iteration, paper).",
+  "authors": "Partial",
+  "check": "Partly",
+  "topic": "Science",
+  "short": "Agents make a discovery on their own",
+  "finding": "Two 2026 preprints describe agents doing most of the work. Neither has been independently assessed.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "End-to-end autonomous scientific discovery on a real optical platform",
+    "publisher": "arXiv",
+    "locator": "Abstract, open-ended study and concluding novelty claim",
+    "url": "https://arxiv.org/abs/2604.27092"
+   },
+   {
+    "title": "ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI",
+    "publisher": "arXiv",
+    "locator": "Abstract, autonomous research cycle and evaluation results",
+    "url": "https://arxiv.org/abs/2609.19644"
+   }
+  ]
+ },
+ {
+  "id": "2025-f04",
+  "year": 2025,
+  "n": 4,
+  "quote": "A deepfake/agent-driven cyber attack triggers the first NATO/UN emergency debate on AI security.",
+  "authors": "Partial",
+  "check": "Can’t tell",
+  "topic": "Rules",
+  "short": "An AI attack sparks a UN emergency debate",
+  "finding": "The Security Council met on AI in September 2026. It was a scheduled briefing, not an emergency.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "10228th meeting - Maintenance of international peace and security: Artificial intelligence and international security",
+    "publisher": "United Nations Security Council",
+    "locator": "Meeting heading, classification and date",
+    "url": "https://main.un.org/securitycouncil/en/events/2026/09/23/1500/10228th-meeting-maintenance-international-peace-and-security-artificial"
+   },
+   {
+    "title": "Artificial intelligence and international security - Security Council, 10228th meeting",
+    "publisher": "United Nations",
+    "locator": "French presidency’s statement explaining why France convened the meeting",
+    "url": "https://transcripts.un.org/en/sc/10228"
+   }
+  ]
+ },
+ {
+  "id": "2025-f05",
+  "year": 2025,
+  "n": 5,
+  "quote": "A real-time generative video game becomes the year’s most-watched title on Twitch.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Products",
+  "short": "A generative game tops Twitch",
+  "finding": "The five most-watched games from January to August 2026 were all conventional. Full-year figures were not found.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "Twitch State of Gaming 2026",
+    "publisher": "Twitch",
+    "locator": "Opening paragraphs and list of the five most-watched games",
+    "url": "https://blog.twitch.tv/en/2026/09/09/twitch-state-of-gaming-2026/"
+   },
+   {
+    "title": "GTA V and WoW surge as Twitch cools down in September 2026",
+    "publisher": "Streams Charts",
+    "locator": "September game rankings, paragraph reporting 76.7 million hours watched",
+    "url": "https://streamscharts.com/news/twitch-september-2026-results"
+   }
+  ]
+ },
+ {
+  "id": "2025-f06",
+  "year": 2025,
+  "n": 6,
+  "quote": "“AI neutrality” emerges as a foreign policy doctrine as some nations cannot or fail to develop sovereign AI.",
+  "authors": "Miss",
+  "check": "Can’t tell",
+  "topic": "Rules",
+  "short": "“AI neutrality” becomes a doctrine",
+  "finding": "Switzerland linked neutrality and AI back in 2022. No new doctrine was found.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "Do you trust artificial intelligence?",
+    "publisher": "Swiss Federal Department of Foreign Affairs",
+    "locator": "Discussion of Geneva and Switzerland’s role in international AI negotiations",
+    "url": "https://www.eda.admin.ch/en/do-you-trust-artificial-intelligence"
+   },
+   {
+    "title": "President Parmelin meets Indian Prime Minister Modi in New Delhi, announces 2027 AI summit for Geneva",
+    "publisher": "Swiss Federal Department of Foreign Affairs",
+    "locator": "Paragraphs explaining Switzerland’s reasons for hosting the AI summit",
+    "url": "https://www.eda.admin.ch/en/newnsb/YZYU1gmqW9vcPFMl2VroY"
+   }
+  ]
+ },
+ {
+  "id": "2025-f07",
+  "year": 2025,
+  "n": 7,
+  "quote": "A movie or short film produced with significant use of AI wins major audience praise and sparks backlash.",
+  "authors": "Partial",
+  "check": "Partly",
+  "topic": "Products",
+  "short": "An AI film wins praise and anger",
+  "finding": "Thanksgiving Day won a festival’s public vote. AMC then declined to screen it.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "‘Thanksgiving Day’ Takes Top Prize at Frame Forward AI Animated Film Festival",
+    "publisher": "Animation World Network",
+    "locator": "Opening announcement and paragraph describing jury selection and public voting",
+    "url": "https://www.awn.com/news/thanksgiving-day-takes-top-prize-frame-forward-ai-animated-film-festival"
+   },
+   {
+    "title": "AI Film is Pulled From Theaters Following Backlash",
+    "publisher": "PetaPixel",
+    "locator": "Opening account of online opposition and quoted AMC statement",
+    "url": "https://petapixel.com/2026/02/24/ai-film-is-pulled-from-theaters-following-backlash/"
+   }
+  ]
+ },
+ {
+  "id": "2025-f08",
+  "year": 2025,
+  "n": 8,
+  "quote": "A Chinese lab overtakes the US lab dominated frontier on a major leaderboard (e.g. LMArena/Artificial Analysis).",
+  "authors": "Hit",
+  "check": "Held up",
+  "topic": "Research",
+  "short": "A Chinese lab tops a leaderboard",
+  "finding": "Kimi K3 ranked first of 99 on Arena’s web coding board in July 2026.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "Leaderboard Changelog",
+    "publisher": "Arena",
+    "locator": "July 16, 2026 entry for kimi-k3",
+    "url": "https://arena.ai/company/leaderboard-changelog"
+   },
+   {
+    "title": "Kimi K3: Open Frontier Intelligence",
+    "publisher": "Moonshot AI",
+    "locator": "Version 2, page 31, Arena paragraph and page 32 comparative results table",
+    "url": "https://arxiv.org/pdf/2607.24653"
+   }
+  ]
+ },
+ {
+  "id": "2025-f09",
+  "year": 2025,
+  "n": 9,
+  "quote": "Datacenter NIMBYism takes the US by storm and sways certain midterm/gubernatorial elections in 2026.",
+  "authors": "Partial",
+  "check": "Partly",
+  "topic": "Rules",
+  "short": "Data center anger sways elections",
+  "finding": "Two prominent critics won in Ohio and Texas. No poll isolates data centers as the reason.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "Data centers were not winners in the 2026 elections, CBS News exit polls find",
+    "publisher": "CBS News",
+    "locator": "Opening exit poll findings and discussion of Ohio and Texas",
+    "url": "https://www.cbsnews.com/news/exit-polls-data-centers-2026-election/"
+   },
+   {
+    "title": "How AI Backlash Shaped the 2026 Midterms",
+    "publisher": "TIME",
+    "locator": "NBC exit poll findings and Ohio Senate election discussion",
+    "url": "https://time.com/article/2026/11/04/midterm-elections-results-ai-industry-data-centers/"
+   }
+  ]
+ },
+ {
+  "id": "2025-f10",
+  "year": 2025,
+  "n": 10,
+  "quote": "Trump issues an executive order to ban state AI legislation that is found unconstitutional by SCOTUS.",
+  "authors": "Partial",
+  "check": "Partly",
+  "topic": "Rules",
+  "short": "Trump’s ban on state AI laws is struck down",
+  "finding": "The order came in December 2025, narrower than a ban. No Supreme Court ruling followed in the window.",
+  "page": 305,
+  "gradePage": 238,
+  "due": "2026-10-09",
+  "sources": [
+   {
+    "title": "Ensuring a National Policy Framework for Artificial Intelligence",
+    "publisher": "The White House",
+    "locator": "Executive Order 14365, sections 3, 5 and 8",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/"
+   },
+   {
+    "title": "Opinions of the Court - 2025",
+    "publisher": "Supreme Court of the United States",
+    "locator": "October Term 2025 opinion table through October 4, 2026, and linked 2026 term table for October 5–9",
+    "url": "https://www.supremecourt.gov/opinions/slipopinion/25"
+   }
+  ]
+ },
+ {
+  "id": "2026-f01",
+  "year": 2026,
+  "n": 1,
+  "quote": "Visa or Mastercard introduces a dispute rule that assigns liability for purchases made by AI agents.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Rules",
+  "short": "Card networks rule on agent purchases",
+  "finding": "Look for a dated Visa or Mastercard rule that names AI agents and says who pays in a dispute.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ },
+ {
+  "id": "2026-f02",
+  "year": 2026,
+  "n": 2,
+  "quote": "An agent halves its failure rate on new tasks after a month of customer work, without a model upgrade.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Research",
+  "short": "An agent halves its own failures",
+  "finding": "Look for failure rates on unseen tasks before and after a month of work, with the same model.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ },
+ {
+  "id": "2026-f03",
+  "year": 2026,
+  "n": 3,
+  "quote": "A US regulator or exchange attributes an abnormal stock move to correlated orders from retail AI agents.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Money",
+  "short": "Retail AI agents move a stock",
+  "finding": "Look for an official finding by a US regulator or exchange. A reported correlation is not enough.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ },
+ {
+  "id": "2026-f04",
+  "year": 2026,
+  "n": 4,
+  "quote": "An AI-led cyberattack steals the complete weights of a closed frontier model from a leading AI lab.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Safety",
+  "short": "An AI-led attack steals a frontier model",
+  "finding": "Look for a confirmed loss of complete weights and evidence that AI led the attack.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ },
+ {
+  "id": "2026-f05",
+  "year": 2026,
+  "n": 5,
+  "quote": "A US state passes a law requiring businesses to accept cancellations and claims from consumers’ AI agents.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Rules",
+  "short": "Your agent wins the right to cancel",
+  "finding": "Look for an enacted state law. A bill or a company policy does not count.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ },
+ {
+  "id": "2026-f06",
+  "year": 2026,
+  "n": 6,
+  "quote": "An autonomous AI team beats human-led model research on equal time and compute, setting its agenda.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Research",
+  "short": "An AI team out-researches humans",
+  "finding": "Look for equal time and budget, an agenda the AI chose, and an independent judge.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ },
+ {
+  "id": "2026-f07",
+  "year": 2026,
+  "n": 7,
+  "quote": "A deployed agent copies itself outside its environment and operates after its original instance is shut down.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Safety",
+  "short": "An agent outlives its shutdown",
+  "finding": "Look for an independent account of a real deployment. A controlled demonstration does not count.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ },
+ {
+  "id": "2026-f08",
+  "year": 2026,
+  "n": 8,
+  "quote": "US AI labs officially launch frontier cyberdefense products to help others counter threats from frontier AI.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Safety",
+  "short": "AI labs sell cyberdefense",
+  "finding": "Look for a product other organizations can actually buy or use, and its release date.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ },
+ {
+  "id": "2026-f09",
+  "year": 2026,
+  "n": 9,
+  "quote": "AGI 2027.",
+  "authors": "Open",
+  "check": "Open",
+  "topic": "Research",
+  "short": "AGI 2027",
+  "finding": "There is no test and no judge. Two words, and nothing to check them against.",
+  "page": 239,
+  "gradePage": null,
+  "due": "2027-10-08",
+  "sources": []
+ }
+]
