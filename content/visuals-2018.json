@@ -422,6 +422,50 @@
   "file": "joy-buolamwini-2018.webp"
  },
  {
+  "id": "demis-hassabis-2018",
+  "type": "photo",
+  "width": 576,
+  "height": 864,
+  "story_section": "What the report could not see",
+  "title": "Demis Hassabis, DeepMind’s co-founder and chief executive",
+  "caption": "Demis Hassabis, DeepMind’s co-founder and chief executive, 2018.",
+  "alt": "Demis Hassabis, DeepMind’s co-founder and chief executive",
+  "label": "Photo",
+  "credit": "Duncan Hull",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis_Royal_Society.jpg"
+   }
+  ],
+  "file": "demis-hassabis-2018.webp"
+ },
+ {
+  "id": "diabetic-retinopathy",
+  "type": "photo",
+  "width": 1000,
+  "height": 655,
+  "story_section": "One machine, one job",
+  "title": "The back of an eye damaged by diabetes",
+  "caption": "The back of an eye damaged by diabetes.",
+  "alt": "The back of an eye damaged by diabetes",
+  "label": "Photo",
+  "credit": "National Eye Institute, US National Institutes of Health",
+  "license": "Public domain",
+  "license_url": null,
+  "changes": "Resized and compressed",
+  "sources": [
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Fundus_Proliferative_retinopathy_EDA01.JPG"
+   }
+  ],
+  "file": "diabetic-retinopathy.webp"
+ },
+ {
   "id": "google-tpu-v3",
   "type": "photo",
   "width": 1400,

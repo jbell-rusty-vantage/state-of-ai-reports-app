@@ -4,7 +4,7 @@ import type { Visual } from "@/lib/types";
 export default function Picture({ v, base }: { v: Visual; base: string }) {
   const own = v.type !== "photo";
   return (
-    <figure className={own ? "scene" : "photo"}>
+    <figure className={own ? "scene" : v.height > v.width ? "photo tall" : "photo"}>
       {/\.(mp4|webm)$/.test(v.file)
         ? <Loop src={base + v.file} poster={v.poster && base + v.poster} width={v.width} height={v.height} label={v.alt} />
         : <img src={base + v.file} width={v.width} height={v.height} alt={v.alt} loading="lazy" />}
