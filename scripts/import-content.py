@@ -106,7 +106,7 @@ save("2022-commentary.json", dict(
 v = load(VIS / "visuals.json"); items = []
 (PUB / f"visuals/{v['year']}").mkdir(parents=True, exist_ok=True)
 for i in v["items"]:
-    shutil.copy(VIS / i["file"], PUB / f"visuals/{v['year']}/{i['file']}")
+    for f in filter(None, (i["file"], i.get("poster"))): shutil.copy(VIS / f, PUB / f"visuals/{v['year']}/{f}")
     items.append({k: (curl(x) if k in ("title", "caption", "alt", "credit", "story_section") else x) for k, x in i.items() if k not in ("bytes", "sha256")})
 save(f"visuals-{v['year']}.json", items)
 print("years", len(YEARS), "predictions", len(preds), "visuals", len(items), "slides", sum(len(s["entries"]) for s in segs))

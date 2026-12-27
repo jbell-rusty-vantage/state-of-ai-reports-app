@@ -21,7 +21,7 @@ export default function Story({ d }: { d: Year }) {
         <div className="story">
           {d.sections.map((s, i) => {
             const chart = CHARTS[d.year]?.[i], here = all.filter((v) => v.story_section === s.heading);
-            const photos = here.filter((v) => v.type === "photo"), scenes = here.filter((v) => v.type !== "photo"), side = chart ? (photos.length === 1 ? 1 : 0) : 2;
+            const photos = here.filter((v) => v.type === "photo"), scenes = here.filter((v) => v.type !== "photo" && !here.some((x) => x.id === `${v.id}-loop`)), side = chart ? (photos.length === 1 ? 1 : 0) : 2;
             const reads2018 = d.year === 2018;
             return (
               <div className="part" key={s.heading}>

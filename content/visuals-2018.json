@@ -210,6 +210,65 @@
   "file": "transformer-out.webp"
  },
  {
+  "type": "scene",
+  "width": 2000,
+  "height": 1125,
+  "id": "alphafold",
+  "story_section": "What the report could not see",
+  "title": "From a chain to a shape",
+  "caption": "AlphaFold’s networks predicted how far apart each pair of a protein’s building blocks would sit, then searched for a shape to match. This is a real contest protein, 41 blocks long, drawn from its laboratory structure, not from AlphaFold’s own prediction.",
+  "alt": "A chain of beads on the left, a square grid of colored tiles in the middle, and the same chain folded into a compact ribbon on the right",
+  "sources": [
+   {
+    "label": "DeepMind, AlphaFold: Using AI for scientific discovery, December 2018",
+    "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery/"
+   },
+   {
+    "label": "Protein Data Bank, entry 5W9F (contest target T0955)",
+    "url": "https://www.rcsb.org/structure/5W9F"
+   },
+   {
+    "label": "Science, 6 December 2018",
+    "url": "https://www.science.org/content/article/google-s-deepmind-aces-protein-folding"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "alphafold.webp"
+ },
+ {
+  "type": "loop",
+  "width": 1280,
+  "height": 720,
+  "poster": "alphafold-loop-poster.webp",
+  "id": "alphafold-loop",
+  "story_section": "What the report could not see",
+  "title": "A protein finds its shape",
+  "caption": "A chain of 41 building blocks folds into its laboratory-measured shape. The path it takes here is an animation, not a simulation.",
+  "alt": "A chain of beads curling up into a compact folded shape",
+  "sources": [
+   {
+    "label": "DeepMind, AlphaFold: Using AI for scientific discovery, December 2018",
+    "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery/"
+   },
+   {
+    "label": "Protein Data Bank, entry 5W9F (contest target T0955)",
+    "url": "https://www.rcsb.org/structure/5W9F"
+   },
+   {
+    "label": "Science, 6 December 2018",
+    "url": "https://www.science.org/content/article/google-s-deepmind-aces-protein-folding"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "alphafold-loop.mp4"
+ },
+ {
   "id": "uber-volvo-2017",
   "type": "photo",
   "width": 1400,

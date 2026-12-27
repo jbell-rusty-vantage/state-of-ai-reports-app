@@ -5,7 +5,7 @@ export default function Picture({ v, base }: { v: Visual; base: string }) {
   return (
     <figure className={own ? "scene" : "photo"}>
       {/\.(mp4|webm)$/.test(v.file)
-        ? <video src={base + v.file} width={v.width} height={v.height} muted loop playsInline controls preload="metadata" aria-label={v.alt} />
+        ? <video src={base + v.file} poster={v.poster && base + v.poster} width={v.width} height={v.height} muted loop playsInline controls preload="metadata" aria-label={v.alt} />
         : <img src={base + v.file} width={v.width} height={v.height} alt={v.alt} loading="lazy" />}
       <figcaption>
         <b>{v.title}</b>{own && <> {v.caption}</>}
