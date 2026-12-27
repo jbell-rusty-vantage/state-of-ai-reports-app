@@ -1,5 +1,5 @@
 import { getVisuals, shortDate } from "@/lib/data";
-import type { Ref, Year } from "@/lib/types";
+import type { Ref, Visual, Year } from "@/lib/types";
 import { CHARTS, Figure, Progression } from "./Charts";
 import Cite from "./Cite";
 import Crash from "./Crash";
@@ -13,6 +13,12 @@ function Text({ t, refs }: { t: string; refs: Ref[] }) {
   })}</>;
 }
 
+/** A still and its loop sit side by side. When they share a title they show the same thing, so the loop is enough. */
+function sceneGroups(here: Visual[]): Visual[][] {
+  const own = here.filter((v) => v.type !== "photo"), loopOf = (v: Visual) => own.find((x) => x.id === `${v.id}-loop`);
+  return own.filter((v) => !own.some((x) => loopOf(x) === v)).map((v) => { const l = loopOf(v); return !l ? [v] : l.title === v.title ? [l] : [v, l]; });
+}
+
 export default function Story({ d }: { d: Year }) {
   const all = getVisuals(d.year), base = `/visuals/${d.year}/`, walk = all.filter((v) => v.story_section === "transformer");
   return (
@@ -21,7 +27,7 @@ export default function Story({ d }: { d: Year }) {
         <div className="story">
           {d.sections.map((s, i) => {
             const chart = CHARTS[d.year]?.[i], here = all.filter((v) => v.story_section === s.heading);
-            const photos = here.filter((v) => v.type === "photo"), scenes = here.filter((v) => v.type !== "photo" && !here.some((x) => x.id === `${v.id}-loop`)), side = chart ? (photos.length === 1 ? 1 : 0) : 2;
+            const photos = here.filter((v) => v.type === "photo"), scenes = sceneGroups(here), side = chart ? (photos.length === 1 ? 1 : 0) : 2;
             const reads2018 = d.year === 2018;
             return (
               <div className="part" key={s.heading}>
@@ -32,7 +38,7 @@ export default function Story({ d }: { d: Year }) {
                 </div>
                 <div className="text">{s.paragraphs.map((p, j) => <p key={j}><Text t={p} refs={d.refs} /></p>)}</div>
                 {photos.length > side && <div className="strip">{photos.slice(side).map((v) => <Picture key={v.id} v={v} base={base} />)}</div>}
-                {scenes.map((v) => <div className="wide" key={v.id}><Picture v={v} base={base} /></div>)}
+                {scenes.map((g) => <div className={g.length > 1 ? "wide two" : "wide"} key={g[0].id}>{g.map((v) => <Picture key={v.id} v={v} base={base} />)}</div>)}
                 {reads2018 && i === 0 && <Crash />}
                 {reads2018 && i === 3 && <Progression />}
                 {s.heading === "What the report could not see" && walk.length > 0 && <Walkthrough steps={walk} base={base} />}

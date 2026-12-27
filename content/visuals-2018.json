@@ -216,8 +216,8 @@
   "id": "alphafold",
   "story_section": "What the report could not see",
   "title": "From a chain to a shape",
-  "caption": "AlphaFold’s networks predicted how far apart each pair of a protein’s building blocks would sit, then searched for a shape to match. This is a real contest protein, 41 blocks long, drawn from its laboratory structure, not from AlphaFold’s own prediction.",
-  "alt": "A chain of beads on the left, a square grid of colored tiles in the middle, and the same chain folded into a compact ribbon on the right",
+  "caption": "AlphaFold’s networks predicted how far apart each pair of a protein’s building blocks would sit, then searched for a shape to match. In the grid, darker, taller tiles mark pairs that sit close together. This is a real contest protein, 41 blocks long, drawn from its laboratory structure, not from AlphaFold’s own prediction.",
+  "alt": "A chain of beads on the left, a square grid of colored tiles in the middle, and the same beads folded into a compact shape on the right",
   "sources": [
    {
     "label": "DeepMind, AlphaFold: Using AI for scientific discovery, December 2018",
@@ -267,6 +267,71 @@
   "license": "Own work",
   "license_url": null,
   "file": "alphafold-loop.mp4"
+ },
+ {
+  "type": "scene",
+  "width": 2000,
+  "height": 1125,
+  "id": "waymo-one",
+  "story_section": "The cars kept coming",
+  "title": "A taxi that drives itself, with someone watching",
+  "caption": "Waymo One opened around Phoenix in December 2018, for invited riders and with trained drivers aboard. The rings stand for the car’s sensors sweeping the road.",
+  "alt": "A small white minivan with roof sensors on a desert road among cacti, with blue rings spreading around it",
+  "sources": [
+   {
+    "label": "Waymo, Riding with Waymo One today, 5 December 2018",
+    "url": "https://waymo.com/blog/2018/12/riding-with-waymo-one-today/"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "waymo-one.webp"
+ },
+ {
+  "type": "loop",
+  "width": 1280,
+  "height": 720,
+  "poster": "waymo-one-loop-poster.webp",
+  "id": "waymo-one-loop",
+  "story_section": "The cars kept coming",
+  "title": "A taxi that drives itself, with someone watching",
+  "caption": "Waymo One opened around Phoenix in December 2018, for invited riders and with trained drivers aboard. The rings stand for the car’s sensors sweeping the road.",
+  "alt": "A small white minivan driving along a desert road while blue rings spread around it",
+  "sources": [
+   {
+    "label": "Waymo, Riding with Waymo One today, 5 December 2018",
+    "url": "https://waymo.com/blog/2018/12/riding-with-waymo-one-today/"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "waymo-one-loop.mp4"
+ },
+ {
+  "type": "loop",
+  "width": 1280,
+  "height": 720,
+  "poster": "eight-chips-loop-poster.webp",
+  "id": "eight-chips-loop",
+  "story_section": "What the report could not see",
+  "title": "Eight chips, reading",
+  "caption": "Words go in, eight chips work, and the next word comes out.",
+  "alt": "Blocks sliding into a tray of eight chips whose centers light up in turn, and an orange block coming out",
+  "sources": [
+   {
+    "label": "OpenAI, Improving language understanding with unsupervised learning, 11 June 2018",
+    "url": "https://openai.com/index/language-unsupervised/"
+   }
+  ],
+  "label": "Illustration",
+  "credit": "Original 3D illustration made in Blender for this project",
+  "license": "Own work",
+  "license_url": null,
+  "file": "eight-chips-loop.mp4"
  },
  {
   "id": "uber-volvo-2017",
