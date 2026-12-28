@@ -36,12 +36,18 @@ def plain(t):
 db = sqlite3.connect((SRC / "source/History/Data/history.sqlite").resolve().as_uri() + "?mode=ro", uri=True)
 ledger = {f["id"]: f for f in load(SRC / "source/History/Data/forecast-ledger.json")}
 
+# Verdicts that rest on estimates or reported figures. Readers see this note beside the verdict.
+UNCERTAIN = {
+    "2022-f06": "The price and the valuation come from press and market-data reports, and no public filing confirms them. Nothing shows that NVIDIA’s dominance caused the sale.",
+    "2023-f05": "It rests on outside estimates, which leave out the cost of experiments. In June 2024 Anthropic’s chief executive said some models then in training cost “more like a billion,” without naming any.",
+}
+
 # Predictions
 preds = []
 for p in load(SRC / "design/predictions.json"):
     f = ledger[p["i"]]
     preds.append(dict(id=p["i"], year=p["y"], n=p["n"], quote=curl(p["q"]), authors=p["a"], check=p["b"],
-        topic=p["t"], short=curl(p["h"]), finding=curl(p["x"]), page=p["p"], gradePage=p["r"], due=f["anniversary"],
+        topic=p["t"], short=curl(p["h"]), finding=curl(p["x"]), page=p["p"], gradePage=p["r"], uncertain=UNCERTAIN.get(p["i"]), due=f["anniversary"],
         sources=[dict(title=curl(s["title"]), publisher=s["publisher"], locator=s["locator"], url=s["url"]) for s in f["sources"]]))
 save("predictions.json", preds)
 

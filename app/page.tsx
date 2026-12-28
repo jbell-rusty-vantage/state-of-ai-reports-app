@@ -22,7 +22,7 @@ export default function Home() {
         <h2>Nine years, {predictions.length} predictions</h2>
         <p>Pick a year. Each square is one prediction, and it takes its color once you have guessed.</p>
         <HomeWall years={YEARS.map((y) => ({ year: y, title: getYear(y).title }))}
-          tiles={predictions.map(({ id, year, n, short, check }) => ({ id, year, n, short, check }))} />
+          tiles={predictions.map(({ id, year, n, short, check, uncertain }) => ({ id, year, n, short, check, uncertain }))} />
       </section>
       <section id="score">
         <h2>The authors count {hits.length} hits. We can confirm {split[0].n}.</h2>
@@ -31,7 +31,7 @@ export default function Home() {
           {split.flatMap((s) => Array.from({ length: s.n }, (_, i) => <i key={s.v + i} className={TONE[s.v]} />))}
         </div>
         <ul className="leg">{split.map((s) => <li key={s.v}><i className={TONE[s.v]} />{s.v} <b>{s.n}</b></li>)}</ul>
-        <p className="fn">“Can’t tell” means the public record doesn’t settle it either way. Some of these verdicts are being looked at again. <Link href="/credits#check">How we check</Link></p>
+        <p className="fn">“Can’t tell” means the public record doesn’t settle it either way. <Link href="/credits#check">How we check</Link></p>
       </section>
     </>
   );

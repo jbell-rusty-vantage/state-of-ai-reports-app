@@ -12,9 +12,10 @@ export default function Credits() {
         <p>We take the exact words of each prediction and ask whether the public record shows they came true within twelve months. The authors’ own grade is always shown beside ours.</p>
         <dl className="defs">
           <div><dt>Held up</dt><dd>A source shows it happened, in time.</dd></div><div><dt>Partly</dt><dd>Some of the wording came true, and some didn’t.</dd></div>
-          <div><dt>Missed</dt><dd>A source shows it didn’t happen.</dd></div><div><dt>Can’t tell</dt><dd>The public record doesn’t settle it.</dd></div>
+          <div><dt>Missed</dt><dd>The evidence shows it didn’t happen, or points clearly that way.</dd></div><div><dt>Can’t tell</dt><dd>The public record doesn’t settle it.</dd></div>
           <div><dt>Too vague</dt><dd>The wording gives nothing to measure.</dd></div>
         </dl>
+        <p>When a verdict rests on estimates or reported figures, we mark it uncertain and say why.</p>
         <p>The stories, checks and commentary were drafted with AI and linked to their sources. A person has not finished reviewing them.</p></section>
       <section><h2>The reports</h2><p>Quoted text, slide headlines and slide images come from the State of AI Reports, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We corrected line breaks and letter spacing in quoted text. The authors have not endorsed this site.</p>
         <ul className="refs">{YEARS.map((y) => { const r = getYear(y).report; return <li key={y}><a href={`https://www.stateof.ai/${y}`}>State of AI Report {y}</a><span>. {r.authors}</span></li>; })}</ul></section>

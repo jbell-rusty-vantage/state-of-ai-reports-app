@@ -11,6 +11,7 @@
   "finding": "Tencent and Hong Kong Baptist University trained AlexNet on ImageNet in four minutes. The record had been eleven.",
   "page": 152,
   "gradePage": 8,
+  "uncertain": null,
   "due": "2019-06-29",
   "sources": [
    {
@@ -39,6 +40,7 @@
   "finding": "AlphaStar beat the professional player MaNa 5–0. It learned partly by reinforcement, partly from human games.",
   "page": 152,
   "gradePage": 8,
+  "uncertain": null,
   "due": "2019-06-29",
   "sources": [
    {
@@ -61,6 +63,7 @@
   "finding": "Deep learning papers kept growing. The bet never said what would count as a major alternative.",
   "page": 152,
   "gradePage": 8,
+  "uncertain": null,
   "due": "2019-06-29",
   "sources": [
    {
@@ -83,6 +86,7 @@
   "finding": "A drug credited partly to machine learning had positive Phase 2 results in December 2018. Whether it was the first is unproven.",
   "page": 152,
   "gradePage": 8,
+  "uncertain": null,
   "due": "2019-06-29",
   "sources": [
    {
@@ -111,6 +115,7 @@
   "finding": "Twitter bought Fabula AI in London and gave no price. No complete public total exists for the year.",
   "page": 152,
   "gradePage": 8,
+  "uncertain": null,
   "due": "2019-06-29",
   "sources": [
    {
@@ -133,6 +138,7 @@
   "finding": "No qualifying block was found in the window. The authors changed this to a hit in 2022, citing NVIDIA and Arm, which ended years later.",
   "page": 152,
   "gradePage": 8,
+  "uncertain": null,
   "due": "2019-06-29",
   "sources": [
    {
@@ -161,6 +167,7 @@
   "finding": "China summoned Samsung and SK Hynix in June 2019. No matching move on Taiwan was found before the deadline.",
   "page": 152,
   "gradePage": 8,
+  "uncertain": null,
   "due": "2019-06-29",
   "sources": [
    {
@@ -189,6 +196,7 @@
   "finding": "OpenAI held back GPT-2 and MIRI stopped publishing by default. Both gave safety as the reason, not geopolitics.",
   "page": 152,
   "gradePage": 8,
+  "uncertain": null,
   "due": "2019-06-29",
   "sources": [
    {
@@ -217,6 +225,7 @@
   "finding": "ASAPP and Rasa raised $211M between them. ASAPP was already in business in 2015, so it was hardly new.",
   "page": 131,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2020-06-28",
   "sources": [
    {
@@ -245,6 +254,7 @@
   "finding": "Waymo logged 1.45M test miles in California. Nobody published a worldwide figure for 2019.",
   "page": 131,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2020-06-28",
   "sources": [
    {
@@ -273,6 +283,7 @@
   "finding": "The drug consortium the authors cited made its first joint run a month after the deadline.",
   "page": 131,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2020-06-28",
   "sources": [
    {
@@ -295,6 +306,7 @@
   "finding": "Singapore and Zhejiang both set up undergraduate AI degrees in early 2020.",
   "page": 131,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2020-06-28",
   "sources": [
    {
@@ -323,6 +335,7 @@
   "finding": "Google’s Sycamore result arrived in October 2019. Five new start-ups caused by it did not turn up.",
   "page": 131,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2020-06-28",
   "sources": [
    {
@@ -351,6 +364,7 @@
   "finding": "Microsoft wrote its first internal responsible AI standard in 2019. Whether that was a “substantial” change is open.",
   "page": 131,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2020-06-28",
   "sources": [
    {
@@ -379,6 +393,7 @@
   "finding": "Microsoft ran models at that size in 2021. Nothing shows one was trained to completion.",
   "page": 172,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2021-10-01",
   "sources": [
    {
@@ -407,6 +422,7 @@
   "finding": "A Vision Transformer set an ImageNet record of 90.45% in June 2021.",
   "page": 172,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2021-10-01",
   "sources": [
    {
@@ -429,6 +445,7 @@
   "finding": "Alibaba folded its AI Labs into its cloud division. The move was announced before the prediction was made.",
   "page": 172,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2021-10-01",
   "sources": [
    {
@@ -457,6 +474,7 @@
   "finding": "Helsing raised €102.5M, announced six weeks after the window closed.",
   "page": 172,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2021-10-01",
   "sources": [
    {
@@ -485,6 +503,7 @@
   "finding": "Recursion, named in the prediction, listed on Nasdaq in April 2021.",
   "page": 172,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2021-10-01",
   "sources": [
    {
@@ -507,6 +526,7 @@
   "finding": "The breakthrough was AlphaFold 2. The bet asked for one beyond AlphaFold.",
   "page": 172,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2021-10-01",
   "sources": [
    {
@@ -529,6 +549,7 @@
   "finding": "Horizon Workrooms launched in August 2021. The bet gave no test for “major”.",
   "page": 172,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2021-10-01",
   "sources": [
    {
@@ -551,12 +572,13 @@
   "n": 8,
   "quote": "NVIDIA does not end up completing its acquisition of Arm.",
   "authors": "Hit",
-  "check": "Can’t tell",
+  "check": "Held up",
   "topic": "Chips",
   "short": "NVIDIA never completes the Arm deal",
   "finding": "The deal was still pending after twelve months. It was called off in February 2022.",
   "page": 172,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2021-10-01",
   "sources": [
    {
@@ -585,6 +607,7 @@
   "finding": "A transformer world model beat human scores in 10 of 26 Atari games. The bet asked for large, rich worlds.",
   "page": 183,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2022-10-12",
   "sources": [
    {
@@ -613,6 +636,7 @@
   "finding": "It was worth about $165B in October 2022. It first crossed $500B in January 2026.",
   "page": 183,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2022-10-12",
   "sources": [
    {
@@ -635,6 +659,7 @@
   "finding": "Anthropic published strong early work. The bet set no measure for matching GPT or AlphaGo.",
   "page": 183,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2022-10-12",
   "sources": [
    {
@@ -657,12 +682,13 @@
   "n": 4,
   "quote": "A wave of consolidation in AI semiconductors with at least one of Graphcore, Cerebras, SambaNova, Groq, or Mythic being acquired by a large technology company or major semiconductor incumbent.",
   "authors": "Miss",
-  "check": "Can’t tell",
+  "check": "Missed",
   "topic": "Chips",
   "short": "A giant buys an AI chip start-up",
-  "finding": "No qualifying sale was found. SoftBank bought Graphcore in July 2024, well outside the window.",
+  "finding": "All five companies were still independent when time ran out. SoftBank bought Graphcore in July 2024, well outside the window.",
   "page": 183,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2022-10-12",
   "sources": [
    {
@@ -676,6 +702,24 @@
     "publisher": "Graphcore",
     "locator": "Opening paragraph of acquisition announcement",
     "url": "https://www.graphcore.ai/posts/graphcore-joins-softbank-group-to-build-next-generation-of-ai-compute"
+   },
+   {
+    "title": "Cerebras Systems Inc. Form S-1",
+    "publisher": "Cerebras Systems",
+    "locator": "Cover page",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828024041596/cerebras-sx1.htm"
+   },
+   {
+    "title": "Sambanova Unveils New AI Chip, the SN40L, Powering its Full Stack AI Platform",
+    "publisher": "SambaNova",
+    "locator": "Closing section, About sambanova systems",
+    "url": "https://sambanova.ai/press/sambanova-unveils-new-chip-the-sn40l"
+   },
+   {
+    "title": "AI chip startup Groq valued at $2.8 bln after latest funding round",
+    "publisher": "Reuters",
+    "locator": "First paragraph",
+    "url": "https://www.reuters.com/technology/artificial-intelligence/ai-chip-startup-groq-valued-28-bln-after-latest-funding-round-2024-08-05/"
    }
   ]
  },
@@ -691,6 +735,7 @@
   "finding": "The authors’ example scored 89.53% with 475M parameters. The bet needed 90.88% with at most 244M.",
   "page": 183,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2022-10-12",
   "sources": [
    {
@@ -713,6 +758,7 @@
   "finding": "DeepMind’s DM21 work, published in Science, fixed a long-standing problem in computational chemistry.",
   "page": 183,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2022-10-12",
   "sources": [
    {
@@ -741,6 +787,7 @@
   "finding": "The authors reported under 1%. The public chart is too coarse to check month by month.",
   "page": 183,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2022-10-12",
   "sources": [
    {
@@ -763,6 +810,7 @@
   "finding": "Adept launched with $65M. Its plan covered every software tool, not one sector.",
   "page": 183,
   "gradePage": 9,
+  "uncertain": null,
   "due": "2022-10-12",
   "sources": [
    {
@@ -791,6 +839,7 @@
   "finding": "No such model was disclosed. That does not prove none was trained.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": null,
   "due": "2023-10-11",
   "sources": [
    {
@@ -819,6 +868,7 @@
   "finding": "NVIDIA backed Inflection in a $1.3B round. Inflection called its goal personal AI, not AGI.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": null,
   "due": "2023-10-11",
   "sources": [
    {
@@ -847,6 +897,7 @@
   "finding": "The authors used an estimate of 13T tokens for GPT-4. Ten times Chinchilla is 14T.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": null,
   "due": "2023-10-11",
   "sources": [
    {
@@ -875,6 +926,7 @@
   "finding": "ElevenLabs counted a million users. The bet said developers, and nobody published that number.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": null,
   "due": "2023-10-11",
   "sources": [
    {
@@ -897,6 +949,7 @@
   "finding": "Microsoft announced a multibillion-dollar investment in OpenAI in January 2023.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": null,
   "due": "2023-10-11",
   "sources": [
    {
@@ -919,12 +972,13 @@
   "n": 6,
   "quote": "Reality bites for semiconductor startups in the face of NVIDIA’s dominance and a high profile start-up is shut down or acquired for <50% of its most recent valuation.",
   "authors": "Miss",
-  "check": "Can’t tell",
+  "check": "Held up",
   "topic": "Chips",
-  "short": "An AI chip start-up collapses",
-  "finding": "Mythic ran short of cash, then raised more in March 2023. No qualifying collapse was found.",
+  "short": "A chip start-up sells at a steep loss",
+  "finding": "Microsoft bought Fungible in January 2023 for a reported $190M, about a quarter of its last listed valuation. Sources disagree on that valuation.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": "The price and the valuation come from press and market-data reports, and no public filing confirms them. Nothing shows that NVIDIA’s dominance caused the sale.",
   "due": "2023-10-11",
   "sources": [
    {
@@ -938,6 +992,36 @@
     "publisher": "Graphcore",
     "locator": "Opening paragraph",
     "url": "https://www.graphcore.ai/posts/graphcore-joins-softbank-group-to-build-next-generation-of-ai-compute"
+   },
+   {
+    "title": "Microsoft announces acquisition of Fungible to accelerate datacenter innovation",
+    "publisher": "Microsoft",
+    "locator": "Announcement; no price stated",
+    "url": "https://blogs.microsoft.com/blog/2023/01/09/microsoft-announces-acquisition-of-fungible-to-accelerate-datacenter-innovation/"
+   },
+   {
+    "title": "Microsoft’s $190 Million Deal for Fungible Draws Investor Suit",
+    "publisher": "Bloomberg Law",
+    "locator": "First paragraph; Delaware Court of Chancery No. 2023-0007",
+    "url": "https://news.bloomberglaw.com/esg/microsofts-190-million-deal-for-fungible-draws-investor-suit"
+   },
+   {
+    "title": "Fungible IPO Timeline and Financing Details",
+    "publisher": "Forge",
+    "locator": "Funding rounds table, Series D-1, 08/23/2022",
+    "url": "https://forgeglobal.com/fungible_ipo/"
+   },
+   {
+    "title": "Fungible company profile",
+    "publisher": "Dealroom",
+    "locator": "Funding history table, Series C, June 2019",
+    "url": "https://dealroom.co/companies/fungible/"
+   },
+   {
+    "title": "Running list of SoftBank’s investments",
+    "publisher": "Business Insider",
+    "locator": "Fungible entry",
+    "url": "https://www.businessinsider.com/running-list-softbank-investments-2017-7"
    }
   ]
  },
@@ -953,6 +1037,7 @@
   "finding": "Senators proposed AI oversight. No record shows one endorsing the biosafety model.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": null,
   "due": "2023-10-11",
   "sources": [
    {
@@ -981,6 +1066,7 @@
   "finding": "Amazon put $1.25B into Anthropic in September 2023. Anthropic also builds commercial models.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": null,
   "due": "2023-10-11",
   "sources": [
    {
@@ -1009,6 +1095,7 @@
   "finding": "Shutterstock signed a six-year data deal with OpenAI in July 2023.",
   "page": 108,
   "gradePage": 10,
+  "uncertain": null,
   "due": "2023-10-11",
   "sources": [
    {
@@ -1031,6 +1118,7 @@
   "finding": "Furiosa used Metaphysic’s AI imagery to recreate a character.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1059,6 +1147,7 @@
   "finding": "Regulators fined a political consultant and pursued a telecoms firm. The AI company itself was only questioned.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1087,6 +1176,7 @@
   "finding": "DigiRL reached 67.2% on Android tasks against 57.8% before. The bet never defined “crush”.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1109,6 +1199,7 @@
   "finding": "Tempus AI raised $410.7M on Nasdaq in June 2024, as tech listings recovered.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1131,12 +1222,13 @@
   "n": 5,
   "quote": "The GenAI scaling craze sees a group spend >$1B to train a single large-scale model.",
   "authors": "Miss",
-  "check": "Can’t tell",
+  "check": "Missed",
   "topic": "Money",
   "short": "One training run costs $1B",
-  "finding": "The best public estimate for Llama 3.1 was $170M. Labs did not disclose the rest.",
+  "finding": "The best estimate for the largest run is about $400M, for GPT-4.5. No lab has published its own figure.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": "It rests on outside estimates, which leave out the cost of experiments. In June 2024 Anthropic’s chief executive said some models then in training cost “more like a billion,” without naming any.",
   "due": "2024-10-12",
   "sources": [
    {
@@ -1150,6 +1242,18 @@
     "publisher": "Stanford Institute for Human-Centered Artificial Intelligence",
     "locator": "Section 1.3, Notable AI Models, Figure 1.3.24 and accompanying discussion",
     "url": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter1_final.pdf"
+   },
+   {
+    "title": "Most of OpenAI’s 2024 compute went to experiments",
+    "publisher": "Epoch AI",
+    "locator": "Table “OpenAI compute spending breakdown (2024)”, row 2",
+    "url": "https://epoch.ai/data-insights/openai-compute-spend"
+   },
+   {
+    "title": "Dario Amodei, CEO of Anthropic: Claude, new models, AI safety and economic impact",
+    "publisher": "In Good Company with Nicolai Tangen",
+    "locator": "About 14:00; evidence against the verdict",
+    "url": "https://www.youtube.com/watch?v=xm6jNMSFT7g"
    }
   ]
  },
@@ -1165,6 +1269,7 @@
   "finding": "The UK asked for comments in December 2023. The US ordered information in January 2024.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1193,6 +1298,7 @@
   "finding": "The Seoul pledges were voluntary, but Europe also adopted a binding treaty. “Limited” was never defined.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1218,9 +1324,10 @@
   "check": "Partly",
   "topic": "Money",
   "short": "Lenders fund GPUs in place of investors",
-  "finding": "CoreWeave borrowed $7.5B in May 2024. It raised equity too, and no dedicated GPU fund was found.",
+  "finding": "Crusoe, Lambda and CoreWeave all borrowed to buy GPUs. Investors kept putting in equity too, and no dedicated GPU fund was found.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1234,6 +1341,18 @@
     "publisher": "Nicola Wealth",
     "locator": "Opening paragraph describing the use of financing proceeds and concluding fund description",
     "url": "https://nicolawealth.com/insights/nicola-private-debt-fund-announces-co-investment-in-financing-to-coreweave"
+   },
+   {
+    "title": "Crusoe Announces Significant Expansion of Cloud Business with New Capacity and $200M in New Financing",
+    "publisher": "Business Wire",
+    "locator": "Third paragraph",
+    "url": "https://www.businesswire.com/news/home/20231023871976/en/Crusoe-Announces-Significant-Expansion-of-Cloud-Business-with-New-Capacity-and-%24200M-in-New-Financing"
+   },
+   {
+    "title": "Lambda Announces $500M GPU-Backed Facility to Expand Cloud for AI",
+    "publisher": "Business Wire",
+    "locator": "First paragraph",
+    "url": "https://www.businesswire.com/news/home/20240402148086/en/Lambda-Announces-%24500M-GPU-Backed-Facility-to-Expand-Cloud-for-AI"
    }
   ]
  },
@@ -1243,12 +1362,13 @@
   "n": 9,
   "quote": "An AI-generated song breaks into the Billboard Hot 100 Top 10 or the Spotify Top Hits 2024.",
   "authors": "Hit",
-  "check": "Can’t tell",
+  "check": "Missed",
   "topic": "Products",
   "short": "An AI song cracks the top ten",
-  "finding": "The authors cited a German chart. The bet named Billboard and Spotify, and no entry was found on either.",
+  "finding": "The authors cited a German chart. The bet named Billboard and Spotify, and no AI song made either top ten.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1262,6 +1382,30 @@
     "publisher": "Spotify",
     "locator": "Most-Streamed Songs Globally",
     "url": "https://newsroom.spotify.com/2024-12-04/top-songs-artists-podcasts-audiobooks-albums-trends-2024/"
+   },
+   {
+    "title": "List of Billboard Hot 100 top-ten singles in 2023",
+    "publisher": "Wikipedia, citing Billboard",
+    "locator": "Main table, entries from 12 October 2023",
+    "url": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_2023"
+   },
+   {
+    "title": "List of Billboard Hot 100 top-ten singles in 2024",
+    "publisher": "Wikipedia, citing Billboard",
+    "locator": "Main table, entries to 12 October 2024",
+    "url": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_2024"
+   },
+   {
+    "title": "First fully AI-generated track to enter a national music chart",
+    "publisher": "Guinness World Records",
+    "locator": "Opening paragraph",
+    "url": "https://www.guinnessworldrecords.com/world-records/772970-first-fully-ai-generated-track-to-enter-a-national-music-chart"
+   },
+   {
+    "title": "The Beatles’ ‘Now and Then’ Debuts in Hot 100 Top 10",
+    "publisher": "Billboard",
+    "locator": "Opening paragraphs",
+    "url": "https://www.billboard.com/lists/the-beatles-now-and-then-hot-100-top-10-debut"
    }
   ]
  },
@@ -1277,6 +1421,7 @@
   "finding": "SoftBank bought Graphcore in July 2024. Whether SoftBank counts as an AI company is arguable.",
   "page": 157,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2024-10-12",
   "sources": [
    {
@@ -1305,6 +1450,7 @@
   "finding": "MGX joined OpenAI’s infrastructure venture. That is a separate company from the lab.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1333,6 +1479,7 @@
   "finding": "The authors cited Formula Bot. It went viral before the prediction, and its founder knew SQL.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1355,6 +1502,7 @@
   "finding": "Anthropic settled a copyright case. No record shows its data practices changed because of a trial.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1383,6 +1531,7 @@
   "finding": "The phased timetable was already in the law. The bet never said softer than what.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1411,6 +1560,7 @@
   "finding": "DeepSeek R1 edged past o1 on three published tests. It scored lower on a fourth.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1439,6 +1589,7 @@
   "finding": "One analyst put NVIDIA at 95% of data center GPUs in early 2025. The bet never defined a dent.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1461,6 +1612,7 @@
   "finding": "Funding in the first half of 2025 already beat all of 2024. Figure alone announced over $1B.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1489,6 +1641,7 @@
   "finding": "Apple shipped on-device models to developers. Nothing in the bet says how to measure momentum.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1517,6 +1670,7 @@
   "finding": "A paper by The AI Scientist-v2 passed review at an ICLR 2025 workshop. It was then withdrawn as planned.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1545,6 +1699,7 @@
   "finding": "Status claimed a million users within a month. The bet never said what a breakout is.",
   "page": 206,
   "gradePage": 11,
+  "uncertain": null,
   "due": "2025-10-10",
   "sources": [
    {
@@ -1573,6 +1728,7 @@
   "finding": "One payments firm saw agent checkout well under 1% of transactions. No retailer published a share.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1601,6 +1757,7 @@
   "finding": "NVIDIA and Poolside released open models. Nothing shows they did it to please Washington.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1629,6 +1786,7 @@
   "finding": "Two 2026 preprints describe agents doing most of the work. Neither has been independently assessed.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1657,6 +1815,7 @@
   "finding": "The Security Council met on AI in September 2026. It was a scheduled briefing, not an emergency.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1679,12 +1838,13 @@
   "n": 5,
   "quote": "A real-time generative video game becomes the year’s most-watched title on Twitch.",
   "authors": "Miss",
-  "check": "Can’t tell",
+  "check": "Missed",
   "topic": "Products",
   "short": "A generative game tops Twitch",
-  "finding": "The five most-watched games from January to August 2026 were all conventional. Full-year figures were not found.",
+  "finding": "League of Legends led in 2025 and again in 2026. No generative game came close to the top.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1698,6 +1858,24 @@
     "publisher": "Streams Charts",
     "locator": "September game rankings, paragraph reporting 76.7 million hours watched",
     "url": "https://streamscharts.com/news/twitch-september-2026-results"
+   },
+   {
+    "title": "Twitch games by hours watched, 2025",
+    "publisher": "SullyGnome",
+    "locator": "Games table, first row, hours watched",
+    "url": "https://sullygnome.com/games/2025/streamed"
+   },
+   {
+    "title": "Twitch games by hours watched, 2026",
+    "publisher": "SullyGnome",
+    "locator": "Games table, first row, hours watched, read about 2026-12-26",
+    "url": "https://sullygnome.com/games/2026"
+   },
+   {
+    "title": "Q4 2025 Global Livestreaming Landscape",
+    "publisher": "Streams Charts",
+    "locator": "Ranking of games by hours watched",
+    "url": "https://streamscharts.com/news/q4-2025-global-livestreaming-landscape"
    }
   ]
  },
@@ -1713,6 +1891,7 @@
   "finding": "Switzerland linked neutrality and AI back in 2022. No new doctrine was found.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1741,6 +1920,7 @@
   "finding": "Thanksgiving Day won a festival’s public vote. AMC then declined to screen it.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1769,6 +1949,7 @@
   "finding": "Kimi K3 ranked first of 99 on Arena’s web coding board in July 2026.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1797,6 +1978,7 @@
   "finding": "Two prominent critics won in Ohio and Texas. No poll isolates data centers as the reason.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1825,6 +2007,7 @@
   "finding": "The order came in December 2025, narrower than a ban. No Supreme Court ruling followed in the window.",
   "page": 305,
   "gradePage": 238,
+  "uncertain": null,
   "due": "2026-10-09",
   "sources": [
    {
@@ -1853,6 +2036,7 @@
   "finding": "Look for a dated Visa or Mastercard rule that names AI agents and says who pays in a dispute.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  },
@@ -1868,6 +2052,7 @@
   "finding": "Look for failure rates on unseen tasks before and after a month of work, with the same model.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  },
@@ -1883,6 +2068,7 @@
   "finding": "Look for an official finding by a US regulator or exchange. A reported correlation is not enough.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  },
@@ -1898,6 +2084,7 @@
   "finding": "Look for a confirmed loss of complete weights and evidence that AI led the attack.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  },
@@ -1913,6 +2100,7 @@
   "finding": "Look for an enacted state law. A bill or a company policy does not count.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  },
@@ -1928,6 +2116,7 @@
   "finding": "Look for equal time and budget, an agenda the AI chose, and an independent judge.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  },
@@ -1943,6 +2132,7 @@
   "finding": "Look for an independent account of a real deployment. A controlled demonstration does not count.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  },
@@ -1958,6 +2148,7 @@
   "finding": "Look for a product other organizations can actually buy or use, and its release date.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  },
@@ -1973,6 +2164,7 @@
   "finding": "There is no test and no judge. Two words, and nothing to check them against.",
   "page": 239,
   "gradePage": null,
+  "uncertain": null,
   "due": "2027-10-08",
   "sources": []
  }

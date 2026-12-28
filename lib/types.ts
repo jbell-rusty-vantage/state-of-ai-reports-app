@@ -4,7 +4,7 @@ export type Verdict = "Held up" | "Partly" | "Missed" | "Can’t tell" | "Too va
 export type Grade = "Hit" | "Partial" | "Miss" | "Open";
 export type Prediction = {
   id: string; year: number; n: number; quote: string; authors: Grade; check: Verdict; topic: string; short: string;
-  finding: string; page: number; gradePage: number | null; due: string; sources: Source[];
+  finding: string; page: number; gradePage: number | null; due: string; uncertain: string | null; sources: Source[];
 };
 export type Slide = { page: number; to: number; heading: string };
 export type Segment = { name: string; count: number; slides: Slide[]; summary: string[] };

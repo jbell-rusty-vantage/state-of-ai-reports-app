@@ -5,7 +5,7 @@ import { MARK, TONE, useGuesses } from "@/lib/guesses";
 import type { Prediction } from "@/lib/types";
 import Legend from "./Legend";
 
-type Tile = Pick<Prediction, "id" | "year" | "n" | "short" | "check">;
+type Tile = Pick<Prediction, "id" | "year" | "n" | "short" | "check" | "uncertain">;
 export default function HomeWall({ years, tiles }: { years: { year: number; title: string }[]; tiles: Tile[] }) {
   const guesses = useGuesses(), [all, setAll] = useState(false);
   const done = tiles.filter((t) => t.id in guesses).length;
@@ -17,9 +17,9 @@ export default function HomeWall({ years, tiles }: { years: { year: number; titl
             <Link className="go" href={`/${year}`}><b>{year}</b><span>{title}</span></Link>
             <div className="sqs">
               {tiles.filter((t) => t.year === year).map((t) => {
-                const on = all || t.id in guesses;
-                return <Link key={t.id} href={`/${year}#guess`} title={on ? `${t.short}: ${t.check}` : `Prediction ${t.n}`}
-                  className={"sq " + (on ? TONE[t.check] : "")} aria-label={on ? `${year}, ${t.short}: ${t.check}` : `${year}, prediction ${t.n}, not guessed yet`}>{on ? MARK[t.check] : ""}</Link>;
+                const on = all || t.id in guesses, verdict = t.check + (t.uncertain ? ", uncertain" : "");
+                return <Link key={t.id} href={`/${year}#guess`} title={on ? `${t.short}: ${verdict}` : `Prediction ${t.n}`}
+                  className={"sq " + (on ? TONE[t.check] : "")} aria-label={on ? `${year}, ${t.short}: ${verdict}` : `${year}, prediction ${t.n}, not guessed yet`}>{on ? MARK[t.check] : ""}</Link>;
               })}
             </div>
           </div>

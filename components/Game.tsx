@@ -17,9 +17,10 @@ export function Result({ p, pick }: { p: Prediction; pick: 0 | 1 | 2 }) {
   return (
     <>
       <div className="res">
-        <div><span>You said</span><b>{PAST[pick]}</b></div><div><span>The authors’ grade</span><b>{p.authors}</b></div><div><span>Our check</span><b>{p.check}</b></div>
+        <div><span>You said</span><b>{PAST[pick]}</b></div><div><span>The authors’ grade</span><b>{p.authors}</b></div><div><span>Our check</span><b>{p.check}{p.uncertain && ", uncertain"}</b></div>
       </div>
       <p>{p.finding}</p>
+      {p.uncertain && <p><b>Why it’s uncertain.</b> {p.uncertain}</p>}
     </>
   );
 }
@@ -66,7 +67,7 @@ export default function Game({ list }: { list: Prediction[] }) {
         {list.map((x) => {
           const on = skip || x.id in guesses;
           return <button key={x.id} disabled={!on} aria-pressed={on && open === x.id} className={"tile " + (on ? TONE[x.check] : "")} onClick={() => setOpen(x.id)}>
-            <div>{on ? x.short : `Prediction ${x.n}`}</div><span>{on ? (future ? "Still open" : x.check) : "Not guessed yet"}</span></button>;
+            <div>{on ? x.short : `Prediction ${x.n}`}</div><span>{on ? (future ? "Still open" : x.check + (x.uncertain ? ", uncertain" : "")) : "Not guessed yet"}</span></button>;
         })}
       </div>
       {!future && <><Legend /><p className="fn">Colors show our check of the exact words. The authors’ own grade appears when you open a square.</p></>}
@@ -74,7 +75,8 @@ export default function Game({ list }: { list: Prediction[] }) {
         {picked && (skip || picked.id in guesses) ? (
           <>
             <blockquote>“{picked.quote}”</blockquote>
-            <p>{future ? picked.finding : `Authors’ grade: ${picked.authors}. Our check: ${picked.check}. ${picked.finding}`}</p>
+            <p>{future ? picked.finding : `Authors’ grade: ${picked.authors}. Our check: ${picked.check}${picked.uncertain ? ", uncertain" : ""}. ${picked.finding}`}</p>
+            {picked.uncertain && <p className="note"><b>Why it’s uncertain.</b> {picked.uncertain}</p>}
             <ul className="refs">
               <li><a href={slide(picked.year, picked.page)} target="_blank" rel="noopener">The prediction, slide {picked.page}</a><span>. State of AI Report {picked.year}</span></li>
               {picked.gradePage && <li><a href={slide(picked.year + 1, picked.gradePage)} target="_blank" rel="noopener">The authors’ grade, slide {picked.gradePage}</a><span>. State of AI Report {picked.year + 1}</span></li>}
